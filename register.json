@@ -2585,5 +2585,85 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R023",
+  "type": "reel",
+  "createdAt": "2026-11-29",
+  "status": "sending",
+  "format": "experiment",
+  "style": "papier-collage",
+  "series": "Claude-Codes Teil 22",
+  "topic": "Konter fürs Familienfest: Fragen sammeln → pro Frage 3 Antworten (charmant, witzig, klare Grenze) + Themenwechsel + Notfall-Plan → Probelauf → Spickzettel fürs Handy",
+  "angle": "Gesprochene Situation am Tisch (Abgrenzung zu R010: schriftliche Nachrichten). Stil-Experiment Papier-Collage: gerissene Papierschnipsel, Klebeband, Erpresserbrief-Buchstaben, Collegeblock, Stempel, Memoji als ausgeschnittener Sticker; Ergebnis (Frage + 3 fertige Konter) ab Sekunde 3.",
+  "hook": "Diese Antworten überleben jedes Weihnachtsessen.",
+  "themaQuelle": "themen/de.md T11",
+  "source": "Reine Prompt-Technik, keine Produktaussagen zu Claude, keine Zahlen. Beispiel (Lena, Tante Gerda, Antworten) ist ausgedacht und im Guide als BEISPIEL gekennzeichnet.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15",
+  "lipsync": "keine (Stil-Experiment ohne Gesicht; Memoji als Sticker, winkt im Outro)",
+  "file": "reels/R023/reel.mp4",
+  "fileLinkedin": "reels/R023/reel_linkedin.mp4",
+  "tiktokTitle": "Diese Antworten überleben jedes Weihnachtsessen",
+  "caption": "Diese Antworten überleben jedes Weihnachtsessen. 🎄\n\n„Und, wann heiratet ihr endlich?“ – und plötzlich schaut der ganze Tisch dich an.\n\nSo bist du diesmal vorbereitet:\n👉 Du schreibst die Fragen auf, vor denen du dich drückst\n👉 Claude liefert zu jeder drei Konter: charmant, witzig oder mit klarer Grenze\n👉 Dazu ein Satz zum Themenwechsel und ein Notfall-Plan, falls jemand nicht locker lässt\n\nIch hab dir den kompletten Ablauf gebaut – 3 Prompts inklusive Probelauf und Spickzettel fürs Handy. Speicher dir das vor den Feiertagen.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachten #Familie #PromptTipps #JonasNoen",
+  "captionLinkedin": "Die Feiertage bringen nicht nur gutes Essen, sondern auch Fragen, auf die man keine Lust hat: Job, Beziehung, Kinder, Politik. Wer unvorbereitet ist, rechtfertigt sich oft – oder wird schroffer als gewollt.\n\nMein Ansatz mit Claude: Ich schreibe die Fragen auf, vor denen ich mich drücke, und beschreibe kurz, wer am Tisch sitzt. Claude liefert pro Frage drei Antworten in einem Satz – charmant, witzig oder mit klarer Grenze –, dazu einen Satz für den Themenwechsel und einen Plan in drei Stufen, falls jemand nicht locker lässt.\n\nDer eigentliche Mehrwert kommt danach: Claude spielt die Verwandten im Probelauf und hakt nach. So merkt man, welche Sätze wirklich sitzen. Am Ende bleibt ein kurzer Spickzettel fürs Handy.\n\nWelche Frage beim Familienfest bringt euch am ehesten ins Schwitzen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Konter fürs Familienfest (Guide mit 3 Prompts)",
+   "text": "Du bist mein Coach für entspannte Familienfeste. Beim nächsten Treffen (Anlass: ___) kommen garantiert Fragen, vor denen ich mich drücke. Hilf mir, locker und freundlich zu antworten – ohne Streit und ohne mich zu verbiegen.\n\nÜber mich (nur was du wissen musst): ___\nWer am Tisch sitzt und wie die Leute ticken (z. B. Tante neugierig, Onkel diskutiert gern): ___\nDie Fragen, vor denen ich mich drücke (eine pro Zeile):\n___\nWas ich auf keinen Fall erzählen will: ___\n\nGeh so vor:\n1. Schreib zu JEDER Frage drei Antworten, die man in einem Satz sagen kann: CHARMANT (warm, ohne Details), WITZIG (entschärft mit Humor, nicht verletzend), KLARE GRENZE (freundlich, aber eindeutig – das Thema ist beendet).\n2. Gib mir zu jeder Frage einen natürlichen Satz für den Themenwechsel (Gegenfrage oder neues Thema).\n3. NOTFALL-PLAN: Was sage oder tue ich, wenn jemand nach meiner Antwort nicht locker lässt? Drei Stufen: freundlich wiederholen, Thema wechseln oder kurz rausgehen, und was ich vorher mit einer Vertrauensperson absprechen kann.\n4. Markiere pro Frage die Antwort, die für meine Familie am besten passt, und sag in einem Satz, warum.\n\nRegeln: Kurze, gesprochene Sätze, wie man sie am Tisch wirklich sagt. Keine Belehrungen, keine Gegenangriffe, nichts, was jemanden bloßstellt. Ausgabe als Tabelle: Frage | Charmant | Witzig | Klare Grenze | Themenwechsel – darunter der Notfall-Plan.",
+   "hinweis": "Vor dem Fest in einen neuen Chat einfügen, Anlass, Leute am Tisch und deine Fragen eintragen – dann die Tabelle mit den drei Antworten pro Frage und den Notfall-Plan abholen."
+  },
+  "guide": {
+   "titel": "Guide: Konter fürs Familienfest",
+   "ziel": "Die Fragen, vor denen du dich an den Feiertagen drückst, ganz entspannt beantworten: pro Frage drei Antworten (charmant, witzig, klare Grenze), ein Satz zum Themenwechsel und ein Plan, falls jemand nicht locker lässt.",
+   "schritte": [
+    {
+     "titel": "Fragen sammeln.",
+     "text": "Schreib ehrlich auf, welche Fragen dir schon beim Gedanken ans Fest Bauchweh machen – Job, Beziehung, Kinder, Geld, Politik. Dazu kurz, wer am Tisch sitzt und wie die Leute ticken."
+    },
+    {
+     "titel": "Konter erstellen.",
+     "text": "Prompt 1 in einen neuen Chat, Lücken ausfüllen. Du bekommst eine Tabelle mit drei Antworten pro Frage, einem Themenwechsel-Satz und einem Notfall-Plan in drei Stufen."
+    },
+    {
+     "titel": "Auswählen, was nach dir klingt.",
+     "text": "Streich alles, was du so nie sagen würdest, und lass Claude einzelne Sätze in deinem Ton umschreiben. Eine Antwort, die zu dir passt, wirkt am Tisch entspannter als die witzigste."
+    },
+    {
+     "titel": "Laut üben.",
+     "text": "Mit Prompt 2 spielt Claude deine Verwandten und hakt nach. So merkst du, welche Sätze sitzen und wo du dich noch rechtfertigst."
+    },
+    {
+     "titel": "Spickzettel einstecken.",
+     "text": "Prompt 3 macht daraus einen Zettel fürs Handy. Und: Eine Person vorher einweihen, die dich bei Bedarf in die Küche holt."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Konter-Tabelle + Notfall-Plan",
+     "text": "Du bist mein Coach für entspannte Familienfeste. Beim nächsten Treffen (Anlass: ___) kommen garantiert Fragen, vor denen ich mich drücke. Hilf mir, locker und freundlich zu antworten – ohne Streit und ohne mich zu verbiegen.\n\nÜber mich (nur was du wissen musst): ___\nWer am Tisch sitzt und wie die Leute ticken (z. B. Tante neugierig, Onkel diskutiert gern): ___\nDie Fragen, vor denen ich mich drücke (eine pro Zeile):\n___\nWas ich auf keinen Fall erzählen will: ___\n\nGeh so vor:\n1. Schreib zu JEDER Frage drei Antworten, die man in einem Satz sagen kann: CHARMANT (warm, ohne Details), WITZIG (entschärft mit Humor, nicht verletzend), KLARE GRENZE (freundlich, aber eindeutig – das Thema ist beendet).\n2. Gib mir zu jeder Frage einen natürlichen Satz für den Themenwechsel (Gegenfrage oder neues Thema).\n3. NOTFALL-PLAN: Was sage oder tue ich, wenn jemand nach meiner Antwort nicht locker lässt? Drei Stufen: freundlich wiederholen, Thema wechseln oder kurz rausgehen, und was ich vorher mit einer Vertrauensperson absprechen kann.\n4. Markiere pro Frage die Antwort, die für meine Familie am besten passt, und sag in einem Satz, warum.\n\nRegeln: Kurze, gesprochene Sätze, wie man sie am Tisch wirklich sagt. Keine Belehrungen, keine Gegenangriffe, nichts, was jemanden bloßstellt. Ausgabe als Tabelle: Frage | Charmant | Witzig | Klare Grenze | Themenwechsel – darunter der Notfall-Plan.",
+     "wann": "Ein paar Tage vor dem Fest, einmal pro Familie/Anlass."
+    },
+    {
+     "titel": "Prompt 2 · Probelauf am Tisch",
+     "text": "Jetzt üben wir. Spiel nacheinander die Personen von meinem Tisch und stell mir die Fragen aus der Tabelle – so, wie sie es wirklich tun würden, inklusive Nachhaken. Immer nur eine Frage, dann wartest du auf meine Antwort.\nNach jeder Antwort: kurzes Feedback (wirkte entspannt / zu rechtfertigend / zu schroff) und, falls nötig, eine bessere Formulierung zum Nachsprechen.\nNach 5 Runden: meine 3 stärksten Sätze zum Merken und die eine Frage, bei der ich noch unsicher wirke.",
+     "wann": "Direkt danach im selben Chat – zum lauten Üben."
+    },
+    {
+     "titel": "Prompt 3 · Spickzettel fürs Handy",
+     "text": "Mach aus allem einen Spickzettel fürs Handy: pro Frage nur mein Lieblingssatz (höchstens 10 Wörter) plus der Themenwechsel, darunter der Notfall-Plan in 3 Stichpunkten. Ganz unten ein Satz, mit dem ich mich freundlich aus einem Gespräch zurückziehen kann. Keine Erklärungen, nur der Zettel.",
+     "wann": "Zum Schluss im selben Chat – Ergebnis als Notiz speichern."
+    }
+   ],
+   "beispiel": "BEISPIEL (ausgedacht): Lena, 31, feiert Heiligabend bei ihren Eltern. Ihre Fragen: „Wann heiratet ihr endlich?“, „Und, immer noch in der Agentur?“, „Wann kommen Kinder?“. Claude schlägt u. a. vor – charmant: „Wenn’s so weit ist, erfährst du’s als Erste.“, witzig: „Sobald wir uns auf die Playlist geeinigt haben.“, klare Grenze: „Das bleibt unser Thema. Wie war dein Jahr?“ – plus den Themenwechsel „Apropos – wer hat eigentlich den Nachtisch gemacht?“. Im Probelauf merkt Lena, dass sie bei der Job-Frage zu lange erklärt, und nimmt die kürzere Variante auf ihren Spickzettel.",
+   "check": [
+    "Jede Antwort passt in einen Satz und klingt nach dir, nicht nach Ratgeber.",
+    "Keine Antwort stellt jemanden bloß oder greift an – freundlich bleiben, Thema beenden.",
+    "Notfall-Plan steht und eine Vertrauensperson ist eingeweiht.",
+    "Spickzettel liegt als Notiz auf dem Handy."
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3",
+  "durationSec": 22.3,
+  "costUsd": 0.07,
+  "sha256": "3cd63d482bdf8b914cf21c9ed99e1647409b2a4a44c02d7e7d093abb8a7d09b9"
  }
 ]

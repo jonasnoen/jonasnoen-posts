@@ -1,0 +1,208 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Manrope;font-weight:800;src:url(node_modules/@fontsource/manrope/files/manrope-latin-800-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:700;src:url(node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2)}
+@font-face{font-family:Anton;src:url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:'Instrument Serif';font-style:italic;src:url(node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:Caveat;font-weight:700;src:url(node_modules/@fontsource/caveat/files/caveat-latin-700-normal.woff2)}
+@font-face{font-family:'Abril Fatface';src:url(node_modules/@fontsource/abril-fatface/files/abril-fatface-latin-400-normal.woff2)}
+@font-face{font-family:'Special Elite';src:url(node_modules/@fontsource/special-elite/files/special-elite-latin-400-normal.woff2)}
+@font-face{font-family:'Permanent Marker';src:url(node_modules/@fontsource/permanent-marker/files/permanent-marker-latin-400-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// ===== R023 · Stil-Experiment "papier-collage" =====
+// Bastel-Collage: Papiergrund, gerissene Papierschnipsel, Klebeband, Erpresserbrief-Buchstaben
+// (jeder Buchstabe ein eigener Schnipsel), Memoji als ausgeschnittener Sticker mit weißem Rand.
+// Schnittstelle wie engine/reel5: setup(words) -> END, render(t) -> JPEG, CUES, PH.
+const UI={follow1:'FOLG MIR FÜR MEHR',follow2:'CLAUDE-TIPPS',handle:'@jonas.noen',comment:'Kommentiere',dm:'→ Guide per DM'};
+const W=1080,H=1920,g=document.getElementById('c').getContext('2d');
+const C={ink:'#1d1a24',paper:'#efe6d6',white:'#fffdf7',cream:'#f6efe4',y:'#ffc65c',r:'#ef5a4c',v:'#8b6cf0',lav:'#cfc2ff',gr:'#3ccf8e',mint:'#cdeedd',pink:'#ffd3cb',blue:'#bfe0f5',news:'#e9e4d8',kraft:'#c9a678'};
+let WORDS=[],END=22;
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const cl=x=>Math.min(1,Math.max(0,x));
+function prand(i){const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x);}
+const clean=s=>s.replace(/[.,?:!'„“"–]/g,'').toLowerCase();
+function KW(word,n=1){let c=0;for(const w of WORDS){if(clean(w.text)===word.toLowerCase()){c++;if(c===n)return w.start;}}return 999;}
+function KWL(word){let r=999;for(const w of WORDS){if(clean(w.text)===word.toLowerCase())r=w.start;}return r;}
+function scaleAt(cx,cy,s,fn){g.save();g.translate(cx,cy);g.scale(s,s);g.translate(-cx,-cy);fn();g.restore();}
+function rotAt(cx,cy,a,fn){g.save();g.translate(cx,cy);g.rotate(a);g.translate(-cx,-cy);fn();g.restore();}
+// "Aufkleben": Schnipsel fällt leicht größer und schräger auf das Papier und setzt sich
+function slap(t,t0,cx,cy,rot,fn,d=.22){const x=cl((t-t0)/d);if(t<t0)return;const e=ease(x);g.save();g.globalAlpha=Math.min(1,x*3);
+  scaleAt(cx,cy,1+.14*(1-e),()=>rotAt(cx,cy,rot+(1-e)*.09,fn));g.restore();}
+function wrap(txt,font,maxW){g.font=font;const out=[];let line='';for(const wd of txt.split(' ')){const tryL=line?line+' '+wd:wd;if(g.measureText(tryL).width>maxW&&line){out.push(line);line=wd;}else line=tryL;}if(line)out.push(line);return out;}
+
+// ---------- Papier-Werkzeuge ----------
+// gerissene Kante: Polygon mit kleinen Zacken (deterministisch)
+function tornPath(x,y,w,h,seed,j=7){const P=[];const step=22;
+  for(let xx=0;xx<=w;xx+=step)P.push([x+xx,y+(prand(seed+xx)-.5)*j]);
+  for(let yy=0;yy<=h;yy+=step)P.push([x+w+(prand(seed+99+yy)-.5)*j,y+yy]);
+  for(let xx=w;xx>=0;xx-=step)P.push([x+xx,y+h+(prand(seed+199+xx)-.5)*j]);
+  for(let yy=h;yy>=0;yy-=step)P.push([x+(prand(seed+299+yy)-.5)*j,y+yy]);
+  g.beginPath();P.forEach(([a,b],i)=>i?g.lineTo(a,b):g.moveTo(a,b));g.closePath();}
+function scrap(x,y,w,h,fill,seed,{lines=false,grid=false,j=7,shadow=true}={}){
+  if(shadow){g.save();g.shadowColor='rgba(40,25,10,.28)';g.shadowBlur=16;g.shadowOffsetX=5;g.shadowOffsetY=9;tornPath(x,y,w,h,seed,j);g.fillStyle=fill;g.fill();g.restore();}
+  tornPath(x,y,w,h,seed,j);g.fillStyle=fill;g.fill();
+  if(lines||grid){g.save();tornPath(x,y,w,h,seed,j);g.clip();g.strokeStyle=grid?'rgba(80,120,200,.18)':'rgba(80,120,200,.28)';g.lineWidth=2;
+    for(let yy=y+70;yy<y+h;yy+=62){g.beginPath();g.moveTo(x,yy);g.lineTo(x+w,yy);g.stroke();}
+    if(grid)for(let xx=x+31;xx<x+w;xx+=62){g.beginPath();g.moveTo(xx,y);g.lineTo(xx,y+h);g.stroke();}
+    if(lines){g.strokeStyle='rgba(239,90,76,.45)';g.beginPath();g.moveTo(x+70,y);g.lineTo(x+70,y+h);g.stroke();}g.restore();}}
+// Klebeband-Streifen
+function tape(cx,cy,w,rot,col='rgba(255,236,170,.78)'){rotAt(cx,cy,rot,()=>{const h=46,x=cx-w/2,y=cy-h/2;g.beginPath();g.moveTo(x,y);
+  for(let i=0;i<=5;i++)g.lineTo(x+w+(i%2?-6:0),y+i*h/5);for(let i=5;i>=0;i--)g.lineTo(x+(i%2?6:0),y+i*h/5);g.closePath();g.fillStyle=col;g.fill();
+  g.strokeStyle='rgba(120,90,30,.12)';g.lineWidth=1.5;g.stroke();});}
+// Erpresserbrief-Schrift: jeder Buchstabe ein Schnipsel mit eigener Schrift/Farbe
+const RFONTS=[s=>`${s}px Anton`,s=>`${s*.95}px 'Abril Fatface'`,s=>`800 ${s*.9}px Manrope`,s=>`${s*.92}px 'Special Elite'`,s=>`${s*.9}px 'Permanent Marker'`,s=>`italic ${s*1.08}px 'Instrument Serif'`];
+const RCOL=[[C.white,C.ink],[C.ink,C.white],[C.y,C.ink],[C.news,C.ink],[C.r,C.white],[C.lav,C.ink],[C.white,C.r],[C.mint,C.ink],[C.pink,C.ink]];
+function ransomWidth(txt,size){let w=0;for(const ch of txt){if(ch===' '){w+=size*.32;continue;}w+=size*.74+6;}return w;}
+function ransom(t,txt,x,y,size,t0,{seed=1,stagger=.025,accent=null}={}){let cx=x;let i=0;
+  for(const ch of txt){if(ch===' '){cx+=size*.32;continue;}const k=seed*31+i;const f=RFONTS[Math.floor(prand(k)*RFONTS.length)](size);
+    let [bg,fg]=RCOL[Math.floor(prand(k+5)*RCOL.length)];if(accent&&prand(k+9)<.5)[bg,fg]=accent;
+    const bw=size*.74,bh=size*1.02,rot=(prand(k+3)-.5)*.16,dy=(prand(k+4)-.5)*size*.12;const px=cx,py=y+dy;
+    slap(t,t0+i*stagger,px+bw/2,py+bh/2,rot,()=>{scrap(px,py,bw,bh,bg,k*7,{j:5});g.font=f;g.fillStyle=fg;g.textAlign='center';g.textBaseline='middle';
+      // Buchstabe in den Schnipsel einpassen
+      let fs=1;const mw=g.measureText(ch).width;if(mw>bw*.86)fs=bw*.86/mw;g.save();g.translate(px+bw/2,py+bh*.53);g.scale(fs,fs);g.fillText(ch,0,0);g.restore();g.textAlign='left';g.textBaseline='alphabetic';},.16);
+    cx+=bw+6;i++;}
+  return cx;}
+function ransomFit(txt,maxW,size){while(ransomWidth(txt,size)>maxW&&size>40)size-=4;return size;}
+// Schreibmaschinen-Text auf Schnipsel
+function note(x,y,w,txt,size,font,col=C.ink,lh=1.22){const ls=wrap(txt,font(size),w);ls.forEach((l,i)=>{g.font=font(size);g.fillStyle=col;g.fillText(l,x,y+i*size*lh);});return ls.length;}
+const FT=s=>`${s}px 'Special Elite'`,FM=s=>`800 ${s}px Manrope`,FH=s=>`700 ${s}px Caveat`,FS=s=>`italic ${s}px 'Instrument Serif'`,FA=s=>`${s}px Anton`;
+// Stempel
+function stamp(t,t0,cx,cy,txt,size,col,rot=-.12){slap(t,t0,cx,cy,rot,()=>{g.font=FA(size);const w=g.measureText(txt).width+50,h=size*1.35;g.globalAlpha*=.88;g.strokeStyle=col;g.lineWidth=7;
+  g.strokeRect(cx-w/2,cy-h/2,w,h);g.fillStyle=col;g.textAlign='center';g.fillText(txt,cx,cy+size*.38);g.textAlign='left';},.18);}
+
+// ---------- Papiergrund (einmal vorberechnet): Papier + Körnung + ein paar ruhige Schnipsel am Rand ----------
+const BG=document.createElement('canvas');BG.width=W;BG.height=H;
+(function(){const b=BG.getContext('2d');b.fillStyle=C.paper;b.fillRect(0,0,W,H);
+  const id=b.getImageData(0,0,W,H),d=id.data;for(let i=0;i<d.length;i+=4){const n=(Math.random()-.5)*14;d[i]+=n;d[i+1]+=n;d[i+2]+=n-2;}b.putImageData(id,0,0);
+  // Fasern
+  b.strokeStyle='rgba(120,90,50,.07)';b.lineWidth=1.2;for(let i=0;i<500;i++){const x=Math.random()*W,y=Math.random()*H,a=Math.random()*6.3,l=6+Math.random()*16;b.beginPath();b.moveTo(x,y);b.lineTo(x+Math.cos(a)*l,y+Math.sin(a)*l);b.stroke();}
+  const gg=g;const old=g;})();
+function bgDecor(){// ruhige Deko-Schnipsel an den Rändern (nicht im Inhaltsbereich)
+  g.save();g.globalAlpha=.55;scrap(-40,1700,300,260,C.kraft,11,{shadow:false});scrap(860,-50,260,200,C.lav,12,{shadow:false});scrap(900,1760,240,220,C.pink,13,{shadow:false});g.restore();
+  // Konfetti-Punkte (gelocht)
+  g.save();g.globalAlpha=.5;[[60,90,C.y],[1010,300,C.r],[40,1100,C.v],[1030,1250,C.gr],[200,1860,C.y]].forEach(([x,y,c])=>{g.fillStyle=c;g.beginPath();g.arc(x,y,11,0,7);g.fill();});g.restore();}
+
+// ---------- Memoji als Sticker (weißer Rand, vorberechnet) ----------
+const IM={},STK={};window.IMGS_READY=false;
+function makeSticker(im){const pad=22,w=im.width+pad*2,h=im.height+pad*2;const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d');
+  const sil=document.createElement('canvas');sil.width=w;sil.height=h;const s=sil.getContext('2d');s.drawImage(im,pad,pad);s.globalCompositeOperation='source-in';s.fillStyle='#fff';s.fillRect(0,0,w,h);
+  x.shadowColor='rgba(40,25,10,.3)';x.shadowBlur=18;x.shadowOffsetY=10;for(let a=0;a<16;a++){const r=14;x.drawImage(sil,Math.cos(a/16*6.283)*r,Math.sin(a/16*6.283)*r);}
+  x.shadowColor='transparent';x.drawImage(im,pad,pad);return c;}
+function sticker(name,cx,bottom,w,rot=0){const s=STK[name];if(!s)return;const h=w*s.height/s.width;rotAt(cx,bottom-h/2,rot,()=>g.drawImage(s,cx-w/2,bottom-h,w,h));}
+Promise.all(['surprised','think','point','thumbs','wave'].filter(n=>(window.AVDATA||{})[n]).map(n=>new Promise(r=>{const i=new Image();i.onload=()=>{IM[n]=i;STK[n]=makeSticker(i);r();};i.src=window.AVDATA[n];}))).then(()=>window.IMGS_READY=true);
+
+// ---------- Phrasen ----------
+const PH=[
+ {a:0,b:4,label:'TEIL 22 · FAMILIENFEST'},
+ {kw:'DIE FRAGE',a:5,b:18,label:'// HEILIGABEND, 19:40'},
+ {kw:'DEINE LISTE',a:19,b:29,label:'// SCHRITT 1 · AUFSCHREIBEN'},
+ {kw:'3 KONTER',a:30,b:41,label:'// SCHRITT 2 · CLAUDE SCHREIBT'},
+ {kw:'NOTFALL-PLAN',a:42,b:49,label:'// SCHRITT 3 · NOTFALL'},
+ {kw:'',a:50,b:57,label:'// DER GUIDE'},
+ {kw:'',a:58,b:62,label:'// BIS ZUM NÄCHSTEN FEST'}];
+const T0=k=>k===0?0:WORDS[PH[k].a].start-.12;
+function phraseAt(t){let k=0;for(let i=0;i<PH.length;i++){if(t>=T0(i))k=i;}return k;}
+const PROGRESS={items:[{label:'Fragen',t:()=>KW('fragen')},{label:'Konter',t:()=>KW('konter')},{label:'Plan',t:()=>KW('plan')}]};
+const done=t=>PROGRESS.items.filter(it=>t>=it.t()).length;
+function header(t,k){const p=PH[k];
+  // Label als Etikettenband oben links
+  slap(t,k===0?-1:T0(k),300,160,-.015,()=>{g.font=FT(38);const w=g.measureText(p.label).width+50;scrap(62,124,w,70,C.ink,500+k,{j:4});g.fillStyle=C.white;g.fillText(p.label,86,172);},.16);
+  if(k>=2&&k<=4){g.font=FT(38);g.textAlign='right';g.fillStyle=C.ink;g.fillText(`SCHRITT ${Math.max(1,done(t))}/3`,1010,172);g.textAlign='left';}
+  if(!p.kw)return;const sz=ransomFit(p.kw,930,118);ransom(t,p.kw,72,250,sz,T0(k)+.04,{seed:40+k});}
+function progressCard(t,k){const x=70,y=1440,w=640,h=200;slap(t,T0(2),x+w/2,y+h/2,-.012,()=>{scrap(x,y,w,h,C.white,777,{lines:false});tape(x+w/2,y-4,180,.04);
+  g.font=FT(36);g.fillStyle=C.v;g.fillText('DEIN SPICKZETTEL',x+30,y+64);
+  PROGRESS.items.forEach((it,i)=>{const bx=x+30+i*204,by=y+96,on=t>=it.t();g.lineWidth=5;g.strokeStyle=C.ink;g.fillStyle=on?C.y:C.white;g.fillRect(bx,by,52,52);g.strokeRect(bx,by,52,52);
+    if(on){const s=ease(cl((t-it.t())/.2));scaleAt(bx+26,by+26,.6+.4*s,()=>{g.lineWidth=8;g.strokeStyle=C.r;g.lineCap='round';g.beginPath();g.moveTo(bx+10,by+28);g.lineTo(bx+22,by+42);g.lineTo(bx+46,by+8);g.stroke();});}
+    g.font=FH(46);g.fillStyle=C.ink;g.fillText(it.label,bx+62,by+40);});},.2);}
+// kleines Memoji-Sticker unten rechts (nicht im Hook, nicht im Outro)
+const POSE=[null,'think','point','point','thumbs','point',null];
+
+// ---------- Szenen pro Phrase (Inhalt y≈430–1400) ----------
+function p0(t){// Hook groß: Satz als Erpresserbrief + großes Memoji-Sticker
+  const lines=[['DIESE','ANTWORTEN'],['ÜBERLEBEN','JEDES'],['WEIHNACHTS-','ESSEN.']];
+  const tw=[0,.278,.835,1.391,1.739,1.739];let y=300,i=0;
+  lines.forEach((ln,li)=>{const txt=ln.join(' ');const sz=ransomFit(txt,960,li===2?140:126);ransom(t,txt,540-ransomWidth(txt,sz)/2,y,sz,-1,{seed:li+3,stagger:.018,accent:li===2?[C.r,C.white]:null});y+=sz*1.18;});
+  slap(t,-1,540,1260,.02,()=>{scrap(170,900,740,720,C.kraft,61,{j:9});tape(260,910,190,-.5);tape(820,920,190,.45);},.25);
+  slap(t,-1,540,1300,-.03,()=>sticker('surprised',540,1660,760,-.03),.25);
+  stamp(t,1.9,830,980,'GERETTET',62,C.r,.16);}
+function p1(t){const t0=T0(1)+.04;// Ergebnis zuerst: die Frage + drei fertige Konter
+  slap(t,t0,540,520,-.02,()=>{scrap(110,430,860,190,C.white,71);tape(540,432,200,-.03);
+    g.font=FT(34);g.fillStyle=C.r;g.fillText('TANTE GERDA FRAGT:',150,490);g.font=FS(66);g.fillStyle=C.ink;g.fillText('„Und, wann heiratet ihr endlich?“',150,570);});
+  const cards=[['CHARMANT',C.mint,'„Wenn’s so weit ist, erfährst du’s als Erste.“',T0(1)+.35,'charmant'],
+               ['WITZIG',C.y,'„Sobald wir uns auf die Playlist geeinigt haben.“',T0(1)+.75,'witzig'],
+               ['KLARE GRENZE',C.lav,'„Das bleibt unser Thema. Wie war dein Jahr?“',T0(1)+1.15,'grenze']];
+  cards.forEach(([lab,col,txt,ta,kw],i)=>{const y=690+i*240,x=i%2?150:110,rot=[.015,-.012,.01][i];
+    slap(t,ta,540,y+100,rot,()=>{scrap(x,y,820,205,col,80+i);
+      const hot=t>=KW(kw)-.05;g.font=FA(40);const lw=g.measureText(lab).width+30;g.fillStyle=hot?C.ink:'rgba(29,26,36,.85)';g.fillRect(x+26,y+22,lw,54);g.fillStyle=hot?C.y:C.white;g.fillText(lab,x+41,y+64);
+      note(x+30,y+130,760,txt,44,FM,C.ink,1.15);});});
+  if(t>KW('grenze'))stamp(t,KW('grenze')+.1,850,690,'FERTIG',50,C.r,.18);}
+function p2(t){const t0=T0(2)+.04;// Liste auf Collegeblock-Papier
+  slap(t,t0,540,900,-.018,()=>{scrap(110,430,860,900,C.white,91,{lines:true,j:6});tape(250,440,200,-.2);tape(830,440,200,.18);
+    g.font=FT(38);g.fillStyle=C.ink;g.fillText('Fragen, vor denen ich mich drücke:',200,550);
+    const qs=['Und, was macht der Job?','Immer noch Single?','Wann kommen Kinder?','Was wählst du eigentlich?'];
+    const tq=KW('listest')-.1;qs.forEach((q,i)=>{const ta=tq+i*.32;if(t<ta)return;const x=cl((t-ta)/.3);g.save();g.beginPath();g.rect(180,600+i*150,760*x+40,150);g.clip();
+      g.font=FH(74);g.fillStyle=['#2b3a8c','#2b3a8c','#2b3a8c','#2b3a8c'][i];g.fillText((i+1)+'. '+q,200,700+i*150);g.restore();});
+    if(t>KW('drückst')){const s=ease(cl((t-KW('drückst'))/.3));g.strokeStyle=C.r;g.lineWidth=7;g.beginPath();g.ellipse(560,1000,395*s+10,70,-.03,0,6.283*s);g.stroke();}});
+  if(t>KW('drückst')+.2)slap(t,KW('drückst')+.2,860,1290,.1,()=>{scrap(740,1240,250,100,C.y,97,{j:5});g.font=FH(52);g.fillStyle=C.ink;g.fillText('die Härteste',760,1306);},.18);}
+function p3(t){const t0=T0(3)+.04;// Matrix: jede Frage -> 3 Konter-Schnipsel + Themenwechsel-Band
+  const qs=['Der Job?','Single?','Kinder?'],cols=[C.mint,C.y,C.lav];
+  qs.forEach((q,i)=>{const y=440+i*230,ta=t0+i*.12;
+    slap(t,ta,230,y+90,-.02+i*.015,()=>{scrap(80,y,300,180,C.white,110+i);g.font=FH(62);g.fillStyle='#2b3a8c';g.fillText(q,108,y+112);},.18);
+    const tc=KW('konter')-.15+i*.18;[0,1,2].forEach(j=>{const x=410+j*200;slap(t,tc+j*.06,x+90,y+90,(prand(i*3+j)-.5)*.1,()=>{scrap(x,y+8,180,165,cols[j],130+i*3+j,{j:5});
+      g.font=FA(30);g.fillStyle=C.ink;g.fillText(['CHARMANT','WITZIG','GRENZE'][j],x+18,y+52);
+      g.save();g.filter='blur(5px)';g.globalAlpha*=.55;g.fillStyle=C.ink;for(let k=0;k<3;k++)g.fillRect(x+18,y+82+k*28,k===2?90:140,12);g.restore();},.16);});});
+  const tw=KW('satz')-.1;slap(t,tw,540,1250,-.015,()=>{scrap(80,1150,920,200,C.ink,150,{j:6});tape(160,1150,150,-.4);
+    g.font=FT(34);g.fillStyle=C.y;g.fillText('THEMENWECHSEL:',120,1210);g.font=FS(54);g.fillStyle=C.white;g.fillText('„Apropos – wer hat den Nachtisch gemacht?“',120,1290);},.2);}
+function p4(t){const t0=T0(4)+.04;// Notfall-Plan: drei Schritte auf rotem Grund
+  slap(t,t0,540,880,.012,()=>{scrap(90,430,900,900,C.r,171,{j:9});tape(540,436,240,.02);});
+  const st=[['1','Einmal freundlich wiederholen.'],['2','Thema wechseln oder in der Küche helfen.'],['3','Vorher eine Person einweihen, die dich rausholt.']];
+  const ts=T0(4)+.3;st.forEach(([n,txt],i)=>{const y=520+i*260,ta=ts+i*.32;slap(t,ta,540,y+110,(i-1)*.015,()=>{scrap(140,y,800,220,C.white,180+i);
+    g.fillStyle=C.ink;g.beginPath();g.arc(225,y+110,56,0,7);g.fill();g.font=FA(72);g.textAlign='center';g.fillStyle=C.y;g.fillText(n,225,y+136);g.textAlign='left';
+    const lines=wrap(txt,FM(46),620);lines.forEach((l,j)=>{g.font=FM(46);g.fillStyle=C.ink;g.fillText(l,310,y+(lines.length>1?96:128)+j*56);});},.2);});
+  if(t>KW('lässt'))stamp(t,KW('lässt'),830,1300,'GEPLANT',56,C.ink,-.14);}
+// CTA: "Kommentiere PROMPT → Guide per DM" als Papier-Pille (abschaltbar mit window.NO_PROMPT_CTA für LinkedIn)
+function promptCta(t){if(window.NO_PROMPT_CTA)return;const ts=KWL('prompt')-.1;if(t<ts)return;
+  slap(t,ts,540,1345,-.01,()=>{scrap(100,1275,880,140,C.white,301,{j:6});tape(160,1280,140,-.35);tape(920,1280,140,.35);
+    g.font=FM(44);g.fillStyle=C.ink;g.fillText(UI.comment,140,1360);const w1=g.measureText(UI.comment+' ').width;
+    g.font=FA(70);g.fillStyle=C.r;g.fillText('PROMPT',140+w1,1370);const w2=g.measureText('PROMPT ').width;
+    g.font=FM(38);g.fillStyle=C.ink;g.fillText(UI.dm,140+w1+w2,1358);},.22);}
+function p5(t){const t0=T0(5)+.04;// Guide-Stapel mit 3 Prompts (Inhalt verwischt) + großes PROMPT
+  ['PROMPT 3 · SPICKZETTEL','PROMPT 2 · PROBELAUF','PROMPT 1 · KONTER'].forEach((n,i)=>{const x=150+i*40,y=640+i*120,ta=t0+i*.12;
+    slap(t,ta,x+350,y+165,(i-1)*.03,()=>{scrap(x,y,700,330,[C.blue,C.pink,C.white][i],320+i);g.font=FA(46);g.fillStyle=C.ink;g.fillText(n,x+36,y+80);
+      g.save();g.filter='blur(6px)';g.globalAlpha*=.55;g.fillStyle=C.ink;for(let k=0;k<4;k++)g.fillRect(x+36,y+130+k*44,k%2?380:520,14);g.restore();},.18);});
+  const sz=150;ransom(t,'PROMPT',540-ransomWidth('PROMPT',sz)/2,440,sz,KWL('prompt')-.14,{seed:77,stagger:.03,accent:[C.r,C.white]});
+  promptCta(t);}
+function outro(t,t0){// Folgen-Karte, Memoji winkt hinter der Karte hervor (wird vorher gezeichnet)
+  slap(t,t0+.05,540,1020,-.015,()=>{scrap(110,790,860,460,C.white,401,{j:8});tape(250,800,200,-.3);tape(830,800,200,.3);
+    const s1=ransomFit(UI.follow1,780,84);ransom(t,UI.follow1,540-ransomWidth(UI.follow1,s1)/2,850,s1,t0+.1,{seed:91,stagger:.012});
+    const s2=ransomFit(UI.follow2,780,104);ransom(t,UI.follow2,540-ransomWidth(UI.follow2,s2)/2,975,s2,t0+.25,{seed:93,stagger:.012,accent:[C.y,C.ink]});
+    g.font=FT(58);g.textAlign='center';g.fillStyle=C.ink;g.fillText(UI.handle,540,1190);g.textAlign='left';},.25);
+  promptCta(t);}
+const PROPS=[p0,p1,p2,p3,p4,p5];
+window.loopNeeded=()=>null;window.setLoop=()=>Promise.resolve();window.avatarPlan=()=>[];
+function frame(t){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';g.drawImage(BG,0,0);bgDecor();const k=phraseAt(t),t0=T0(k);
+  const tf=KW('folg')-.12,outroOn=t>=tf;
+  if(k<PROPS.length&&!outroOn){const push=1+.012*cl((t-t0)/2.5);scaleAt(540,900,push,()=>PROPS[k](t));}
+  else{// Memoji winkt hinter der Karte hervor
+    const m=ease(cl((t-tf-.3)/.45));if(m>0&&STK.wave){g.save();g.beginPath();g.rect(0,0,W,800);g.clip();const s=STK.wave,w=560,h=w*s.height/s.width;g.drawImage(s,540-w/2,900-h*m,w,h);g.restore();}
+    outro(t,tf);}
+  const pose=POSE[k];if(pose&&!outroOn){const ts=T0(k);slap(t,ts,900,1580,.04,()=>sticker(pose,900,1700,300,.04),.15);}
+  header(t,k);if(k>=2&&k<=4)progressCard(t,k);}
+// Sounds
+function buildCues(){const q=[];const add=(t,n,v)=>{if(t<900)q.push({t:Math.max(0,t),name:n,vol:v||1});};
+  add(0,'impact',.9);add(.25,'pop',.5);add(1.9,'stamp',.6);
+  for(let k=1;k<PH.length;k++)add(T0(k)-.08,'whoosh',.35);
+  add(T0(1)+.35,'pop',.55);add(T0(1)+.75,'pop',.55);add(T0(1)+1.15,'pop',.55);add(KW('grenze')+.1,'stamp',.55);add(KW('charmant'),'click',.5);add(KW('witzig'),'click',.5);
+  const tq=KW('listest')-.1;[0,1,2,3].forEach(i=>add(tq+i*.32,'click',.5));add(KW('drückst')+.2,'pop',.5);
+  [0,1,2].forEach(i=>add(KW('konter')-.15+i*.18,'pop',.45));add(KW('satz')-.1,'sparkle',.55);
+  const ts=T0(4)+.3;[0,1,2].forEach(i=>add(ts+i*.32,'pop',.5));add(KW('lässt'),'stamp',.55);
+  add(KW('fragen'),'ding',.35);add(KW('konter'),'ding',.35);add(KW('plan'),'ding',.35);
+  add(T0(5)+.04,'pop',.5);add(KWL('prompt')-.1,'impact',.6);
+  add(KW('folg')+.1,'outro',.6);
+  q.sort((a,b)=>a.t-b.t);const out=[];for(const c of q){if(!out.some(o=>o.name===c.name&&Math.abs(o.t-c.t)<.15))out.push(c);}return out;}
+window.setup=(words)=>{WORDS=words;END=WORDS[WORDS.length-1].end+1.6;window.CUES=buildCues();return END;};
+window.render=(t)=>{frame(t);return g.canvas.toDataURL('image/jpeg',.9);};
+</script></body></html>
