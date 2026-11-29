@@ -1,0 +1,337 @@
+[
+{
+"text": "These",
+"start": 0.0,
+"end": 0.209
+},
+{
+"text": "comebacks",
+"start": 0.278,
+"end": 0.626
+},
+{
+"text": "survive",
+"start": 0.696,
+"end": 1.183
+},
+{
+"text": "any",
+"start": 1.322,
+"end": 1.461
+},
+{
+"text": "holiday",
+"start": 1.53,
+"end": 1.809
+},
+{
+"text": "dinner.",
+"start": 1.878,
+"end": 2.504
+},
+{
+"text": "\"So,",
+"start": 2.643,
+"end": 2.852
+},
+{
+"text": "when",
+"start": 3.13,
+"end": 3.2
+},
+{
+"text": "are",
+"start": 3.235,
+"end": 3.27
+},
+{
+"text": "you",
+"start": 3.339,
+"end": 3.409
+},
+{
+"text": "two",
+"start": 3.513,
+"end": 3.617
+},
+{
+"text": "finally",
+"start": 3.687,
+"end": 3.965
+},
+{
+"text": "getting",
+"start": 4.035,
+"end": 4.174
+},
+{
+"text": "married?\"",
+"start": 4.243,
+"end": 4.765
+},
+{
+"text": "Boom:",
+"start": 4.939,
+"end": 5.496
+},
+{
+"text": "three",
+"start": 5.565,
+"end": 5.704
+},
+{
+"text": "answers.",
+"start": 5.774,
+"end": 6.33
+},
+{
+"text": "Charming,",
+"start": 6.47,
+"end": 7.026
+},
+{
+"text": "funny,",
+"start": 7.096,
+"end": 7.583
+},
+{
+"text": "or",
+"start": 7.652,
+"end": 7.722
+},
+{
+"text": "a",
+"start": 7.791,
+"end": 7.861
+},
+{
+"text": "clear",
+"start": 7.93,
+"end": 8.07
+},
+{
+"text": "boundary.",
+"start": 8.139,
+"end": 8.765
+},
+{
+"text": "Here's",
+"start": 8.835,
+"end": 8.974
+},
+{
+"text": "how:",
+"start": 9.078,
+"end": 9.461
+},
+{
+"text": "you",
+"start": 9.53,
+"end": 9.6
+},
+{
+"text": "list",
+"start": 9.704,
+"end": 9.809
+},
+{
+"text": "the",
+"start": 9.843,
+"end": 9.878
+},
+{
+"text": "questions",
+"start": 9.948,
+"end": 10.365
+},
+{
+"text": "you",
+"start": 10.435,
+"end": 10.504
+},
+{
+"text": "dread.",
+"start": 10.539,
+"end": 11.13
+},
+{
+"text": "Claude",
+"start": 11.2,
+"end": 11.409
+},
+{
+"text": "writes",
+"start": 11.548,
+"end": 11.687
+},
+{
+"text": "three",
+"start": 11.757,
+"end": 11.896
+},
+{
+"text": "comebacks",
+"start": 11.965,
+"end": 12.313
+},
+{
+"text": "for",
+"start": 12.383,
+"end": 12.452
+},
+{
+"text": "each,",
+"start": 12.522,
+"end": 12.939
+},
+{
+"text": "plus",
+"start": 13.078,
+"end": 13.217
+},
+{
+"text": "a",
+"start": 13.287,
+"end": 13.322
+},
+{
+"text": "line",
+"start": 13.357,
+"end": 13.565
+},
+{
+"text": "to",
+"start": 13.635,
+"end": 13.704
+},
+{
+"text": "change",
+"start": 13.809,
+"end": 13.913
+},
+{
+"text": "the",
+"start": 13.983,
+"end": 14.052
+},
+{
+"text": "subject.",
+"start": 14.261,
+"end": 14.678
+},
+{
+"text": "And",
+"start": 14.783,
+"end": 14.887
+},
+{
+"text": "a",
+"start": 14.933,
+"end": 14.98
+},
+{
+"text": "plan",
+"start": 15.026,
+"end": 15.235
+},
+{
+"text": "if",
+"start": 15.304,
+"end": 15.374
+},
+{
+"text": "someone",
+"start": 15.513,
+"end": 15.652
+},
+{
+"text": "won't",
+"start": 15.722,
+"end": 15.861
+},
+{
+"text": "let",
+"start": 15.93,
+"end": 16.0
+},
+{
+"text": "it",
+"start": 16.035,
+"end": 16.07
+},
+{
+"text": "go.",
+"start": 16.139,
+"end": 16.626
+},
+{
+"text": "Comment",
+"start": 16.765,
+"end": 16.904
+},
+{
+"text": "PROMPT",
+"start": 16.974,
+"end": 17.252
+},
+{
+"text": "and",
+"start": 17.287,
+"end": 17.322
+},
+{
+"text": "I'll",
+"start": 17.391,
+"end": 17.461
+},
+{
+"text": "send",
+"start": 17.53,
+"end": 17.67
+},
+{
+"text": "you",
+"start": 17.704,
+"end": 17.739
+},
+{
+"text": "the",
+"start": 17.809,
+"end": 17.878
+},
+{
+"text": "full",
+"start": 17.948,
+"end": 18.017
+},
+{
+"text": "guide.",
+"start": 18.087,
+"end": 18.643
+},
+{
+"text": "Follow",
+"start": 18.783,
+"end": 18.922
+},
+{
+"text": "for",
+"start": 18.991,
+"end": 19.13
+},
+{
+"text": "more",
+"start": 19.2,
+"end": 19.27
+},
+{
+"text": "Claude",
+"start": 19.339,
+"end": 19.548
+},
+{
+"text": "prompts.",
+"start": 19.617,
+"end": 20.174
+}
+]

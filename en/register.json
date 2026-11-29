@@ -2193,5 +2193,88 @@
         "firstComment": true
       }
     }
+  },
+  {
+    "id": "E017",
+    "type": "reel",
+    "createdAt": "2026-11-29",
+    "status": "sending",
+    "format": "experiment",
+    "style": "papier-collage",
+    "series": "Claude Codes Part 17",
+    "fromDe": "R023",
+    "topic": "Comebacks for the holiday dinner: list the questions you dread → 3 answers per question (charming, funny, clear boundary) + change-the-subject line + backup plan → dry run → cheat sheet for your phone",
+    "angle": "Spoken situation at the table (different from E004: written messages). Style experiment paper collage (first time on the EN channel): torn paper scraps, tape, ransom-note letters, notepad, stamps, memoji as cut-out sticker; result (question + 3 finished answers) from second 2.5. Holiday season internationally (any holiday/family get-together, no country-specific content).",
+    "hook": "These comebacks survive any holiday dinner.",
+    "themaQuelle": "register.json R023",
+    "source": "Pure prompt technique, no product claims about Claude, no numbers. Example (Maya, Aunt Linda, answers) is made up and labelled EXAMPLE in the guide.",
+    "voice": "Jonas Noen (ElevenLabs clone, eleven_v4), tempo 1.15",
+    "lipsync": "none (style experiment without face; memoji as sticker, waves in the outro)",
+    "file": "en/reels/E017/reel.mp4",
+    "fileLinkedin": "en/reels/E017/reel_linkedin.mp4",
+    "tiktokTitle": "These comebacks survive any holiday dinner",
+    "caption": "These comebacks survive any holiday dinner. 🎄\n\n\"So, when are you two finally getting married?\" – and suddenly the whole table is looking at you.\n\nThis year you're ready:\n👉 You write down the questions you dread\n👉 Claude gives you three comebacks for each: charming, funny or a clear boundary\n👉 Plus a line to change the subject and a backup plan if someone won't let it go\n\nI built you the whole flow – 3 prompts, including a dry run where Claude plays your relatives and a cheat sheet for your phone. Save this before the holidays.\n\nComment PROMPT and I'll send you the full guide.\n\n#ClaudeAI #AIPrompts #HolidaySeason #FamilyDinner #AITools",
+    "captionX": "These comebacks survive any holiday dinner 🎄 List the questions you dread → Claude writes 3 answers for each (charming, funny, clear boundary) + a backup plan. Comment PROMPT for the guide",
+    "captionLinkedIn": "The holidays bring good food – and questions nobody wants to answer: job, relationship, kids, politics. Unprepared, we tend to over-explain or get sharper than we meant to.\n\nMy approach with Claude: I write down the questions I'd rather avoid and describe who's at the table. Claude gives me three one-sentence answers per question – charming, funny or a clear boundary – plus a line to change the subject and a three-step plan in case someone keeps pushing.\n\nThe real value comes next: Claude plays the relatives in a dry run and asks follow-up questions. That's where you notice which lines actually work for you. What's left is a short cheat sheet on your phone.\n\nWhich question at family gatherings makes you sweat the most?\n\nFull guide with all prompts → link in the first comment 👇",
+    "vorlage": {
+      "titel": "Holiday dinner comebacks (guide with 3 prompts)",
+      "text": "You're my coach for relaxed family get-togethers. At the next one (occasion: ___) I know I'll get questions I'd rather avoid. Help me answer them in a light, friendly way – no fights, and without pretending to be someone I'm not.\n\nAbout me (only what you need to know): ___\nWho's at the table and what they're like (e.g. curious aunt, uncle who loves a debate): ___\nThe questions I dread (one per line):\n___\nWhat I definitely don't want to share: ___\n\nDo it like this:\n1. For EVERY question, write three answers I can say in one sentence: CHARMING (warm, no details), FUNNY (defuses it with humor, never hurtful), CLEAR BOUNDARY (friendly but unmistakable – the topic is closed).\n2. For each question, give me one natural line to change the subject (a question back or a new topic).\n3. BACKUP PLAN: what do I say or do if someone won't let it go after my answer? Three levels: repeat kindly, change the subject or step out for a moment, and what I can agree on beforehand with someone I trust.\n4. For each question, mark the answer that fits my family best and say in one sentence why.\n\nRules: short, spoken sentences that people actually say at a dinner table. No lecturing, no counter-attacks, nothing that embarrasses anyone. Output as a table: Question | Charming | Funny | Clear boundary | Change the subject – with the backup plan below it.",
+      "hinweis": "Paste it into a new chat a few days before the get-together, fill in the occasion, the people at the table and your questions – you get a table with three answers per question plus a backup plan."
+    },
+    "guide": {
+      "titel": "Guide: Comebacks for the holiday dinner",
+      "ziel": "Answer the questions you dread at family get-togethers with a smile: three answers per question (charming, funny, clear boundary), a line to change the subject and a plan in case someone won't let it go.",
+      "schritte": [
+        {
+          "titel": "Collect the questions.",
+          "text": "Be honest: which questions make your stomach drop just thinking about the holidays – job, relationship, kids, money, politics? Add a line on who's at the table and what they're like."
+        },
+        {
+          "titel": "Get your comebacks.",
+          "text": "Paste Prompt 1 into a new chat and fill in the gaps. You get a table with three answers per question, a change-the-subject line and a three-level backup plan."
+        },
+        {
+          "titel": "Pick what sounds like you.",
+          "text": "Cross out anything you'd never say and let Claude rewrite single lines in your tone. An answer that fits you lands more relaxed at the table than the funniest one."
+        },
+        {
+          "titel": "Practise out loud.",
+          "text": "With Prompt 2, Claude plays your relatives and asks follow-ups. You'll notice which lines work and where you still start justifying yourself."
+        },
+        {
+          "titel": "Take the cheat sheet with you.",
+          "text": "Prompt 3 turns it into a note for your phone. And: brief one person beforehand who can call you into the kitchen if needed."
+        }
+      ],
+      "prompts": [
+        {
+          "titel": "Comeback table + backup plan",
+          "text": "You're my coach for relaxed family get-togethers. At the next one (occasion: ___) I know I'll get questions I'd rather avoid. Help me answer them in a light, friendly way – no fights, and without pretending to be someone I'm not.\n\nAbout me (only what you need to know): ___\nWho's at the table and what they're like (e.g. curious aunt, uncle who loves a debate): ___\nThe questions I dread (one per line):\n___\nWhat I definitely don't want to share: ___\n\nDo it like this:\n1. For EVERY question, write three answers I can say in one sentence: CHARMING (warm, no details), FUNNY (defuses it with humor, never hurtful), CLEAR BOUNDARY (friendly but unmistakable – the topic is closed).\n2. For each question, give me one natural line to change the subject (a question back or a new topic).\n3. BACKUP PLAN: what do I say or do if someone won't let it go after my answer? Three levels: repeat kindly, change the subject or step out for a moment, and what I can agree on beforehand with someone I trust.\n4. For each question, mark the answer that fits my family best and say in one sentence why.\n\nRules: short, spoken sentences that people actually say at a dinner table. No lecturing, no counter-attacks, nothing that embarrasses anyone. Output as a table: Question | Charming | Funny | Clear boundary | Change the subject – with the backup plan below it.",
+          "wann": "A few days before the get-together, once per family/occasion."
+        },
+        {
+          "titel": "Dry run at the table",
+          "text": "Now let's practise. Play the people at my table one after another and ask me the questions from the table – the way they really would, including follow-ups. Only one question at a time, then wait for my answer.\nAfter each answer: short feedback (came across relaxed / too defensive / too harsh) and, if needed, a better line I can repeat.\nAfter 5 rounds: my 3 strongest lines to remember and the one question where I still sound unsure.",
+          "wann": "Right after, in the same chat – to practise out loud."
+        },
+        {
+          "titel": "Cheat sheet for your phone",
+          "text": "Turn all of this into a cheat sheet for my phone: for each question only my favourite line (max. 10 words) plus the change-the-subject line, and below that the backup plan in 3 bullet points. At the very end, one sentence I can use to politely step out of any conversation. No explanations, just the sheet.",
+          "wann": "At the end, in the same chat – save the result as a note."
+        }
+      ],
+      "beispiel": "EXAMPLE (made up): Maya, 31, spends the holidays at her parents' place. Her questions: \"So, when are you two finally getting married?\", \"Still at that agency?\", \"When are we getting grandkids?\". Claude suggests, among others – charming: \"When there's news, you'll be the first to know.\", funny: \"As soon as we agree on the playlist.\", clear boundary: \"That's our thing. How was your year?\" – plus the subject change \"By the way – who made dessert?\". In the dry run Maya notices she over-explains on the job question and puts the shorter version on her cheat sheet.",
+      "check": [
+        "Every answer fits in one sentence and sounds like you, not like a self-help book.",
+        "No answer embarrasses or attacks anyone – stay friendly, close the topic.",
+        "Backup plan is ready and one trusted person is in the loop.",
+        "Cheat sheet is saved as a note on your phone."
+      ]
+    },
+    "music": "assets/music/lofi-105.mp3",
+    "durationSec": 21.8,
+    "costUsd": 0.07,
+    "sha256": "07d1fd4d8978031d17557d107af4f60fb9bc8484726496f12542ebf7b23a75dc",
+    "plannedFor": "2026-11-29T20:30:00+01:00"
   }
 ]
