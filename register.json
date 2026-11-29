@@ -2590,7 +2590,7 @@
   "id": "R023",
   "type": "reel",
   "createdAt": "2026-11-29",
-  "status": "sending",
+  "status": "scheduled",
   "format": "experiment",
   "style": "papier-collage",
   "series": "Claude-Codes Teil 22",
@@ -2664,6 +2664,37 @@
   "music": "assets/music/lofi-105.mp3",
   "durationSec": 22.3,
   "costUsd": 0.07,
-  "sha256": "3cd63d482bdf8b914cf21c9ed99e1647409b2a4a44c02d7e7d093abb8a7d09b9"
+  "sha256": "3cd63d482bdf8b914cf21c9ed99e1647409b2a4a44c02d7e7d093abb8a7d09b9",
+  "plannedFor": "2026-11-29T18:30:00+01:00",
+  "mediaCommit": "e346fe194d74a8e2d0900af7082673d1adaa56a5",
+  "metricool": {
+   "postId": 446611346,
+   "uuid": "-8965732535292115956",
+   "publishAt": "2026-11-29T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 446611346,
+    "scheduledAt": "2026-11-29T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 446611346,
+    "scheduledAt": "2026-11-29T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 446611369,
+    "uuid": "4102586207158159873",
+    "scheduledAt": "2026-11-29T18:30:00+01:00",
+    "file": "reels/R023/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
