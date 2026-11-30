@@ -2701,7 +2701,7 @@
   "id": "R024",
   "type": "reel",
   "createdAt": "2026-11-30",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 163.7,
   "series": "Claude-Codes Teil 23",
@@ -2775,7 +2775,37 @@
   "music": "assets/music/groove-115.mp3",
   "durationSec": 16.8,
   "costUsd": 0.17,
-  "plannedFor": null,
-  "sha256": "b2cc7982464e0a9bc6becba22ab7850af533afc3d9213de08d6f158b8ef9f03c"
+  "plannedFor": "2026-11-30T18:30:00+01:00",
+  "sha256": "b2cc7982464e0a9bc6becba22ab7850af533afc3d9213de08d6f158b8ef9f03c",
+  "mediaCommit": "8a7cb839ead656152f5cc0e09ae1c291a9ac74b0",
+  "metricool": {
+   "postId": 448109223,
+   "uuid": "-66181701508642186",
+   "publishAt": "2026-11-30T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 448109223,
+    "scheduledAt": "2026-11-30T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 448109223,
+    "scheduledAt": "2026-11-30T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 448109303,
+    "uuid": "-1588865868142788545",
+    "scheduledAt": "2026-11-30T18:30:00+01:00",
+    "file": "reels/R024/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
