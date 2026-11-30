@@ -2317,7 +2317,7 @@
     "id": "E018",
     "type": "reel",
     "createdAt": "2026-11-30",
-    "status": "sending",
+    "status": "scheduled",
     "format": "creme",
     "faceOffset": 14.7,
     "series": "Claude Codes Part 18",
@@ -2393,6 +2393,36 @@
     "music": "assets/music/groove-115.mp3",
     "costUsd": 0.17,
     "durationSec": 16.3,
-    "sha256": "b6abdbc41aefde24fa49d1f00547d975219dd58fd5a5aa28444f49e88858bf44"
+    "sha256": "b6abdbc41aefde24fa49d1f00547d975219dd58fd5a5aa28444f49e88858bf44",
+    "plannedFor": "2026-11-30T20:30:00+01:00",
+    "mediaCommit": "dc29a0df2066aa577d931129432b95161b6fb8a5",
+    "platforms": {
+      "instagram": {
+        "status": "scheduled",
+        "metricoolPostId": 448218288,
+        "uuid": "-5963571348470478600",
+        "scheduledAt": "2026-11-30T20:30:00+01:00"
+      },
+      "tiktok": {
+        "status": "scheduled",
+        "metricoolPostId": 448218288,
+        "uuid": "-5963571348470478600",
+        "scheduledAt": "2026-11-30T20:30:00+01:00"
+      },
+      "x": {
+        "status": "scheduled",
+        "metricoolPostId": 448218311,
+        "uuid": "-306018499967497382",
+        "scheduledAt": "2026-11-30T20:30:00+01:00"
+      },
+      "linkedin": {
+        "status": "scheduled",
+        "metricoolPostId": 448218330,
+        "uuid": "-1327301585627168573",
+        "scheduledAt": "2026-11-30T20:30:00+01:00",
+        "file": "en/reels/E018/reel_linkedin.mp4",
+        "firstComment": true
+      }
+    }
   }
 ]
