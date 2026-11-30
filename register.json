@@ -2696,5 +2696,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R024",
+  "type": "reel",
+  "createdAt": "2026-11-30",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 163.7,
+  "series": "Claude-Codes Teil 23",
+  "topic": "WLAN-Doktor: Speedtest-Werte, Router-Modell und Standort eingeben → Urteil (WLAN, Standort oder Anschluss/Anbieter), 3 Ursachen nach Rangfolge, Plan Schritt für Schritt; Prompt 2 begleitet beim Abarbeiten, Prompt 3 schreibt die Störungsmeldung an den Anbieter",
+  "angle": "Claude als Diagnose-Helfer für ein Alltags-Technikproblem (kein Schreib-Thema). Ehrlich: Claude misst nichts selbst, es wertet die eigenen Messwerte aus. Neues Thema, keine Überschneidung mit R018 (Ordner aufräumen) oder R016 (Amtsbrief).",
+  "hook": "Dieser Prompt findet raus, warum dein WLAN lahmt.",
+  "themaQuelle": "themen/de.md T16 (Themen-Radar 30.11.2026)",
+  "source": "WLAN-Grundlagen (Router-Standort frei/erhöht, Funkkanal, 2,4 vs. 5 GHz, Repeater/Mesh) laut Telekom-Hilfe „So verbessern Sie Ihr WLAN“ (telekom.de/hilfe/geraete/service/wlan/optimieren, geprüft 30.11.2026) und Stiftung Warentest „WLAN verbessern“ (test.de/WLAN-verbessern-5594943-0, geprüft 30.11.2026). Messwerte (95 / 8 Mbit/s), Ursachen-Rangfolge und Urteil im Video sind ein ausgedachtes BEISPIEL, als solches markiert; keine Tempo-Versprechen.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R024/reel.mp4",
+  "fileLinkedin": "reels/R024/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt findet raus, warum dein WLAN lahmt",
+  "caption": "Dieser Prompt findet raus, warum dein WLAN lahmt. 📶\n\nAm Router läuft alles, im Arbeitszimmer lädt nichts? Bevor du einen Repeater kaufst: erst die Ursache finden.\n\n👉 Speedtest am Router und im Problemzimmer machen\n👉 Router-Modell, Standort und Anzahl Geräte dazuschreiben\n👉 Claude nennt dir die wahrscheinlichsten Ursachen nach Rangfolge, baut einen Plan Schritt für Schritt – und sagt dir, ob's am WLAN liegt oder am Anbieter\n\nEhrlich gesagt: Claude misst nichts selbst, es wertet deine Werte aus. Darum nach jedem Schritt neu messen.\n\nSpeicher dir das für den nächsten WLAN-Frust.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #WLAN #TechTipps #PromptTipps #JonasNoen",
+  "captionLinkedin": "Langsames WLAN im Homeoffice ist selten ein Rätsel – meist fehlt nur eine saubere Diagnose, bevor man neue Hardware kauft.\n\nEin Ablauf, den ich mit Claude nutze:\n1. Speedtest direkt am Router und im Problemzimmer, jeweils mehrmals.\n2. Router-Modell, Standort, Anzahl der Geräte und Frequenzband dazuschreiben.\n3. Claude ordnet die wahrscheinlichsten Ursachen nach Rangfolge und baut einen Plan – kostenlose Schritte wie Standort und Kanal zuerst, Repeater oder Mesh erst danach.\n4. Ist es auch per Kabel direkt am Router langsam, liegt es eher am Anschluss. Dann hilft eine sachliche Störungsmeldung mit Messwerten an den Anbieter.\n\nWichtig: Claude misst nichts selbst. Es wertet die eigenen Werte aus und soll nachfragen statt zu raten.\n\nWie geht ihr vor, wenn das WLAN im Homeoffice schwächelt – erst messen oder gleich neue Hardware?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "WLAN-Doktor: herausfinden, warum dein WLAN lahmt (Guide mit 3 Prompts)",
+   "text": "Du bist mein WLAN-Doktor. Ich bin kein Technik-Profi, erklär also alles in einfachen Worten.\n\nMeine Werte:\n- Speedtest direkt am Router (Download / Upload / Ping): ___\n- Speedtest im Problemzimmer (Download / Upload / Ping): ___\n- Gebuchter Tarif laut Vertrag: ___ Mbit/s\n- Router-Modell (steht auf dem Typenschild): ___\n- Wo steht der Router (Raum, Höhe, im Schrank? Wände/Decken bis zum Problemzimmer): ___\n- Ungefähre Anzahl Geräte im WLAN: ___\n- Mit welchem Band ist mein Gerät verbunden (2,4 GHz / 5 GHz / weiß nicht): ___\n- Optional: Nachbarnetze aus einer WLAN-Scan-App (nur Kanal + Signalstärke, Namen egal): ___\n\nAufgabe:\n1. Urteil zuerst: Liegt das Problem eher am WLAN im Haus, am Router-Standort oder am Anschluss/Anbieter? Begründe es in 2 Sätzen mit meinen Werten.\n2. Die 3 wahrscheinlichsten Ursachen nach Rangfolge, jeweils mit „Woran man es erkennt“.\n3. Ein Plan in Schritten, das Kostenlose und Einfachste zuerst (Standort, Kanal, Frequenzband, Neustart/Update – erst danach Repeater, Mesh oder neue Hardware). Pro Schritt: was ich tue, wo ich das im Menü meines Router-Modells ungefähr finde und welcher Messwert danach zeigt, ob es geholfen hat.\n4. Wann ich mich beim Anbieter melden sollte und welche Messwerte ich dafür brauche.\n\nRegeln: Du kannst nichts selbst messen – arbeite nur mit meinen Werten. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Käufe, bevor die kostenlosen Schritte durch sind.",
+   "hinweis": "Erst am Router und im Problemzimmer einen Speedtest machen, Werte und Router-Modell in die Lücken eintragen, abschicken – Claude liefert Urteil, Ursachen nach Rangfolge und einen Plan."
+  },
+  "guide": {
+   "titel": "Guide: Lahmes WLAN reparieren – mit Claude als WLAN-Doktor",
+   "ziel": "Mit deinen eigenen Messwerten herausfinden, ob es am WLAN, am Router-Standort oder am Anschluss liegt – und einen Plan bekommen, den du Schritt für Schritt abarbeitest, kostenlose Lösungen zuerst.",
+   "schritte": [
+    {
+     "titel": "Messen.",
+     "text": "Speedtest direkt neben dem Router (am besten zusätzlich per LAN-Kabel) und im Problemzimmer, jeweils 2–3 Mal. Download, Upload und Ping notieren. Für den Vergleich mit dem Vertrag gibt es die Breitbandmessung der Bundesnetzagentur."
+    },
+    {
+     "titel": "Infos sammeln.",
+     "text": "Router-Modell vom Typenschild, Standort (Raum, Höhe, Schrank?), ungefähre Anzahl Geräte und – falls sichtbar – ob dein Gerät im 2,4- oder 5-GHz-Band hängt. Optional: Nachbarnetze aus einer WLAN-Scan-App."
+    },
+    {
+     "titel": "Diagnose holen.",
+     "text": "Prompt 1 mit deinen Werten abschicken. Claude gibt zuerst ein Urteil (WLAN, Standort oder Anschluss), dann die 3 wahrscheinlichsten Ursachen und einen Plan."
+    },
+    {
+     "titel": "Schritt für Schritt abarbeiten.",
+     "text": "Mit Prompt 2 führt Claude dich durch jeden Handgriff einzeln. Nach jedem Schritt neu messen – so siehst du, was wirklich geholfen hat. Router-Passwörter nie in den Chat kopieren."
+    },
+    {
+     "titel": "Anbieter einschalten, wenn nötig.",
+     "text": "Ist es auch per Kabel direkt am Router deutlich langsamer als gebucht, liegt es eher am Anschluss. Prompt 3 schreibt die Störungsmeldung mit deinen Messwerten."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "WLAN-Doktor: Urteil, Ursachen, Plan",
+     "text": "Du bist mein WLAN-Doktor. Ich bin kein Technik-Profi, erklär also alles in einfachen Worten.\n\nMeine Werte:\n- Speedtest direkt am Router (Download / Upload / Ping): ___\n- Speedtest im Problemzimmer (Download / Upload / Ping): ___\n- Gebuchter Tarif laut Vertrag: ___ Mbit/s\n- Router-Modell (steht auf dem Typenschild): ___\n- Wo steht der Router (Raum, Höhe, im Schrank? Wände/Decken bis zum Problemzimmer): ___\n- Ungefähre Anzahl Geräte im WLAN: ___\n- Mit welchem Band ist mein Gerät verbunden (2,4 GHz / 5 GHz / weiß nicht): ___\n- Optional: Nachbarnetze aus einer WLAN-Scan-App (nur Kanal + Signalstärke, Namen egal): ___\n\nAufgabe:\n1. Urteil zuerst: Liegt das Problem eher am WLAN im Haus, am Router-Standort oder am Anschluss/Anbieter? Begründe es in 2 Sätzen mit meinen Werten.\n2. Die 3 wahrscheinlichsten Ursachen nach Rangfolge, jeweils mit „Woran man es erkennt“.\n3. Ein Plan in Schritten, das Kostenlose und Einfachste zuerst (Standort, Kanal, Frequenzband, Neustart/Update – erst danach Repeater, Mesh oder neue Hardware). Pro Schritt: was ich tue, wo ich das im Menü meines Router-Modells ungefähr finde und welcher Messwert danach zeigt, ob es geholfen hat.\n4. Wann ich mich beim Anbieter melden sollte und welche Messwerte ich dafür brauche.\n\nRegeln: Du kannst nichts selbst messen – arbeite nur mit meinen Werten. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Käufe, bevor die kostenlosen Schritte durch sind.",
+     "wann": "Zuerst – mit deinen Messwerten."
+    },
+    {
+     "titel": "Schritt-für-Schritt-Begleiter",
+     "text": "Wir arbeiten deinen Plan jetzt gemeinsam ab.\n\nSo läuft es:\n- Gib mir immer nur EINEN Schritt, in kurzen, nummerierten Handgriffen.\n- Sag mir vorher, was ich danach sehen sollte (z. B. welches Menü, welcher Schalter).\n- Danach messe ich neu und schreibe dir den Wert. Erst dann kommt der nächste Schritt.\n- Ist der Wert besser, sag mir, ob ich aufhören kann oder ob sich der nächste Schritt noch lohnt.\n- Finde ich ein Menü nicht, beschreib mir 2 Stellen, wo es bei meinem Router-Modell üblicherweise liegt, und sag dazu, dass sich Menüs je nach Firmware unterscheiden.\n- Bevor ich etwas umstelle, das alle Geräte trennt (z. B. WLAN-Name, Passwort, Band), warn mich vorher.\n\nStarte mit Schritt 1.",
+     "wann": "Im selben Chat direkt nach Prompt 1, während du am Router sitzt."
+    },
+    {
+     "titel": "Störungsmeldung an den Anbieter",
+     "text": "Mein Internet ist auch direkt am Router langsam. Schreib mir eine sachliche Störungsmeldung an meinen Anbieter.\n\nInfos:\n- Anbieter und Tarif: ___ (gebucht: ___ Mbit/s Download / ___ Mbit/s Upload)\n- Kundennummer: ___\n- Messungen per LAN-Kabel direkt am Router (Datum, Uhrzeit, Download, Upload, Ping): ___\n- Seit wann das Problem besteht: ___\n- Was ich schon gemacht habe (Neustart, anderes Gerät, anderes Kabel): ___\n\nDie Nachricht:\n- Betreff mit „Störungsmeldung“ und Kundennummer\n- Messwerte als kurze Tabelle\n- Bitte um Prüfung der Leitung und um eine Rückmeldung mit Termin\n- höflich, kurz, ohne Drohungen und ohne erfundene Rechtsansprüche\n\nFehlt eine Angabe, setz [ERGÄNZEN]. Schreib darunter in 2 Sätzen, wie ich die Messung so dokumentiere, dass sie aussagekräftig ist.",
+     "wann": "Nur wenn es auch per Kabel am Router langsam ist."
+    }
+   ],
+   "beispiel": "Beispiel (ausgedacht): Tim misst 95 Mbit/s direkt am Router und 8 Mbit/s im Arbeitszimmer zwei Räume weiter. Der Router steht im Flurschrank am Boden, im Haushalt sind etwa 12 Geräte im WLAN, sein Laptop hängt im 2,4-GHz-Band. Claudes Urteil: Es liegt am WLAN im Haus, nicht am Anbieter. Ursache 1: Standort im Schrank, Ursache 2: Funkkanal mit vielen Nachbarnetzen, Ursache 3: 2,4-GHz-Band. Mit Prompt 2 stellt Tim den Router zuerst frei und erhöht auf, misst neu und geht erst dann zum nächsten Schritt.",
+   "check": [
+    "Mehrmals gemessen – am Router und im Problemzimmer?",
+    "Router-Passwort und WLAN-Schlüssel NICHT in den Chat kopiert?",
+    "Nach jedem Schritt neu gemessen, bevor der nächste kommt?",
+    "Erst kostenlose Schritte durch, bevor du Repeater/Mesh kaufst?"
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "durationSec": 16.8,
+  "costUsd": 0.17,
+  "plannedFor": null,
+  "sha256": "b2cc7982464e0a9bc6becba22ab7850af533afc3d9213de08d6f158b8ef9f03c"
  }
 ]
