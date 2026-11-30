@@ -6,34 +6,36 @@ offenes Thema von hier (Status `offen` → nach Benutzung `genutzt R###`).
 **Öffentliches Repo:** Hier stehen nur eigene Themenideen und Muster in eigenen Worten – keine vidIQ-Rohdaten,
 keine Aufrufzahlen, keine fremden Handles, Titel oder Links (vidIQ-Nutzungsbedingungen).
 
-**Stand:** Lauf vom 16.11.2026 (Zeitraum der Auswertung: 02.11.–16.11.2026)
+**Stand:** Lauf vom 30.11.2026 (Zeitraum der Auswertung: 16.11.–30.11.2026)
 
 ## Muster der Woche
 
-1. **„Hör auf, X zu ChatGPT/Claude zu sagen – nimm stattdessen diesen Prompt.“** Der stärkste Hook-Typ der Woche:
-   eine typische, faule Eingabe wird als Fehler hingestellt („Mach das schöner“, „Schreib menschlicher“), dann kommt
-   der bessere Prompt mit sichtbarem Vorher/Nachher. Passt perfekt zu unserer Prompt-Pflicht – der Fehler ist der Hook,
-   der fertige Prompt ist der Guide.
-2. **Ergebnis mit konkretem Umfang zuerst.** Gut laufende Videos starten mit dem fertigen Ergebnis und einer greifbaren
-   Menge („mit einem Klick ein ganzer Ordner sortiert“, „Claude hat meine Urlaubsclips geschnitten, weil ich zu faul war“).
-   Bestätigt unsere Regel „Ergebnis zuerst“ – und zeigt: Faulheit/Bequemlichkeit als ehrlicher Ich-Satz zieht.
-3. **Prompt-Sammlungen für einen Anlass.** Mehrfach erfolgreich: viele fertige Prompts zu genau einer Gelegenheit
-   (Geburtstag, Reise, Familienfest) als DM-Paket. Für uns: anlassbezogene Guides mit 3–4 aufeinander aufbauenden
-   Prompts – jetzt mit Blick auf Dezember (Geschenke, Feiertage, Jahresende).
-4. **Keyword → Guide/Link per DM bleibt Standard** (fast jeder zweite Treffer, auch „Kommentiere irgendein Emoji“).
-   Daneben laufen Claude-Erweiterungen (Skills, Konnektoren) und „KI-Text klingt nach KI“ – beides mit eigenem Blickwinkel
-   als Prompt-Thema nutzbar.
+1. **„Claude löst ein Alltagsproblem, das gar nichts mit Schreiben zu tun hat.“** Stärkstes Muster der Woche, von
+   mehreren unabhängigen Accounts auf beiden Plattformen: ein greifbares Technik-/Haushaltsproblem (vor allem
+   langsames WLAN), ganz am Anfang das messbare Ergebnis als Grafik (Tacho, Vorher/Nachher), dann „du kopierst
+   einen Prompt, Claude führt dich durch“. Für uns: Prompts, die Claude zum Schritt-für-Schritt-Helfer bei einem
+   konkreten Problem machen – ehrlich dazusagen, welche Daten man selbst liefern muss.
+2. **Listen von Claude-Erweiterungen + Keyword für „alle Links und Einrichtungs-Prompts“.** Skills/Plugins als
+   „solltest du sofort installieren“-Liste lief mehrfach; das Paket per DM ist „Liste + Installations-Anleitung“.
+   Unser Blickwinkel (Prompt-Pflicht): nicht fremde Erweiterungen aufzählen, sondern einen Prompt, mit dem man sich
+   seine **eigene** Erweiterung/Arbeitsanweisung baut.
+3. **„KI-Text erkennen / unsichtbar machen“ und „Hype oder Fakt?“.** Mehrere Videos mit großen Behauptungen
+   („Anthropic hat bestätigt …“, „besteht jeden Detektor“) – und daneben Gegenvideos, die solche Behauptungen
+   nachprüfen. Für uns passt nur die ehrliche Seite: ein Prompt, der virale KI-Behauptungen sortiert und prüft.
+   Keine Behauptungen über Wasserzeichen o. Ä. übernehmen, die wir nicht mit offizieller Quelle belegen können.
+4. **Format: Ergebnis-Grafik oben + Sprecher unten/Bubble, schnelle Schnitte, Keyword-CTA am Ende** bleibt der
+   Standard der gut laufenden Erklärvideos. Faceless mit Motion-Graphics funktioniert ebenfalls. Bestätigt unser
+   Hook-Intro + „Ergebnis zuerst“ – kein Umbau nötig.
 
 ## Themenliste
 
 | # | Aufgabe + Kern des Guide-Prompts | Hook-Vorschlag | Format | Status |
 |---|---|---|---|---|
-| T05 | **Behördenbrief verstehen:** Foto/Text eines Amtsschreibens → Prompt übersetzt in Klartext, nennt Fristen und geforderte Unterlagen, schlägt nächste Schritte vor und entwirft eine Antwort; Hinweis, wann man besser beim Amt/einer Beratung nachfragt (andere Perspektive als der Vertrags-Check R008). | „Dieser Prompt übersetzt jeden Brief vom Amt in normales Deutsch.“ | Tipp-Reel | genutzt R016 |
-| T08 | **Aus einer Notiz ein Reel-Skript:** Prompt macht aus einer Stichpunkt-Notiz ein 30-Sekunden-Skript mit Hook (3 Varianten), Szenenliste, Text-Einblendungen und CTA – das, was „Reels mit Claude bauen“ im Kern braucht, ohne Programmierkenntnisse. | „So baue ich meine Reels mit Claude – der Prompt dafür.“ | Tipp-Reel oder Karussell | genutzt R019 |
-| T09 | **Texte, die nach dir klingen statt nach KI:** Man fügt 2–3 eigene Texte als Probe ein → Prompt leitet daraus Stilregeln ab (Satzlänge, Lieblingswörter, Anrede, was du nie sagst), führt eine Liste typischer KI-Floskeln, die verboten sind, schreibt den Entwurf um und markiert Sätze, die noch generisch klingen. Ehrlich bleiben: kein Versprechen, KI-Erkennung auszutricksen. | „Sag Claude nie ‚schreib menschlicher‘. Mach das hier.“ | Tipp-Reel | genutzt R015 |
-| T10 | **Geschenke-Finder für Weihnachten:** Prompt fragt Person, Beziehung, Budget, Hobbys, was sie schon hat und No-Gos ab → 10 Ideen in 3 Preisstufen (je mit „warum das passt“), 2 Erlebnis-Ideen statt Dingen und ein persönlicher Kartentext. Speicher-Slide = Fragebogen zum Ausfüllen. Preise nur als grobe Spanne, nicht live geprüft. | „Nie wieder Last-Minute-Gutschein.“ | Karussell | genutzt K004 |
-| T11 | **Konter für das Familienfest:** Man listet die Fragen, vor denen man sich drückt (Job, Beziehung, Kinder, Politik) → Prompt liefert je 3 Antworten (charmant, witzig, klare Grenze), einen Satz zum Themenwechsel und einen Plan, falls jemand nicht locker lässt. Abgrenzung zu R010: dort schriftliche Nachrichten, hier gesprochene Situation am Tisch. | „Diese Antworten überleben jedes Weihnachtsessen.“ | Sonntags-Experiment (`papier-collage`) | genutzt R023 |
-| T12 | **Reise in 2 Minuten durchgeplant:** Ziel, Tage, Budget, Reisetempo, Interessen → Prompt liefert Tagesplan als Tabelle (vormittags/nachmittags/abends), einen Schlechtwetter-Plan, Packliste nach Wetter und eine Liste „vor Ort prüfen“ (Öffnungszeiten, Preise), weil Claude ohne Websuche nicht aktuell ist. | „Dieser Prompt plant deinen ganzen Urlaub – du musst nur noch packen.“ | Tipp-Reel | genutzt R017 |
-| T13 | **Ordner-Chaos aufräumen:** Dateiliste (z. B. Downloads, Fotos, Dokumente) einfügen → Prompt schlägt eine Ordnerstruktur vor, ein einheitliches Namensschema (Datum_Thema_Version), eine Tabelle alt → neu und eine Liste „kann wahrscheinlich weg“ zum Selbst-Prüfen. Ehrlich: im normalen Chat verschiebt Claude nichts selbst, es liefert den Plan. | „Dein Download-Ordner ist ein Schlachtfeld? Dieser Prompt räumt auf.“ | Tipp-Reel | genutzt R018 |
-| T14 | **Angebot schreiben für Selbstständige:** Stichpunkte zur Leistung + Kunde → Prompt baut ein fertiges Angebot (Positionen, Leistungsbeschreibung, Annahmen/nicht enthalten, Zahlungsbedingungen, Gültigkeit) und eine Rückfrage-Liste für unklare Punkte; zweiter Prompt prüft eine Rechnung auf Pflichtangaben (vor dem Bau mit § 14 UStG gegenprüfen). | „Hör auf, Angebote in Word zusammenzubasteln.“ | Karussell | genutzt K005 |
-| T15 | **Dein persönliches Claude-Profil:** Prompt interviewt dich mit 8 Fragen (Job, Ziele, Ton, Länge, Format, No-Gos) und schreibt daraus einen fertigen Text für Claudes Personalisierung/Einstellungen, plus einen Test-Prompt, um den Unterschied zu sehen. Vor dem Bau die aktuelle Einstellung mit offizieller Quelle prüfen. Abgrenzung zu R005 (Rolle pro Prompt): hier dauerhaft für alle Chats. | „Claude kennt dich nicht. Nach diesem Prompt schon.“ | Tipp-Reel | genutzt R020 |
+| T16 | **WLAN-Doktor:** Man fügt Speedtest-Werte (nah am Router / im Problemzimmer), Router-Modell, Anzahl Geräte, Router-Standort und – falls vorhanden – die Liste der Nachbarnetze aus einer WLAN-Scan-App ein → Prompt nennt die wahrscheinlichsten Ursachen nach Rangfolge, einen Schritt-für-Schritt-Plan (Standort, Kanal, 2,4 vs. 5 GHz, Repeater/Mesh), wo man das im Router-Menü findet, und wann es am Anschluss/Anbieter liegt. Ehrlich: Claude misst nichts selbst, es wertet deine Werte aus. Vor dem Bau Grundlagen (Kanäle, Frequenzbänder) mit seriöser Quelle prüfen. | „Dein WLAN ist lahm? Gib Claude diese 5 Infos.“ | Tipp-Reel | offen |
+| T17 | **Technik-Support für die Eltern (Weihnachten):** Man beschreibt, was Mama/Papa können soll (z. B. Videoanruf, Fotos verschicken, Update installieren) und welches Gerät sie haben → Prompt schreibt eine Anleitung in großen, einfachen Schritten ohne Fachwörter, mit „Was du siehst“-Beschreibung pro Schritt, einer „Wenn es nicht klappt“-Liste und einer Druckfassung für den Kühlschrank; Prompt 2 übt per Rollenspiel die Erklärung am Telefon. | „Dieses Jahr erklärst du WhatsApp nicht zum zehnten Mal.“ | Karussell | offen |
+| T18 | **Eigene Claude-Arbeitsanweisung (Skill) bauen:** Prompt interviewt dich zu einer Aufgabe, die du ständig wiederholst (Ziel, Eingaben, Schritte, Ausgabeformat, No-Gos, ein gutes Beispiel) und schreibt daraus eine fertige, wiederverwendbare Anleitung im Skill-Format zum Hochladen bzw. als Projekt-Anweisung; Prompt 2 testet sie mit einem Beispiel und schärft nach. Abgrenzung zu R003 (fertige Video-Skills) und R020 (persönliches Profil): hier eine eigene Anleitung für eine konkrete Aufgabe. Vor dem Bau aktuelle offizielle Doku zu Skills/Projekten prüfen. | „Hör auf, jeden Tag denselben Prompt zu tippen.“ | Tipp-Reel | offen |
+| T19 | **Hype-Check für KI-Behauptungen:** Man fügt einen viralen Post/Videotext über KI ein → Prompt zerlegt ihn in einzelne Behauptungen, sortiert jede in „prüfbar / Meinung / Werbung“, nennt, welche Quelle sie belegen müsste (offizielle Ankündigung, Doku, Studie), gibt ein vorläufiges Urteil (belegt / unklar / unwahrscheinlich) und 3 Fragen, die man stellen sollte, bevor man etwas kauft oder installiert. Ehrlich: Claude ohne Websuche kann Neuigkeiten nicht bestätigen – der Prompt sagt das ausdrücklich. | „Bevor du den nächsten KI-Hype glaubst: Lass ihn durch diesen Prompt laufen.“ | Sonntags-Experiment (`mini-doku`) | offen |
+| T20 | **Rohaufnahme → Schnittliste:** Man fügt das Transkript einer Handy-Aufnahme (mit Zeitstempeln) ein → Prompt markiert, was raus kann (Versprecher, Wiederholungen, lange Pausen), schlägt den stärksten Einstieg vor, baut eine Schnittliste „von–bis behalten“ in der richtigen Reihenfolge plus Text-Einblendungen und Titelvorschläge. Ehrlich: Claude schneidet im Chat nicht selbst, es liefert den Plan für jede Schnitt-App. Abgrenzung zu R019 (Skript aus einer Notiz, also vor dem Dreh): hier nach dem Dreh. | „Alle schneiden gerade mit Claude – so geht's ohne eine Zeile Code.“ | Tipp-Reel | offen |
+| T21 | **Jahresrückblick + Ziele 2027:** Prompt interviewt dich mit 10 Fragen zu 2026 (Highlights, was nicht lief, was Energie gekostet hat) → schreibt einen ehrlichen Rückblick, leitet 3 Ziele für 2027 mit Meilensteinen pro Quartal ab, eine „Hör auf damit“-Liste und eine Erinnerung, die man sich für Ende März speichert. Passt zum Anlass-Muster (Dezember). | „Mach diesen Prompt, bevor du dir Vorsätze ausdenkst.“ | Karussell | offen |
+| T22 | **Laptop/Handy-Speicher voll:** Man fügt die Speicheraufteilung aus den Einstellungen (Kategorien + Größen) und die größten Apps/Ordner ein → Prompt erstellt eine Aufräumliste nach „bringt am meisten / ist am sichersten“, mit Hinweis, wo man es im System findet, was man vorher sichern sollte und was man auf keinen Fall löschen darf. Abgrenzung zu R018 (Ordnerstruktur/Namensschema): hier Speicherplatz frei bekommen. | „Speicher voll? Dieser Prompt findet die Platzfresser.“ | Tipp-Reel | offen |
+| T23 | **Weihnachtspost/Jahresmail an Kunden oder Team:** Stichpunkte zum Jahr + Ton (locker/förmlich) + Empfängergruppe → Prompt schreibt 3 Varianten (kurz, persönlich, mit Rückblick), passende Betreffzeilen, eine Version für LinkedIn und eine Checkliste gegen Floskeln. Abgrenzung zu R015 (eigener Stil allgemein): fester Anlass mit Termin. | „Nie wieder ‚Frohe Weihnachten und einen guten Rutsch‘ als ganze Mail.“ | Tipp-Reel | offen |
