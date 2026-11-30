@@ -2312,5 +2312,87 @@
         "firstComment": true
       }
     }
+  },
+  {
+    "id": "E018",
+    "type": "reel",
+    "createdAt": "2026-11-30",
+    "status": "sending",
+    "format": "creme",
+    "faceOffset": 14.7,
+    "series": "Claude Codes Part 18",
+    "fromDe": "R024",
+    "topic": "Wi-Fi doctor: enter speed tests, router model and placement → verdict (Wi-Fi, placement or line/provider), 3 ranked causes, step-by-step plan; prompt 2 walks you through each fix, prompt 3 writes the fault report to the provider",
+    "angle": "Claude as a diagnosis helper for an everyday tech problem (not a writing task). Honest: Claude measures nothing itself, it reads your own numbers. New topic for the EN channel, no overlap with earlier E posts. International: Mbps, 'provider', no country-specific regulator tools.",
+    "hook": "This prompt finds out why your Wi-Fi is so slow.",
+    "themaQuelle": "register.json R024",
+    "source": "Wi-Fi basics (router placement central/open/elevated, interference, 2.4 vs 5 GHz, extenders/mesh) per FCC 'Home Network Tips' (fcc.gov/home-network-tips) and TP-Link FAQ 468 'How to improve your Wi-Fi signal' (tp-link.com/us/support/faq/468), checked 30.11.2026. Speeds (95 / 8 Mbps), ranked causes and verdict in the video are a made-up EXAMPLE, labelled as such; no speed promises.",
+    "voice": "Jonas Noen (ElevenLabs clone, eleven_v4), tempo 1.15, pauses shortened to 0.2 s",
+    "lipsync": "veed-lipsync",
+    "file": "en/reels/E018/reel.mp4",
+    "fileLinkedin": "en/reels/E018/reel_linkedin.mp4",
+    "tiktokTitle": "This prompt finds out why your Wi-Fi is so slow",
+    "caption": "This prompt finds out why your Wi-Fi is so slow. 📶\n\nFast next to the router, nothing loads in the home office? Before you buy an extender: find the actual cause.\n\n👉 Run a speed test at the router and one in the slow room\n👉 Add your router model, where it sits and how many devices are online\n👉 Claude ranks the most likely causes, builds a step-by-step plan – and tells you if it's your Wi-Fi or your provider\n\nHonest note: Claude doesn't measure anything itself, it reads your numbers. So test again after every step.\n\nSave this for the next time your Wi-Fi drives you crazy.\n\nComment PROMPT and I'll send you the full guide.\n\n#ClaudeAI #AIPrompts #WiFi #TechTips #AITools",
+    "captionX": "This prompt finds out why your Wi-Fi is so slow 📶 Add 2 speed tests, your router model + where it sits → Claude ranks the causes, builds a fix plan and tells you: Wi-Fi or provider? Comment PROMPT for the guide",
+    "captionLinkedIn": "Slow Wi-Fi when working from home is rarely a mystery – usually what's missing is a clean diagnosis before buying new hardware.\n\nA workflow I use with Claude:\n1. Run a speed test right next to the router and in the slow room, a few times each.\n2. Add the router model, where it sits, the number of devices and the Wi-Fi band.\n3. Claude ranks the most likely causes and builds a plan – free steps like placement and channel first, extenders or mesh only after that.\n4. If it's slow even by cable at the router, it's more likely the line. Then a factual fault report with your measurements goes to the provider.\n\nImportant: Claude doesn't measure anything. It reads your own numbers and should ask instead of guessing.\n\nWhat do you do first when your Wi-Fi at home slows down – measure, or buy new hardware?\n\nFull guide with all prompts → link in the first comment 👇",
+    "vorlage": {
+      "titel": "Wi-Fi doctor: find out why your Wi-Fi is slow (guide with 3 prompts)",
+      "text": "You are my Wi-Fi doctor. I'm not a tech person, so explain everything in plain words.\n\nMy numbers:\n- Speed test right next to the router (download / upload / ping): ___\n- Speed test in the slow room (download / upload / ping): ___\n- Speed in my internet plan: ___ Mbps\n- Router model (on the label on the back or bottom): ___\n- Where the router sits (room, height, inside a cabinet? walls/floors between it and the slow room): ___\n- Rough number of devices on the Wi-Fi: ___\n- Which band my device is on (2.4 GHz / 5 GHz / don't know): ___\n- Optional: nearby networks from a Wi-Fi scanner app (channel + signal strength only, names don't matter): ___\n\nYour task:\n1. Verdict first: is the problem more likely the Wi-Fi inside my home, where the router sits, or my line/provider? Explain it in 2 sentences using my numbers.\n2. The 3 most likely causes, ranked, each with \"how you can tell\".\n3. A step-by-step plan, free and easy fixes first (placement, channel, band, restart/firmware update – only then extenders, mesh or new hardware). For each step: what I do, roughly where to find it in my router model's menu, and which number shows me afterwards whether it helped.\n4. When I should contact my provider and which measurements I need for that.\n\nRules: You can't measure anything yourself – work only with my numbers. If information is missing, ask instead of guessing. If you're not sure about a menu path, say so. Don't recommend buying anything before the free steps are done.",
+      "hinweis": "Run a speed test at the router and in the slow room, fill your numbers and router model into the gaps, send it – Claude gives you a verdict, ranked causes and a plan."
+    },
+    "guide": {
+      "titel": "Guide: Fix slow Wi-Fi – with Claude as your Wi-Fi doctor",
+      "ziel": "Use your own measurements to find out whether it's your Wi-Fi, the router's placement or your line – and get a plan you work through step by step, free fixes first.",
+      "schritte": [
+        {
+          "titel": "Measure.",
+          "text": "Run a speed test right next to the router (ideally also by network cable) and in the slow room, 2–3 times each. Write down download, upload and ping."
+        },
+        {
+          "titel": "Collect the facts.",
+          "text": "Router model from the label, where it sits (room, height, inside a cabinet?), rough number of devices and – if you can see it – whether your device is on the 2.4 or 5 GHz band. Optional: nearby networks from a Wi-Fi scanner app."
+        },
+        {
+          "titel": "Get the diagnosis.",
+          "text": "Send prompt 1 with your numbers. Claude gives a verdict first (Wi-Fi, placement or line), then the 3 most likely causes and a plan."
+        },
+        {
+          "titel": "Work through it step by step.",
+          "text": "With prompt 2 Claude walks you through every action one at a time. Test again after each step – that's how you see what actually helped. Never paste router or Wi-Fi passwords into the chat."
+        },
+        {
+          "titel": "Bring in your provider if needed.",
+          "text": "If it's clearly slower than your plan even by cable right at the router, it's more likely the line. Prompt 3 writes the fault report with your measurements."
+        }
+      ],
+      "prompts": [
+        {
+          "titel": "Wi-Fi doctor: verdict, causes, plan",
+          "text": "You are my Wi-Fi doctor. I'm not a tech person, so explain everything in plain words.\n\nMy numbers:\n- Speed test right next to the router (download / upload / ping): ___\n- Speed test in the slow room (download / upload / ping): ___\n- Speed in my internet plan: ___ Mbps\n- Router model (on the label on the back or bottom): ___\n- Where the router sits (room, height, inside a cabinet? walls/floors between it and the slow room): ___\n- Rough number of devices on the Wi-Fi: ___\n- Which band my device is on (2.4 GHz / 5 GHz / don't know): ___\n- Optional: nearby networks from a Wi-Fi scanner app (channel + signal strength only, names don't matter): ___\n\nYour task:\n1. Verdict first: is the problem more likely the Wi-Fi inside my home, where the router sits, or my line/provider? Explain it in 2 sentences using my numbers.\n2. The 3 most likely causes, ranked, each with \"how you can tell\".\n3. A step-by-step plan, free and easy fixes first (placement, channel, band, restart/firmware update – only then extenders, mesh or new hardware). For each step: what I do, roughly where to find it in my router model's menu, and which number shows me afterwards whether it helped.\n4. When I should contact my provider and which measurements I need for that.\n\nRules: You can't measure anything yourself – work only with my numbers. If information is missing, ask instead of guessing. If you're not sure about a menu path, say so. Don't recommend buying anything before the free steps are done.",
+          "wann": "First – with your measurements."
+        },
+        {
+          "titel": "Step-by-step companion",
+          "text": "Let's work through your plan together.\n\nHow it works:\n- Give me only ONE step at a time, as short numbered actions.\n- Tell me beforehand what I should see (e.g. which menu, which switch).\n- Then I test again and send you the number. Only then do we go to the next step.\n- If the number got better, tell me whether I can stop or whether the next step is still worth it.\n- If I can't find a menu, describe 2 places where it usually is on my router model, and mention that menus differ between firmware versions.\n- Before I change anything that disconnects all devices (e.g. network name, password, band), warn me first.\n\nStart with step 1.",
+          "wann": "In the same chat right after prompt 1, while you're at the router."
+        },
+        {
+          "titel": "Fault report to your provider",
+          "text": "My internet is slow even right at the router. Write me a factual fault report for my provider.\n\nInfo:\n- Provider and plan: ___ (paying for: ___ Mbps download / ___ Mbps upload)\n- Customer/account number: ___\n- Measurements by cable directly at the router (date, time, download, upload, ping): ___\n- Since when the problem exists: ___\n- What I've already tried (restart, other device, other cable): ___\n\nThe message:\n- Subject line with \"Fault report\" and my account number\n- Measurements as a short table\n- Ask them to check the line and get back to me with a date\n- Polite, short, no threats and no made-up legal claims\n\nIf something is missing, write [ADD]. Below it, explain in 2 sentences how to document the measurements so they're convincing.",
+          "wann": "Only if it's slow even by cable at the router."
+        }
+      ],
+      "beispiel": "Example (made up): Alex measures 95 Mbps right at the router and 8 Mbps in the home office two rooms away. The router sits on the floor of a hallway cabinet, about 12 devices are on the Wi-Fi, and the laptop is on the 2.4 GHz band. Claude's verdict: it's the Wi-Fi inside the home, not the provider. Cause 1: placement in the cabinet, cause 2: a channel crowded by nearby networks, cause 3: the 2.4 GHz band. With prompt 2, Alex first moves the router out into the open and up high, tests again, and only then goes to the next step.",
+      "check": [
+        "Tested several times – at the router and in the slow room?",
+        "Router password and Wi-Fi key NOT pasted into the chat?",
+        "Tested again after every step before the next one?",
+        "Free steps done before buying an extender or mesh?"
+      ]
+    },
+    "music": "assets/music/groove-115.mp3",
+    "costUsd": 0.17,
+    "durationSec": 16.3,
+    "sha256": "b6abdbc41aefde24fa49d1f00547d975219dd58fd5a5aa28444f49e88858bf44"
   }
 ]
