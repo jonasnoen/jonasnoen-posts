@@ -2429,7 +2429,7 @@
     "id": "E019",
     "type": "reel",
     "createdAt": "2026-12-01",
-    "status": "sending",
+    "status": "scheduled",
     "format": "memoji",
     "series": "Claude Codes Part 19",
     "fromDe": "R025",
@@ -2506,6 +2506,41 @@
     "durationSec": 15.8,
     "durationSecLinkedin": 13.8,
     "sha256": "8a9c4ae66e4d14ee9cd79e898b2bf2509a7872a46321a1ae8d58e6227e3b139a",
-    "plannedFor": "2026-12-01T20:30:00+01:00"
+    "plannedFor": "2026-12-01T20:30:00+01:00",
+    "mediaCommit": "445beb546a803f9df77d3c6e089252ce12e59bea",
+    "metricool": {
+      "postId": 449864591,
+      "uuid": "8345033993104672844",
+      "publishAt": "2026-12-01T20:30:00+01:00",
+      "providers": [
+        "instagram",
+        "tiktok"
+      ]
+    },
+    "platforms": {
+      "instagram": {
+        "status": "scheduled",
+        "metricoolPostId": 449864591,
+        "scheduledAt": "2026-12-01T20:30:00+01:00"
+      },
+      "tiktok": {
+        "status": "scheduled",
+        "metricoolPostId": 449864591,
+        "scheduledAt": "2026-12-01T20:30:00+01:00"
+      },
+      "x": {
+        "status": "scheduled",
+        "metricoolPostId": 449864756,
+        "uuid": "6755438776457447852",
+        "scheduledAt": "2026-12-01T20:30:00+01:00"
+      },
+      "linkedin": {
+        "status": "scheduled",
+        "metricoolPostId": 449864782,
+        "uuid": "-1497789863610135979",
+        "scheduledAt": "2026-12-01T20:30:00+01:00",
+        "firstComment": true
+      }
+    }
   }
 ]
