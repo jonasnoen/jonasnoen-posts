@@ -2807,5 +2807,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R025",
+  "type": "reel",
+  "createdAt": "2026-12-01",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 24",
+  "topic": "Weihnachts-/Jahresmail an Kunden oder Team: Stichpunkte + Ton + Empfänger → 3 Varianten (kurz, persönlich, Rückblick), Betreffzeilen, LinkedIn-Version, Floskel-Check",
+  "angle": "Fester Anlass im Dezember: eine Mail, die nach dem Absender klingt statt nach Grußkarte. Abgrenzung zu R015 (eigener Stil allgemein) und R010 (heikle Nachricht): hier ein Anlass-Prompt mit Varianten, Personalisierung pro Empfänger und Floskel-Check.",
+  "hook": "Schick dieses Jahr keine langweilige Weihnachtsmail.",
+  "themaQuelle": "themen/de.md T23",
+  "source": "Keine Produkt- oder Faktenaussagen über Claude nötig. Beispielmail (Frau Berger, Shop, Umzug) ist ausgedacht und im Video als BEISPIEL markiert.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R025/reel.mp4",
+  "fileLinkedin": "reels/R025/reel_linkedin.mp4",
+  "tiktokTitle": "Schick keine langweilige Weihnachtsmail",
+  "caption": "Schick dieses Jahr keine langweilige Weihnachtsmail. 🎄\n\n„Frohe Weihnachten und einen guten Rutsch“ – und das war's? Deine Kunden und dein Team bekommen im Dezember Dutzende solcher Mails. Deine darf hängen bleiben.\n\n👉 Du gibst nur Stichpunkte zum Jahr, den Ton und die Empfänger ein\n👉 Claude schreibt 3 Varianten: kurz, persönlich, Rückblick\n👉 Dazu Betreffzeilen, eine LinkedIn-Version und ein Floskel-Check, der jede Standardformel durch einen echten Satz ersetzt\n\nSpeicher dir das jetzt – in drei Wochen wird's knapp.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachtsmail #PromptTipps #ClaudeAI #JonasNoen",
+  "captionLinkedin": "Im Dezember landen in jedem Postfach Dutzende Jahresmails – und die meisten sagen dasselbe: „ein ereignisreiches Jahr“, „besinnliche Feiertage“, „guten Rutsch“. Hängen bleibt davon wenig.\n\nWas besser funktioniert: konkret werden. Ein Projekt, das man gemeinsam gestemmt hat, ein ehrlicher Dank für etwas Bestimmtes, eine klare Info, wann man wieder erreichbar ist.\n\nIch nutze dafür einen festen Prompt: Stichpunkte zum Jahr, Ton und Empfängergruppe rein. Claude schreibt drei Varianten (kurz, persönlich, Rückblick), schlägt Betreffzeilen vor, baut eine LinkedIn-Fassung und markiert jede Floskel mit einem konkreten Ersatz. Wichtig: Der Prompt nutzt nur die Fakten aus den eigenen Stichpunkten – nichts wird dazuerfunden.\n\nSchreibt ihr eure Jahresmail jedes Jahr neu – oder gibt es bei euch eine feste Vorlage?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Weihnachts- und Jahresmail ohne Floskeln (Guide mit 3 Prompts)",
+   "text": "Du bist mein Texter für die Weihnachts- und Jahresmail. Schreib eine Mail, die klingt wie von einem Menschen – nicht wie eine Grußkarte von der Stange.\n\nABSENDER (wer bin ich / wer sind wir, was machen wir): ___\nEMPFÄNGER (z. B. Stammkunden, Team, Geschäftspartner, Kollegen): ___\nSTICHPUNKTE ZUM JAHR (was ist passiert, worauf bin ich stolz, wofür will ich danken – gern ungeordnet): ___\nTON (z. B. locker, herzlich, förmlich) + Anrede (du/Sie): ___\nWICHTIGE INFOS (z. B. Betriebsferien, Erreichbarkeit, Ausblick aufs neue Jahr): ___\n\nGeh so vor:\n1. Stell mir höchstens 3 kurze Rückfragen, falls etwas Wichtiges fehlt (z. B. ein konkretes Erlebnis mit den Empfängern). Sonst leg direkt los.\n2. Schreib 3 Varianten:\n   A) KURZ – höchstens 5 Sätze, für alle.\n   B) PERSÖNLICH – greift 1–2 meiner Stichpunkte konkret auf und dankt für etwas Bestimmtes.\n   C) RÜCKBLICK – 3 Momente aus dem Jahr + ein Satz Ausblick.\n3. Zu jeder Variante 3 Betreffzeilen (keine davon mit „Frohe Weihnachten“).\n4. Eine LinkedIn-Version (höchstens 120 Wörter, eine Frage am Ende, ohne Kundennamen).\n5. Floskel-Check: Liste alle Standard-Floskeln, die du vermieden hast oder die ich noch drin habe, und ersetze jede durch einen konkreten Satz.\n\nRegeln: Nutze nur Fakten aus meinen Stichpunkten – erfinde keine Zahlen, Projekte oder Namen. Keine Übertreibungen, keine Emojis außer ich will es. Kurze Sätze.",
+   "hinweis": "Im Dezember in einen neuen Chat einfügen, die Lücken mit deinen Stichpunkten füllen und die passende der drei Varianten nehmen – danach den Floskel-Check selbst gegenlesen."
+  },
+  "guide": {
+   "titel": "Guide: Die Weihnachts- und Jahresmail, die hängen bleibt",
+   "ziel": "In 10 Minuten eine Jahresmail an Kunden oder Team, die nach dir klingt: 3 Varianten, Betreffzeilen, LinkedIn-Fassung, persönliche Versionen pro Empfänger und kein einziger Floskel-Satz.",
+   "schritte": [
+    {
+     "titel": "Stichpunkte sammeln.",
+     "text": "5 Minuten, ungeordnet: Was ist dieses Jahr passiert? Worauf bist du stolz? Wem willst du wofür danken? Wann bist du zwischen den Jahren erreichbar? Konkrete Erlebnisse schlagen allgemeine Aussagen."
+    },
+    {
+     "titel": "Prompt 1 ausfüllen.",
+     "text": "Absender, Empfänger, Stichpunkte, Ton und wichtige Infos eintragen. Claude fragt höchstens 3 Dinge nach und liefert dann 3 Varianten, Betreffzeilen, eine LinkedIn-Fassung und den Floskel-Check."
+    },
+    {
+     "titel": "Variante wählen.",
+     "text": "KURZ für große Verteiler, PERSÖNLICH für Stammkunden und Team, RÜCKBLICK für Partner, die das Jahr mit dir erlebt haben. Lies sie einmal laut – was du so nie sagen würdest, fliegt raus."
+    },
+    {
+     "titel": "Für wichtige Empfänger personalisieren.",
+     "text": "Mit Prompt 2 bekommst du pro Person eine eigene Fassung – nur Anrede, ein Satz zum gemeinsamen Erlebnis und der Dank ändern sich."
+    },
+    {
+     "titel": "Gegenlesen lassen.",
+     "text": "Schon geschrieben oder nachbearbeitet? Prompt 3 prüft auf Floskeln, KI-Klang und fehlende Infos und gibt dir die überarbeitete Fassung zurück."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Die Jahresmail → 3 Varianten + Betreff + LinkedIn + Floskel-Check",
+     "text": "Du bist mein Texter für die Weihnachts- und Jahresmail. Schreib eine Mail, die klingt wie von einem Menschen – nicht wie eine Grußkarte von der Stange.\n\nABSENDER (wer bin ich / wer sind wir, was machen wir): ___\nEMPFÄNGER (z. B. Stammkunden, Team, Geschäftspartner, Kollegen): ___\nSTICHPUNKTE ZUM JAHR (was ist passiert, worauf bin ich stolz, wofür will ich danken – gern ungeordnet): ___\nTON (z. B. locker, herzlich, förmlich) + Anrede (du/Sie): ___\nWICHTIGE INFOS (z. B. Betriebsferien, Erreichbarkeit, Ausblick aufs neue Jahr): ___\n\nGeh so vor:\n1. Stell mir höchstens 3 kurze Rückfragen, falls etwas Wichtiges fehlt (z. B. ein konkretes Erlebnis mit den Empfängern). Sonst leg direkt los.\n2. Schreib 3 Varianten:\n   A) KURZ – höchstens 5 Sätze, für alle.\n   B) PERSÖNLICH – greift 1–2 meiner Stichpunkte konkret auf und dankt für etwas Bestimmtes.\n   C) RÜCKBLICK – 3 Momente aus dem Jahr + ein Satz Ausblick.\n3. Zu jeder Variante 3 Betreffzeilen (keine davon mit „Frohe Weihnachten“).\n4. Eine LinkedIn-Version (höchstens 120 Wörter, eine Frage am Ende, ohne Kundennamen).\n5. Floskel-Check: Liste alle Standard-Floskeln, die du vermieden hast oder die ich noch drin habe, und ersetze jede durch einen konkreten Satz.\n\nRegeln: Nutze nur Fakten aus meinen Stichpunkten – erfinde keine Zahlen, Projekte oder Namen. Keine Übertreibungen, keine Emojis außer ich will es. Kurze Sätze.",
+     "wann": "Einmal pro Empfängergruppe, sobald deine Stichpunkte stehen."
+    },
+    {
+     "titel": "Persönliche Fassungen pro Empfänger",
+     "text": "Nimm Variante ___ und mach daraus persönliche Fassungen für diese Empfänger:\n\n1. Name: ___ | Beziehung: ___ | gemeinsames Erlebnis/Projekt 2026: ___\n2. Name: ___ | Beziehung: ___ | gemeinsames Erlebnis/Projekt 2026: ___\n3. Name: ___ | Beziehung: ___ | gemeinsames Erlebnis/Projekt 2026: ___\n\nÄndere pro Person nur Anrede, einen Satz zum gemeinsamen Erlebnis und den Dank. Der Rest bleibt gleich, damit es schnell geht. Erfinde nichts, was ich nicht angegeben habe – wenn bei einer Person das Erlebnis fehlt, schreib [ERGÄNZEN]. Gib jede Fassung einzeln zum Kopieren aus.",
+     "wann": "Für die 3–10 Menschen, die mehr als eine Rundmail verdient haben."
+    },
+    {
+     "titel": "Der Floskel-Lektor",
+     "text": "Hier ist meine fertige Weihnachts-/Jahresmail:\n___\n\nPrüf sie wie ein ehrlicher Lektor:\n1. Markiere jede Floskel (z. B. „besinnliche Feiertage“, „ein ereignisreiches Jahr“, „guten Rutsch“) und schlag einen konkreten Ersatz vor.\n2. Klingt ein Satz nach KI oder Werbetext? Zitier ihn und schreib ihn natürlicher.\n3. Fehlt etwas Wichtiges (Erreichbarkeit zwischen den Jahren, Dank, Anrede)?\n4. Gib mir am Ende die überarbeitete Fassung komplett zurück – gleiche Länge, gleicher Ton.",
+     "wann": "Für jede fertige Mail – auch die, die du selbst geschrieben hast."
+    }
+   ],
+   "beispiel": "Lena hat eine kleine Webdesign-Agentur. Stichpunkte: neuer Online-Shop für eine Bäckerei gelaunched, Büro-Umzug im Sommer, zwei neue Kolleginnen, Betriebsferien 23.12.–6.1. Ton: locker, aber herzlich, Sie-Form, Empfänger: Stammkunden. Prompt 1 liefert eine kurze Rundmail, eine persönliche Fassung, die sich für das Vertrauen beim Shop-Projekt bedankt, und einen Rückblick mit drei Momenten. Prompt 2 macht daraus fünf persönliche Mails für ihre wichtigsten Kunden. Der Floskel-Check ersetzt „ein ereignisreiches Jahr“ durch „ein Jahr mit neuem Shop, neuem Büro und zwei neuen Kolleginnen“.",
+   "check": [
+    "Kommt mindestens ein konkretes Erlebnis oder ein konkreter Dank vor?",
+    "Keine Floskel ohne Ersatz (Floskel-Check durchgesehen)",
+    "Erreichbarkeit zwischen den Jahren steht drin",
+    "Alle Fakten stammen aus deinen Stichpunkten – nichts dazuerfunden"
+   ]
+  },
+  "costUsd": 0.18,
+  "plannedFor": null,
+  "music": "assets/music/lofi-105.mp3",
+  "durationSec": 15.9,
+  "durationSecLinkedin": 13.8,
+  "sha256": "a19483068e9333feff799d3b9346fb304629556f9756b8330a3b732cb027fa3f"
  }
 ]
