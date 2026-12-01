@@ -2424,5 +2424,88 @@
         "firstComment": true
       }
     }
+  },
+  {
+    "id": "E019",
+    "type": "reel",
+    "createdAt": "2026-12-01",
+    "status": "sending",
+    "format": "memoji",
+    "series": "Claude Codes Part 19",
+    "fromDe": "R025",
+    "topic": "Holiday / year-end email to clients or team: notes + tone + recipients → 3 versions (short, personal, look back), subject lines, LinkedIn version, cliché check; prompt 2 personalises per recipient, prompt 3 is the cliché editor",
+    "angle": "Fixed December occasion: an email that sounds like the sender instead of a greeting card. International and inclusive ('holiday email', no specific holiday assumed). Different from E009 (your own writing style in general) and E004 (awkward messages): an occasion prompt with versions, personalisation per recipient and a cliché check.",
+    "hook": "Don't send a boring holiday email this year.",
+    "themaQuelle": "register.json R025",
+    "source": "No product or factual claims about Claude needed. The example email (Sarah, online shop, office move, back on January 7, signed Lena) is made up and labelled EXAMPLE in the video.",
+    "voice": "Jonas Noen (ElevenLabs clone, eleven_v4), tempo 1.15",
+    "lipsync": "veed-lipsync",
+    "file": "en/reels/E019/reel.mp4",
+    "fileLinkedin": "en/reels/E019/reel_linkedin.mp4",
+    "tiktokTitle": "Don't send a boring holiday email this year",
+    "caption": "Don't send a boring holiday email this year. 🎄\n\n\"Season's greetings and best wishes for the new year\" – and that's it? Your clients and your team get dozens of those in December. Yours can be the one they actually remember.\n\n👉 You only type in a few notes on your year, the tone and who it's for\n👉 Claude writes 3 versions: short, personal, look back\n👉 Plus subject lines, a LinkedIn version and a cliché check that swaps every stock phrase for a real sentence\n\nSave this now – in three weeks it gets tight.\n\nComment PROMPT and I'll send you the full guide.\n\n#ClaudeAI #AIPrompts #EmailWriting #HolidayEmail #AITools",
+    "captionX": "Don't send a boring holiday email this year 🎄 Add notes on your year, the tone + recipients → Claude writes 3 versions, subject lines, a LinkedIn post and kills every cliché. Comment PROMPT for the guide",
+    "captionLinkedIn": "Every December, inboxes fill up with year-end emails – and most of them say the same thing: \"what a year it's been\", \"season's greetings\", \"all the best for the new year\". Very little of it sticks.\n\nWhat works better: be specific. A project you pulled off together, a real thank-you for something particular, a clear note on when you're reachable again.\n\nI use a fixed prompt for this: notes on the year, tone and recipient group go in. Claude writes three versions (short, personal, look back), suggests subject lines, drafts a LinkedIn version and flags every cliché with a concrete replacement. Important: the prompt only uses the facts from your own notes – nothing gets made up.\n\nDo you write your year-end email from scratch every year – or do you have a template?\n\nFull guide with all prompts → link in the first comment 👇",
+    "vorlage": {
+      "titel": "Holiday & year-end email without clichés (guide with 3 prompts)",
+      "text": "You are my copywriter for this year's holiday and year-end email. Write an email that sounds like a human wrote it – not like a store-bought greeting card.\n\nSENDER (who I am / who we are, what we do): ___\nRECIPIENTS (e.g. regular clients, team, partners, colleagues): ___\nNOTES ON THE YEAR (what happened, what I'm proud of, what I want to thank them for – messy is fine): ___\nTONE (e.g. casual, warm, formal) + how I address them (first name / last name): ___\nIMPORTANT INFO (e.g. holiday closure, when we're reachable, a look at next year): ___\n\nWork like this:\n1. Ask me at most 3 short questions if something important is missing (e.g. a specific moment with the recipients). Otherwise start right away.\n2. Write 3 versions:\n   A) SHORT – 5 sentences max, works for everyone.\n   B) PERSONAL – picks up 1–2 of my notes and thanks them for something specific.\n   C) LOOK BACK – 3 moments from the year + one sentence about next year.\n3. For each version, 3 subject lines (none of them with \"Merry Christmas\" or \"Season's greetings\").\n4. A LinkedIn version (120 words max, one question at the end, no client names).\n5. Cliché check: list every stock phrase you avoided or that I still have in there, and replace each one with a concrete sentence.\n\nRules: Use only facts from my notes – don't invent numbers, projects or names. No exaggeration, no emojis unless I ask. Short sentences. Keep it inclusive unless I name a specific holiday.",
+      "hinweis": "In December, paste it into a new chat, fill the gaps with your notes and pick the version that fits – then read the cliché check yourself once more."
+    },
+    "guide": {
+      "titel": "Guide: The holiday & year-end email people actually remember",
+      "ziel": "A year-end email to clients or your team in 10 minutes that sounds like you: 3 versions, subject lines, a LinkedIn version, personal versions per recipient and not a single cliché.",
+      "schritte": [
+        {
+          "titel": "Collect your notes.",
+          "text": "5 minutes, messy is fine: What happened this year? What are you proud of? Who do you want to thank, and for what? When are you reachable over the holidays? Specific moments beat general statements."
+        },
+        {
+          "titel": "Fill in prompt 1.",
+          "text": "Add sender, recipients, notes, tone and important info. Claude asks at most 3 questions, then delivers 3 versions, subject lines, a LinkedIn version and the cliché check."
+        },
+        {
+          "titel": "Pick a version.",
+          "text": "SHORT for big mailing lists, PERSONAL for regular clients and your team, LOOK BACK for partners who went through the year with you. Read it out loud once – anything you'd never say like that goes."
+        },
+        {
+          "titel": "Personalise for the people who matter.",
+          "text": "Prompt 2 gives you one version per person – only the greeting, one sentence about your shared moment and the thank-you change."
+        },
+        {
+          "titel": "Get it edited.",
+          "text": "Already wrote one yourself or edited the draft? Prompt 3 checks for clichés, AI-sounding lines and missing info and hands you the revised version."
+        }
+      ],
+      "prompts": [
+        {
+          "titel": "The year-end email → 3 versions + subject lines + LinkedIn + cliché check",
+          "text": "You are my copywriter for this year's holiday and year-end email. Write an email that sounds like a human wrote it – not like a store-bought greeting card.\n\nSENDER (who I am / who we are, what we do): ___\nRECIPIENTS (e.g. regular clients, team, partners, colleagues): ___\nNOTES ON THE YEAR (what happened, what I'm proud of, what I want to thank them for – messy is fine): ___\nTONE (e.g. casual, warm, formal) + how I address them (first name / last name): ___\nIMPORTANT INFO (e.g. holiday closure, when we're reachable, a look at next year): ___\n\nWork like this:\n1. Ask me at most 3 short questions if something important is missing (e.g. a specific moment with the recipients). Otherwise start right away.\n2. Write 3 versions:\n   A) SHORT – 5 sentences max, works for everyone.\n   B) PERSONAL – picks up 1–2 of my notes and thanks them for something specific.\n   C) LOOK BACK – 3 moments from the year + one sentence about next year.\n3. For each version, 3 subject lines (none of them with \"Merry Christmas\" or \"Season's greetings\").\n4. A LinkedIn version (120 words max, one question at the end, no client names).\n5. Cliché check: list every stock phrase you avoided or that I still have in there, and replace each one with a concrete sentence.\n\nRules: Use only facts from my notes – don't invent numbers, projects or names. No exaggeration, no emojis unless I ask. Short sentences. Keep it inclusive unless I name a specific holiday.",
+          "wann": "Once per recipient group, as soon as your notes are ready."
+        },
+        {
+          "titel": "Personal versions per recipient",
+          "text": "Take version ___ and turn it into personal versions for these recipients:\n\n1. Name: ___ | Relationship: ___ | Shared moment/project this year: ___\n2. Name: ___ | Relationship: ___ | Shared moment/project this year: ___\n3. Name: ___ | Relationship: ___ | Shared moment/project this year: ___\n\nFor each person, change only the greeting, one sentence about the shared moment, and the thank-you. Keep the rest the same so it's fast. Don't invent anything I didn't give you – if a shared moment is missing for someone, write [ADD]. Give me each version separately so I can copy it.",
+          "wann": "For the 3–10 people who deserve more than a mass email."
+        },
+        {
+          "titel": "The cliché editor",
+          "text": "Here is my finished holiday / year-end email:\n___\n\nReview it like an honest editor:\n1. Mark every cliché (e.g. \"Season's greetings\", \"what a year it's been\", \"all the best for the new year\") and suggest a concrete replacement.\n2. Does any sentence sound like AI or ad copy? Quote it and rewrite it more naturally.\n3. Is anything important missing (when I'm reachable over the holidays, a thank-you, the greeting)?\n4. At the end, give me the full revised version – same length, same tone.",
+          "wann": "For every finished email – including the one you wrote yourself."
+        }
+      ],
+      "beispiel": "Lena runs a small web design studio. Notes: launched a new online shop for a bakery client, moved offices in the summer, two new hires, closed from Dec 23 to Jan 6. Tone: casual but warm, first names, recipients: regular clients. Prompt 1 gives her a short mass email, a personal version that thanks the bakery for trusting her with the shop project, and a look back with three moments. Prompt 2 turns it into five personal emails for her most important clients. The cliché check replaces \"what a year it's been\" with \"a year with a new shop, a new office and two new colleagues\".",
+      "check": [
+        "At least one specific moment or specific thank-you is in there",
+        "No cliché without a replacement (cliché check reviewed)",
+        "It says when you're reachable over the holidays",
+        "Every fact comes from your notes – nothing made up"
+      ]
+    },
+    "music": "assets/music/lofi-105.mp3",
+    "costUsd": 0.15,
+    "durationSec": 15.8,
+    "durationSecLinkedin": 13.8,
+    "sha256": "8a9c4ae66e4d14ee9cd79e898b2bf2509a7872a46321a1ae8d58e6227e3b139a",
+    "plannedFor": "2026-12-01T20:30:00+01:00"
   }
 ]
