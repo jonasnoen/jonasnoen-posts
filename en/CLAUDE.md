@@ -6,7 +6,7 @@ Sounds, Lipsync, Guide-Aufbau, „Hype ja, Lügen nein“, Prompt-Pflicht). **Hi
 
 ## Getrennt halten
 - **Metricool-Marke „Jonas Noen English“, blogId `7916347`** (Instagram `jonasnoen.ai`, TikTok `jonasnoen.ai`,
-  X `jonasnoen`, LinkedIn eigenes englisches Profil). **Niemals** die deutsche Marke 7001759 benutzen.
+  LinkedIn eigenes englisches Profil; X `jonasnoen` hängt noch in der Marke, wird aber **nicht mehr bespielt**). **Niemals** die deutsche Marke 7001759 benutzen.
 - Liste: `en/register.json` (IDs `E001`, `E002` …; Starter-Guide `G002` ist kein Post).
 - Dateien: `en/reels/E###/` (reel.mp4, reel_linkedin.mp4, source/), Karussells `en/carousels/EK###/`.
 - Guide-Seite: `python3 engine/site/build.py en` → `docs/en/` → **https://jonasnoen.github.io/jonasnoen-posts/en/**
@@ -34,12 +34,12 @@ Sounds, Lipsync, Guide-Aufbau, „Hype ja, Lügen nein“, Prompt-Pflicht). **Hi
 - Zeit: **20:30 Europe/Berlin** (= 14:30 New York, 19:30 London). Höchstens ein Post pro Tag.
 - **Instagram (REEL, isAiGenerated) + TikTok (title Pflicht, isAigc)** mit derselben Caption, Ende:
   „Comment PROMPT and I'll send you the full guide.“ 4–6 englische Hashtags (z. B. #ClaudeAI #AIPrompts #PromptEngineering #AITools).
-- **X:** gleiches Reel, Kurzfassung der Caption (≤ 250 Zeichen inkl. „Comment PROMPT for the guide“).
+- **X: keine Posts mehr** (vom Nutzer entschieden, 02.12.2026). Nichts mit Provider `twitter` planen.
 - **LinkedIn:** eigene **Fassung des Videos ohne PROMPT** (dort keine Automatik): `NO_CTA=1 REEL=E### … node render.cjs full
   final_nocta.mp4` (+ gleiche Lautheits-Korrektur wie beim Reel), dann `python3 engine/tools/cut_cta.py final_nocta.mp4
   words.json en/reels/E###/reel_linkedin.mp4` (schneidet den gesprochenen PROMPT-Satz raus, Lippen bleiben synchron).
   Sachlichere Caption (Mehrwert, 1 Frage), endet mit „Full guide with all prompts → link in the first comment 👇“;
   `firstCommentText` = „Here's the full guide with all prompts, free to copy: https://jonasnoen.github.io/jonasnoen-posts/en/“.
 - Flows (vom Nutzer eingerichtet): Instagram Kommentar PROMPT → DM → Link; TikTok Kommentar PROMPT → öffentliche Antwort mit Link.
-- Danach Metricool-IDs in `en/register.json` (`platforms.instagram/tiktok/x/linkedin`), Status wie DE (`sending` → `scheduled`,
+- Danach Metricool-IDs in `en/register.json` (`platforms.instagram/tiktok/linkedin`), Status wie DE (`sending` → `scheduled`,
   unklar → `unknown`, nie doppelt senden).
