@@ -2923,7 +2923,7 @@
   "id": "R026",
   "type": "reel",
   "createdAt": "2026-12-02",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 217.2,
   "series": "Claude-Codes Teil 25",
@@ -2971,17 +2971,17 @@
    ],
    "prompts": [
     {
-     "titel": "Prompt 1 · Speicher-Aufräumer",
+     "titel": "Speicher-Aufräumer",
      "text": "Du bist mein Speicher-Aufräumer. Ich bin kein Technik-Profi – erklär alles in einfachen Worten.\n\nMeine Angaben:\n- Gerät: ___ (z. B. iPhone 13, Android-Handy von ___, MacBook, Windows-Laptop)\n- Speicher belegt: ___ GB von ___ GB\n- Speicheraufteilung aus den Einstellungen (Kategorien + Größen, gern als Screenshot): ___\n- Die größten Apps bzw. Ordner mit Größe: ___\n- Was auf keinen Fall verloren gehen darf: ___\n- Habe ich ein Backup (Cloud, externe Festplatte)? ___\n\nAufgabe:\n1. Kurzes Urteil: Was frisst hier den meisten Platz – und ist das normal?\n2. Eine Aufräumliste, sortiert nach „bringt am meisten Platz“. Pro Punkt: was ich tue, wo ich es auf meinem Gerät ungefähr finde, wie viel Platz es grob bringen könnte (nur aus meinen Zahlen abgeleitet, als Schätzung markiert) und eine Ampel: SICHER (kann direkt weg) / ERST SICHERN (vorher Backup) / FINGER WEG.\n3. Eine Liste „Vorher sichern“: was ich vor dem Löschen sichern sollte und wie.\n4. Eine Liste „Nie löschen“: was ich auf keinen Fall entfernen sollte (z. B. Systemdateien, Ordner, die ich nicht kenne).\n5. Ein Tipp, damit der Speicher nicht in drei Monaten wieder voll ist.\n\nRegeln: Du siehst mein Gerät nicht – arbeite nur mit meinen Angaben. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Reinigungs-Apps oder Käufe, bevor die kostenlosen Schritte durch sind.",
      "wann": "Wenn die Warnung „Speicher fast voll“ kommt – mit Screenshot oder Werten aus der Speicheranzeige."
     },
     {
-     "titel": "Prompt 2 · Schritt für Schritt mit Backup-Check",
+     "titel": "Schritt für Schritt mit Backup-Check",
      "text": "Wir arbeiten deine Aufräumliste jetzt gemeinsam ab. Gib mir immer nur EINEN Schritt auf einmal, mit genauer Anleitung für mein Gerät (___).\nNach jedem Schritt melde ich dir den neuen Wert aus der Speicheranzeige (belegt: ___ GB). Sag mir dann, ob es etwas gebracht hat, und gib mir den nächsten Schritt.\nBevor wir etwas mit der Ampel ERST SICHERN anfassen: Frag mich, ob mein Backup fertig ist, und erklär mir, wie ich prüfe, dass es wirklich vollständig ist. Ohne mein „Backup ist ok“ geht es nicht weiter.",
      "wann": "Direkt danach im selben Chat, um die Liste sicher abzuarbeiten."
     },
     {
-     "titel": "Prompt 3 · Monatsroutine",
+     "titel": "Monatsroutine",
      "text": "Bau mir eine 10-Minuten-Routine für einmal im Monat, damit mein Speicher nicht wieder vollläuft.\nGerät: ___\nMeine größten Platzfresser laut Aufräumliste: ___\nLiefere: eine Checkliste mit höchstens 6 Punkten zum Abhaken, eine Erinnerung als Kalendertext zum Kopieren und welche automatischen Einstellungen ich einmalig einschalten kann. Nenn Einstellungen nur, wenn du sicher bist, dass es sie auf meinem Gerät gibt – sonst sag, wo ich nachsehen kann.",
      "wann": "Wenn wieder Platz ist – damit es so bleibt."
     }
@@ -2993,6 +2993,42 @@
     "Nach jedem Schritt die Speicheranzeige neu geprüft",
     "Keine Reinigungs-App gekauft, bevor die kostenlosen Schritte durch sind"
    ]
+  },
+  "costUsd": 0.17,
+  "plannedFor": "2026-12-02T18:30:00+01:00",
+  "music": "assets/music/groove-115.mp3",
+  "durationSec": 16.5,
+  "durationSecLinkedin": 14.4,
+  "sha256": "471e3e143f71e2443e3e7d26e18a99197bb7908d9bf7e3de1168db98c8559f47",
+  "mediaCommit": "6fc2d5683765619dd0c6d59f990c696078af97b0",
+  "metricool": {
+   "postId": 451321070,
+   "uuid": "4474563019426120315",
+   "publishAt": "2026-12-02T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 451321070,
+    "scheduledAt": "2026-12-02T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 451321070,
+    "scheduledAt": "2026-12-02T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 451321108,
+    "uuid": "-8392694752291763386",
+    "scheduledAt": "2026-12-02T18:30:00+01:00",
+    "file": "reels/R026/reel_linkedin.mp4",
+    "firstComment": true
+   }
   }
  }
 ]

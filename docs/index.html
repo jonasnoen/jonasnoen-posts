@@ -38,7 +38,7 @@ footer a{color:var(--violet)}
   <p class="goal">Mit der Speicheranzeige deines Geräts herausfinden, was wirklich Platz frisst, und in der richtigen Reihenfolge aufräumen – erst sichern, dann löschen, nichts Wichtiges verlieren.</p>
   <h3>So gehst du vor</h3>
   <ol class="steps"><li><b>Speicheranzeige öffnen.</b> iPhone: Einstellungen → Allgemein → iPhone-Speicher. Mac: Systemeinstellungen → Allgemein → Speicher. Windows: Einstellungen → System → Speicher. Android: Einstellungen → Speicher (heißt je nach Hersteller etwas anders). Screenshot machen oder Kategorien und Größen abtippen.</li><li><b>Infos ergänzen.</b> Gerät, wie viel belegt ist, die größten Apps oder Ordner – und ehrlich aufschreiben, was auf keinen Fall verloren gehen darf und ob es ein Backup gibt.</li><li><b>Aufräumliste holen.</b> Prompt 1 mit deinen Angaben abschicken. Claude sortiert nach „bringt am meisten Platz“ und gibt jedem Punkt eine Ampel: SICHER, ERST SICHERN oder FINGER WEG.</li><li><b>Erst sichern, dann löschen.</b> Mit Prompt 2 Schritt für Schritt abarbeiten. Bei allem mit ERST SICHERN zuerst das Backup prüfen. Nach jedem Schritt in der Speicheranzeige nachsehen.</li><li><b>Dranbleiben.</b> Prompt 3 baut dir eine kurze Monatsroutine, damit der Speicher nicht wieder vollläuft.</li></ol>
-  <h3>Prompt 1: Prompt 1 · Speicher-Aufräumer</h3>
+  <h3>Prompt 1: Speicher-Aufräumer</h3>
   <pre id="v1">Du bist mein Speicher-Aufräumer. Ich bin kein Technik-Profi – erklär alles in einfachen Worten.
 
 Meine Angaben:
@@ -59,13 +59,13 @@ Aufgabe:
 Regeln: Du siehst mein Gerät nicht – arbeite nur mit meinen Angaben. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Reinigungs-Apps oder Käufe, bevor die kostenlosen Schritte durch sind.</pre>
   <button type="button" data-copy="v1">Kopieren</button>
   <p class="hint">Wenn die Warnung „Speicher fast voll“ kommt – mit Screenshot oder Werten aus der Speicheranzeige.</p>
-  <h3>Prompt 2: Prompt 2 · Schritt für Schritt mit Backup-Check</h3>
+  <h3>Prompt 2: Schritt für Schritt mit Backup-Check</h3>
   <pre id="v2">Wir arbeiten deine Aufräumliste jetzt gemeinsam ab. Gib mir immer nur EINEN Schritt auf einmal, mit genauer Anleitung für mein Gerät (___).
 Nach jedem Schritt melde ich dir den neuen Wert aus der Speicheranzeige (belegt: ___ GB). Sag mir dann, ob es etwas gebracht hat, und gib mir den nächsten Schritt.
 Bevor wir etwas mit der Ampel ERST SICHERN anfassen: Frag mich, ob mein Backup fertig ist, und erklär mir, wie ich prüfe, dass es wirklich vollständig ist. Ohne mein „Backup ist ok“ geht es nicht weiter.</pre>
   <button type="button" data-copy="v2">Kopieren</button>
   <p class="hint">Direkt danach im selben Chat, um die Liste sicher abzuarbeiten.</p>
-  <h3>Prompt 3: Prompt 3 · Monatsroutine</h3>
+  <h3>Prompt 3: Monatsroutine</h3>
   <pre id="v3">Bau mir eine 10-Minuten-Routine für einmal im Monat, damit mein Speicher nicht wieder vollläuft.
 Gerät: ___
 Meine größten Platzfresser laut Aufräumliste: ___
