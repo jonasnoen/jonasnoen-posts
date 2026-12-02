@@ -2547,7 +2547,7 @@
     "id": "E020",
     "type": "reel",
     "createdAt": "2026-12-02",
-    "status": "sending",
+    "status": "scheduled",
     "format": "creme",
     "faceOffset": 553,
     "series": "Claude Codes Part 20",
@@ -2625,6 +2625,35 @@
     "plannedFor": "2026-12-02T20:30:00+01:00",
     "durationSec": 15.3,
     "durationSecLinkedin": 13.3,
-    "sha256": "9d4dc1a6c0a3108e654099d44d6de20408b3bf99694da42268cc1f82eac4ef8c"
+    "sha256": "9d4dc1a6c0a3108e654099d44d6de20408b3bf99694da42268cc1f82eac4ef8c",
+    "mediaCommit": "15d575a7ef8f07395cc0cbe183760fecb2012304",
+    "platforms": {
+      "instagram": {
+        "status": "scheduled",
+        "metricoolPostId": 451417474,
+        "uuid": "-335917868256443795",
+        "scheduledAt": "2026-12-02T20:30:00+01:00"
+      },
+      "tiktok": {
+        "status": "scheduled",
+        "metricoolPostId": 451417474,
+        "uuid": "-335917868256443795",
+        "scheduledAt": "2026-12-02T20:30:00+01:00"
+      },
+      "x": {
+        "status": "scheduled",
+        "metricoolPostId": 451417677,
+        "uuid": "-8462368448883900103",
+        "scheduledAt": "2026-12-02T20:30:00+01:00"
+      },
+      "linkedin": {
+        "status": "scheduled",
+        "metricoolPostId": 451417711,
+        "uuid": "-3705430690486072700",
+        "scheduledAt": "2026-12-02T20:30:00+01:00",
+        "file": "en/reels/E020/reel_linkedin.mp4",
+        "firstComment": true
+      }
+    }
   }
 ]
