@@ -2542,5 +2542,89 @@
         "firstComment": true
       }
     }
+  },
+  {
+    "id": "E020",
+    "type": "reel",
+    "createdAt": "2026-12-02",
+    "status": "sending",
+    "format": "creme",
+    "faceOffset": 553,
+    "series": "Claude Codes Part 20",
+    "fromDe": "R026",
+    "topic": "Storage full: storage screen from your settings + biggest apps/folders → cleanup list sorted by 'frees the most' with traffic light SAFE / BACK UP FIRST / DON'T TOUCH, 'back up first' and 'never delete' lists; prompt 2 walks you through step by step (backup check), prompt 3 builds a monthly routine",
+    "angle": "Claude as cleanup helper for a full phone/laptop (everyday tech problem). Honest: Claude can't see the device, it works from your own details; GB values are estimates only. Different from E012 (Downloads folder structure/naming) and E018 (Wi-Fi).",
+    "hook": "Storage full? Claude finds what's eating your space.",
+    "themaQuelle": "register.json R026",
+    "source": "Storage screens per official help pages: Apple 'Manage storage on iPhone' (support.apple.com), Mac 'System Settings > General > Storage' (support.apple.com), Microsoft 'Manage drive space with Storage Sense' / Settings > System > Storage (support.microsoft.com) – paths as verified for R026 on 02.12.2026. All numbers in the video (128 GB, categories, ~22 GB etc.) are a made-up EXAMPLE and labelled as such; no space or time promises.",
+    "voice": "Jonas Noen (ElevenLabs clone, eleven_v4), tempo 1.15",
+    "lipsync": "veed-lipsync",
+    "file": "en/reels/E020/reel.mp4",
+    "fileLinkedin": "en/reels/E020/reel_linkedin.mp4",
+    "tiktokTitle": "Storage full? Claude finds what's eating your space",
+    "caption": "Storage full? Claude finds what's eating your space. 📱\n\n\"Storage almost full\" – and then you start deleting random photos? Don't.\n\n👉 Open the storage screen in your settings (a screenshot is enough)\n👉 Add your biggest apps and folders – and what must never get lost\n👉 Claude builds your cleanup list: what frees the most space, what's safe to delete and what you need to back up first\n\nHonest note: Claude can't see your device, it works with what you give it. So: backup first, then delete.\n\nSave this before the next warning pops up.\n\nComment PROMPT and I'll send you the full guide.\n\n#ClaudeAI #AIPrompts #TechTips #PhoneStorage #AITools",
+    "captionX": "Storage full? 📱 Paste your storage screen into Claude → cleanup list sorted by what frees the most, with SAFE / BACK UP FIRST / DON'T TOUCH for every item. Comment PROMPT for the guide",
+    "captionLinkedIn": "\"Storage almost full\" – and then people start deleting in a panic, often exactly the wrong things. Yet every device already ships the answer: the storage screen in the settings.\n\nA workflow I use with Claude:\n1. Open the storage screen (categories and sizes) and note the biggest apps or folders.\n2. Add what must never get lost and whether a backup exists.\n3. Claude turns that into a cleanup list sorted by \"frees the most space\" and labels every item: safe to delete, back up first, or don't touch.\n4. Then work through it step by step and check the storage screen again after each step.\n\nImportant: Claude can't see the device. It only works with your own details and should ask instead of guessing.\n\nHow do you handle storage – regular cleanups, or only when the warning shows up?\n\nFull guide with all prompts → link in the first comment 👇",
+    "vorlage": {
+      "titel": "Storage cleaner: find what's eating your space and free it up safely (guide with 3 prompts)",
+      "text": "You are my storage cleaner. I'm not a tech pro – explain everything in plain words.\n\nMy details:\n- Device: ___ (e.g. iPhone 13, Android phone from ___, MacBook, Windows laptop)\n- Storage used: ___ GB of ___ GB\n- Storage breakdown from my settings (categories + sizes, a screenshot is fine): ___\n- My biggest apps or folders with their size: ___\n- What must never get lost: ___\n- Do I have a backup (cloud, external drive)? ___\n\nYour task:\n1. Quick verdict: what's eating most of the space here – and is that normal?\n2. A cleanup list, sorted by \"frees the most space\". For each item: what I do, roughly where I find it on my device, how much space it might free (only derived from my numbers, marked as an estimate) and a traffic light: SAFE (can go right away) / BACK UP FIRST / DON'T TOUCH.\n3. A \"Back up first\" list: what I should save before deleting anything, and how.\n4. A \"Never delete\" list: what I should never remove (e.g. system files, folders I don't recognise).\n5. One tip so my storage isn't full again in three months.\n\nRules: You can't see my device – work only with my details. If information is missing, ask instead of guessing. If you're not sure about a menu path, say so. Don't recommend cleaner apps or purchases before the free steps are done.",
+      "hinweis": "Open the storage screen in your settings, put a screenshot or the numbers into the gaps and send – Claude gives you a cleanup list with a traffic light, what to back up first and what never to delete."
+    },
+    "guide": {
+      "titel": "Guide: Storage full – find the space eaters and clean up safely",
+      "ziel": "Use your device's own storage screen to find out what's really eating your space, then clean up in the right order – back up first, then delete, lose nothing important.",
+      "schritte": [
+        {
+          "titel": "Open the storage screen.",
+          "text": "iPhone: Settings → General → iPhone Storage. Mac: System Settings → General → Storage. Windows: Settings → System → Storage. Android: Settings → Storage (the name varies by manufacturer). Take a screenshot or type out the categories and sizes."
+        },
+        {
+          "titel": "Add your details.",
+          "text": "Device, how much is used, the biggest apps or folders – and be honest about what must never get lost and whether you have a backup."
+        },
+        {
+          "titel": "Get your cleanup list.",
+          "text": "Send prompt 1 with your details. Claude sorts by \"frees the most space\" and gives every item a traffic light: SAFE, BACK UP FIRST or DON'T TOUCH."
+        },
+        {
+          "titel": "Back up first, then delete.",
+          "text": "Work through it step by step with prompt 2. For anything marked BACK UP FIRST, check your backup before you delete. Look at the storage screen again after every step."
+        },
+        {
+          "titel": "Keep it that way.",
+          "text": "Prompt 3 builds you a short monthly routine so your storage doesn't fill up again."
+        }
+      ],
+      "prompts": [
+        {
+          "titel": "Storage cleaner",
+          "text": "You are my storage cleaner. I'm not a tech pro – explain everything in plain words.\n\nMy details:\n- Device: ___ (e.g. iPhone 13, Android phone from ___, MacBook, Windows laptop)\n- Storage used: ___ GB of ___ GB\n- Storage breakdown from my settings (categories + sizes, a screenshot is fine): ___\n- My biggest apps or folders with their size: ___\n- What must never get lost: ___\n- Do I have a backup (cloud, external drive)? ___\n\nYour task:\n1. Quick verdict: what's eating most of the space here – and is that normal?\n2. A cleanup list, sorted by \"frees the most space\". For each item: what I do, roughly where I find it on my device, how much space it might free (only derived from my numbers, marked as an estimate) and a traffic light: SAFE (can go right away) / BACK UP FIRST / DON'T TOUCH.\n3. A \"Back up first\" list: what I should save before deleting anything, and how.\n4. A \"Never delete\" list: what I should never remove (e.g. system files, folders I don't recognise).\n5. One tip so my storage isn't full again in three months.\n\nRules: You can't see my device – work only with my details. If information is missing, ask instead of guessing. If you're not sure about a menu path, say so. Don't recommend cleaner apps or purchases before the free steps are done.",
+          "wann": "When the \"storage almost full\" warning shows up – with a screenshot or the numbers from your storage screen."
+        },
+        {
+          "titel": "Step by step with a backup check",
+          "text": "Let's work through your cleanup list together now. Give me only ONE step at a time, with exact instructions for my device (___).\nAfter each step I'll send you the new number from my storage screen (used: ___ GB). Tell me whether it helped, then give me the next step.\nBefore we touch anything marked BACK UP FIRST: ask me whether my backup is done and explain how I check that it's really complete. No \"backup is OK\" from me – no next step.",
+          "wann": "Right after, in the same chat, to work through the list safely."
+        },
+        {
+          "titel": "Monthly routine",
+          "text": "Build me a 10-minute routine for once a month so my storage doesn't fill up again.\nDevice: ___\nMy biggest space eaters from the cleanup list: ___\nGive me: a checklist with at most 6 items to tick off, a reminder as calendar text to copy, and which automatic settings I can switch on once. Only name settings if you're sure they exist on my device – otherwise tell me where to look.",
+          "wann": "Once you've got space again – so it stays that way."
+        }
+      ],
+      "beispiel": "Made-up example: a phone with 128 GB, 124 GB used. The storage screen shows photos & videos 48 GB, apps 31 GB, messages 19 GB. Claude puts old videos at number 1 (BACK UP FIRST – check the backup before deleting), then media in chats, then offloading unused apps (on iPhone, offloading keeps the app's data) and the Downloads folder (SAFE). The GB numbers are estimates from your own figures – what it really frees is shown by the storage screen after each step.",
+      "check": [
+        "Backup is done and checked before anything marked BACK UP FIRST gets deleted",
+        "Nothing deleted that you don't recognise (system files, unknown folders)",
+        "Storage screen checked again after every step",
+        "No cleaner app bought before the free steps are done"
+      ]
+    },
+    "music": "assets/music/groove-115.mp3",
+    "costUsd": 0.16,
+    "plannedFor": "2026-12-02T20:30:00+01:00",
+    "durationSec": 15.3,
+    "durationSecLinkedin": 13.3,
+    "sha256": "9d4dc1a6c0a3108e654099d44d6de20408b3bf99694da42268cc1f82eac4ef8c"
   }
 ]
