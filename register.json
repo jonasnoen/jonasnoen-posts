@@ -2918,5 +2918,81 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R026",
+  "type": "reel",
+  "createdAt": "2026-12-02",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 217.2,
+  "series": "Claude-Codes Teil 25",
+  "topic": "Speicher voll: Speicheranzeige aus den Einstellungen + größte Apps/Ordner eingeben → Aufräumliste nach „bringt am meisten“ mit Ampel SICHER / ERST SICHERN / FINGER WEG, Liste „vorher sichern“ und „nie löschen“; Prompt 2 begleitet Schritt für Schritt (Backup-Check), Prompt 3 baut eine Monatsroutine",
+  "angle": "Claude als Aufräum-Helfer für vollen Handy-/Laptop-Speicher (Alltags-Technikproblem). Ehrlich: Claude sieht das Gerät nicht, es wertet die eigenen Angaben aus; GB-Werte nur als Schätzung. Abgrenzung zu R018 (Ordnerstruktur/Namensschema) und R024 (WLAN).",
+  "hook": "Speicher voll? Dieser Prompt findet deine Platzfresser.",
+  "themaQuelle": "themen/de.md T22 (Themen-Radar 30.11.2026)",
+  "source": "Speicheranzeigen laut Herstellerhilfe: Apple „iPhone-Speicher verwalten“ (support.apple.com/de-de/guide/iphone/iphc0b8b0842/ios, geprüft 02.12.2026) und Microsoft „Speichereinstellungen in Windows“ (support.microsoft.com, geprüft 02.12.2026). Alle Werte im Video (128 GB, Kategorien, ~22 GB usw.) sind ein ausgedachtes BEISPIEL und als solches markiert; keine Platz- oder Zeitversprechen.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R026/reel.mp4",
+  "fileLinkedin": "reels/R026/reel_linkedin.mp4",
+  "tiktokTitle": "Speicher voll? Dieser Prompt findet die Platzfresser",
+  "caption": "Speicher voll? Dieser Prompt findet deine Platzfresser. 📱\n\n„Speicher fast voll“ – und dann löschst du wahllos Fotos? Muss nicht sein.\n\n👉 Speicheranzeige aus den Einstellungen öffnen (Screenshot reicht)\n👉 Größte Apps und Ordner dazuschreiben – und was auf keinen Fall weg darf\n👉 Claude baut dir eine Aufräumliste: was am meisten Platz bringt, was sicher weg kann und was du vorher sichern musst\n\nEhrlich gesagt: Claude sieht dein Gerät nicht, es wertet deine Angaben aus. Darum: erst Backup, dann löschen.\n\nSpeicher dir das, bevor die nächste Warnung kommt.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Speicherplatz #TechTipps #PromptTipps #JonasNoen",
+  "captionLinkedin": "„Speicher fast voll“ – und dann wird hektisch gelöscht, oft genau das Falsche. Dabei liefert jedes Gerät die Antwort schon mit: die Speicheranzeige in den Einstellungen.\n\nEin Ablauf, den ich mit Claude nutze:\n1. Speicheranzeige öffnen (Kategorien und Größen) und die größten Apps oder Ordner notieren.\n2. Dazuschreiben, was auf keinen Fall verloren gehen darf und ob ein Backup existiert.\n3. Claude sortiert daraus eine Aufräumliste nach „bringt am meisten Platz“ und markiert jeden Punkt: sicher löschbar, erst sichern oder Finger weg.\n4. Danach Schritt für Schritt abarbeiten und nach jedem Schritt neu nachsehen.\n\nWichtig: Claude sieht das Gerät nicht. Es arbeitet nur mit den eigenen Angaben und soll nachfragen statt zu raten.\n\nWie räumt ihr euren Speicher auf – regelmäßig oder erst, wenn die Warnung kommt?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Speicher-Aufräumer: Platzfresser finden und sicher Platz schaffen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Speicher-Aufräumer. Ich bin kein Technik-Profi – erklär alles in einfachen Worten.\n\nMeine Angaben:\n- Gerät: ___ (z. B. iPhone 13, Android-Handy von ___, MacBook, Windows-Laptop)\n- Speicher belegt: ___ GB von ___ GB\n- Speicheraufteilung aus den Einstellungen (Kategorien + Größen, gern als Screenshot): ___\n- Die größten Apps bzw. Ordner mit Größe: ___\n- Was auf keinen Fall verloren gehen darf: ___\n- Habe ich ein Backup (Cloud, externe Festplatte)? ___\n\nAufgabe:\n1. Kurzes Urteil: Was frisst hier den meisten Platz – und ist das normal?\n2. Eine Aufräumliste, sortiert nach „bringt am meisten Platz“. Pro Punkt: was ich tue, wo ich es auf meinem Gerät ungefähr finde, wie viel Platz es grob bringen könnte (nur aus meinen Zahlen abgeleitet, als Schätzung markiert) und eine Ampel: SICHER (kann direkt weg) / ERST SICHERN (vorher Backup) / FINGER WEG.\n3. Eine Liste „Vorher sichern“: was ich vor dem Löschen sichern sollte und wie.\n4. Eine Liste „Nie löschen“: was ich auf keinen Fall entfernen sollte (z. B. Systemdateien, Ordner, die ich nicht kenne).\n5. Ein Tipp, damit der Speicher nicht in drei Monaten wieder voll ist.\n\nRegeln: Du siehst mein Gerät nicht – arbeite nur mit meinen Angaben. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Reinigungs-Apps oder Käufe, bevor die kostenlosen Schritte durch sind.",
+   "hinweis": "Speicheranzeige in den Einstellungen öffnen, Screenshot oder Werte in die Lücken, abschicken – Claude liefert eine Aufräumliste mit Ampel, was du vorher sichern musst und was du nie löschen solltest."
+  },
+  "guide": {
+   "titel": "Guide: Speicher voll – Platzfresser finden und sicher aufräumen",
+   "ziel": "Mit der Speicheranzeige deines Geräts herausfinden, was wirklich Platz frisst, und in der richtigen Reihenfolge aufräumen – erst sichern, dann löschen, nichts Wichtiges verlieren.",
+   "schritte": [
+    {
+     "titel": "Speicheranzeige öffnen.",
+     "text": "iPhone: Einstellungen → Allgemein → iPhone-Speicher. Mac: Systemeinstellungen → Allgemein → Speicher. Windows: Einstellungen → System → Speicher. Android: Einstellungen → Speicher (heißt je nach Hersteller etwas anders). Screenshot machen oder Kategorien und Größen abtippen."
+    },
+    {
+     "titel": "Infos ergänzen.",
+     "text": "Gerät, wie viel belegt ist, die größten Apps oder Ordner – und ehrlich aufschreiben, was auf keinen Fall verloren gehen darf und ob es ein Backup gibt."
+    },
+    {
+     "titel": "Aufräumliste holen.",
+     "text": "Prompt 1 mit deinen Angaben abschicken. Claude sortiert nach „bringt am meisten Platz“ und gibt jedem Punkt eine Ampel: SICHER, ERST SICHERN oder FINGER WEG."
+    },
+    {
+     "titel": "Erst sichern, dann löschen.",
+     "text": "Mit Prompt 2 Schritt für Schritt abarbeiten. Bei allem mit ERST SICHERN zuerst das Backup prüfen. Nach jedem Schritt in der Speicheranzeige nachsehen."
+    },
+    {
+     "titel": "Dranbleiben.",
+     "text": "Prompt 3 baut dir eine kurze Monatsroutine, damit der Speicher nicht wieder vollläuft."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Speicher-Aufräumer",
+     "text": "Du bist mein Speicher-Aufräumer. Ich bin kein Technik-Profi – erklär alles in einfachen Worten.\n\nMeine Angaben:\n- Gerät: ___ (z. B. iPhone 13, Android-Handy von ___, MacBook, Windows-Laptop)\n- Speicher belegt: ___ GB von ___ GB\n- Speicheraufteilung aus den Einstellungen (Kategorien + Größen, gern als Screenshot): ___\n- Die größten Apps bzw. Ordner mit Größe: ___\n- Was auf keinen Fall verloren gehen darf: ___\n- Habe ich ein Backup (Cloud, externe Festplatte)? ___\n\nAufgabe:\n1. Kurzes Urteil: Was frisst hier den meisten Platz – und ist das normal?\n2. Eine Aufräumliste, sortiert nach „bringt am meisten Platz“. Pro Punkt: was ich tue, wo ich es auf meinem Gerät ungefähr finde, wie viel Platz es grob bringen könnte (nur aus meinen Zahlen abgeleitet, als Schätzung markiert) und eine Ampel: SICHER (kann direkt weg) / ERST SICHERN (vorher Backup) / FINGER WEG.\n3. Eine Liste „Vorher sichern“: was ich vor dem Löschen sichern sollte und wie.\n4. Eine Liste „Nie löschen“: was ich auf keinen Fall entfernen sollte (z. B. Systemdateien, Ordner, die ich nicht kenne).\n5. Ein Tipp, damit der Speicher nicht in drei Monaten wieder voll ist.\n\nRegeln: Du siehst mein Gerät nicht – arbeite nur mit meinen Angaben. Fehlt dir eine Info, frag nach, statt zu raten. Bist du dir bei einem Menüpfad nicht sicher, sag das dazu. Empfiehl keine Reinigungs-Apps oder Käufe, bevor die kostenlosen Schritte durch sind.",
+     "wann": "Wenn die Warnung „Speicher fast voll“ kommt – mit Screenshot oder Werten aus der Speicheranzeige."
+    },
+    {
+     "titel": "Prompt 2 · Schritt für Schritt mit Backup-Check",
+     "text": "Wir arbeiten deine Aufräumliste jetzt gemeinsam ab. Gib mir immer nur EINEN Schritt auf einmal, mit genauer Anleitung für mein Gerät (___).\nNach jedem Schritt melde ich dir den neuen Wert aus der Speicheranzeige (belegt: ___ GB). Sag mir dann, ob es etwas gebracht hat, und gib mir den nächsten Schritt.\nBevor wir etwas mit der Ampel ERST SICHERN anfassen: Frag mich, ob mein Backup fertig ist, und erklär mir, wie ich prüfe, dass es wirklich vollständig ist. Ohne mein „Backup ist ok“ geht es nicht weiter.",
+     "wann": "Direkt danach im selben Chat, um die Liste sicher abzuarbeiten."
+    },
+    {
+     "titel": "Prompt 3 · Monatsroutine",
+     "text": "Bau mir eine 10-Minuten-Routine für einmal im Monat, damit mein Speicher nicht wieder vollläuft.\nGerät: ___\nMeine größten Platzfresser laut Aufräumliste: ___\nLiefere: eine Checkliste mit höchstens 6 Punkten zum Abhaken, eine Erinnerung als Kalendertext zum Kopieren und welche automatischen Einstellungen ich einmalig einschalten kann. Nenn Einstellungen nur, wenn du sicher bist, dass es sie auf meinem Gerät gibt – sonst sag, wo ich nachsehen kann.",
+     "wann": "Wenn wieder Platz ist – damit es so bleibt."
+    }
+   ],
+   "beispiel": "Ausgedachtes Beispiel: Handy mit 128 GB, 124 GB belegt. Laut Speicheranzeige: Fotos & Videos 48 GB, Apps 31 GB, Nachrichten 19 GB. Claude setzt alte Videos an Platz 1 (ERST SICHERN – vorher Backup prüfen), dann Medien in Chats, danach ungenutzte Apps auslagern (auf dem iPhone bleiben dabei die Daten der App erhalten) und den Downloads-Ordner (SICHER). Die GB-Angaben sind Schätzungen aus den eigenen Zahlen – was es wirklich bringt, zeigt die Speicheranzeige nach jedem Schritt.",
+   "check": [
+    "Backup ist fertig und geprüft, bevor etwas mit ERST SICHERN gelöscht wird",
+    "Nichts gelöscht, was du nicht kennst (Systemdateien, fremde Ordner)",
+    "Nach jedem Schritt die Speicheranzeige neu geprüft",
+    "Keine Reinigungs-App gekauft, bevor die kostenlosen Schritte durch sind"
+   ]
+  }
  }
 ]
