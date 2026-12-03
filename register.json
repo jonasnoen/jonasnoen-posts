@@ -3030,5 +3030,104 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "K006",
+  "type": "carousel",
+  "createdAt": "2026-12-03",
+  "status": "sending",
+  "series": "Claude-Prompts Teil 6",
+  "slides": 8,
+  "design": "v2-reel-look",
+  "topic": "Technik-Anleitung für die Eltern (Weihnachten): Schritt-für-Schritt mit „Du siehst“, Kühlschrank-Zettel, Telefon-Probe",
+  "themenRadar": "T17",
+  "angle": "Infos zur Person + Gerät + Ziel → Anleitung mit einer Handlung pro Schritt, „Du siehst“-Zeile und Rückweg → A4-Druckfassung mit Hilfe-Kasten → Claude spielt Mama am Telefon (Feedback) → Fehler-Helfer, wenn es hängt; durchgehendes Beispiel: Mama, 74, Android-Handy, Fotos in die Familiengruppe schicken. Abgrenzung zu R016 (Amtsbrief übersetzen) und R014 (Rollenspiel Gehaltsgespräch): hier Anleitung für andere schreiben und Erklären üben.",
+  "hook": "Erklär Mama das Handy nicht zum zehnten Mal.",
+  "source": "Keine neuen Claude-Produktaussagen und keine Zahlen; nur, dass Claude Bilder/Screenshots annehmen kann (bekannte Grundfunktion). Menünamen bewusst generisch, Prompt markiert unsichere Bezeichnungen mit [PRÜFEN].",
+  "files": {
+   "instagram": [
+    "carousels/K006/ig-01.png",
+    "carousels/K006/ig-02.png",
+    "carousels/K006/ig-03.png",
+    "carousels/K006/ig-04.png",
+    "carousels/K006/ig-05.png",
+    "carousels/K006/ig-06.png",
+    "carousels/K006/ig-07.png",
+    "carousels/K006/ig-08.png"
+   ],
+   "tiktok": [
+    "carousels/K006/tt-01.jpg",
+    "carousels/K006/tt-02.jpg",
+    "carousels/K006/tt-03.jpg",
+    "carousels/K006/tt-04.jpg",
+    "carousels/K006/tt-05.jpg",
+    "carousels/K006/tt-06.jpg",
+    "carousels/K006/tt-07.jpg",
+    "carousels/K006/tt-08.jpg"
+   ]
+  },
+  "tiktokTitle": "Handy-Anleitung für Mama mit Claude",
+  "caption": "Erklär Mama das Handy nicht zum zehnten Mal – lass Claude die Anleitung bauen, die sie wirklich versteht.\n\nDas Problem: Normale Anleitungen sind für uns geschrieben. „Tipp aufs Anhang-Symbol“ – und am Telefon kommt nur: „Welches Symbol?“\n\nDer Trick: Du sagst Claude, für wen die Anleitung ist, welches Gerät sie hat und woran sie hängen bleibt. Claude schreibt jeden Schritt als eine einzige Handlung – und darunter, was sie danach auf dem Bildschirm sieht. Dazu: der Weg zurück, wenn sie sich verläuft, und ein Zettel für den Kühlschrank.\n\nUnd bevor du anrufst: Claude spielt Mama am Telefon, du übst die Erklärung und bekommst Feedback. Ehrlich: Claude sieht ihr Handy nicht – unsichere Menünamen markiert es mit [PRÜFEN], also einmal selbst durchtippen.\n\nSpeicher dir das für Weihnachten. Was musst du deinen Eltern am öftesten erklären?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachten #Technik #JonasNoen",
+  "captionLinkedin": "Über die Feiertage wird wieder viel Technik erklärt – meist am Telefon, ohne den Bildschirm des anderen zu sehen. Das scheitert selten am Willen, sondern an der Anleitung: Sie ist für Menschen geschrieben, die wissen, was ein „Anhang-Symbol“ ist.\n\nMein Ablauf mit Claude: Ich beschreibe, für wen die Anleitung ist, welches Gerät die Person hat, was sie schon kann und woran sie bisher hängen bleibt. Daraus entsteht eine Anleitung, in der jeder Schritt genau eine Handlung ist – mit einer Zeile, was danach auf dem Bildschirm zu sehen ist, und dem Weg zurück, falls man sich verläuft.\n\nDazu kommen eine Druckfassung für eine A4-Seite, ein Rollenspiel, in dem Claude die Person am Telefon spielt und mir Feedback zu meinen Erklärungen gibt, und ein Prompt für den Moment, in dem es trotzdem hängt.\n\nWichtig: Claude sieht das Gerät nicht. Menünamen unterscheiden sich je nach Version, deshalb markiert der Prompt unsichere Bezeichnungen mit [PRÜFEN] – einmal selbst durchtippen gehört dazu.\n\nWas erklärt ihr in eurer Familie am häufigsten?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Technik-Anleitung für die Eltern (Guide mit 4 Prompts)",
+   "text": "Du hilfst mir, einem Menschen ohne Technik-Erfahrung etwas am Handy oder Computer zu erklären. Schreib eine Schritt-für-Schritt-Anleitung, die diese Person allein schafft.\n\nInfos:\n- Für wen: ___ (z. B. Mama, 74)\n- Gerät und Betriebssystem: ___ (z. B. Android-Handy, iPhone, Windows-Laptop – Modell, falls bekannt)\n- Was sie können soll: ___\n- Was sie schon kann: ___\n- Woran sie bisher hängen bleibt: ___\n\nRegeln:\n1. Ein Schritt = genau eine Handlung (ein Tippen, ein Wischen, ein Wort tippen).\n2. Unter jedem Schritt eine Zeile „Du siehst:“ – beschreib, was danach auf dem Bildschirm erscheint (Farbe, Form, Ort: oben, unten, links, rechts).\n3. Keine Fachwörter. Wenn eins nicht vermeidbar ist, erklär es in Klammern in höchstens 5 Wörtern.\n4. Kurze Sätze, Du-Form, freundlich, kein „einfach“ und kein „schnell“.\n5. Nach jedem dritten Schritt: „Wenn du dich verlaufen hast:“ mit dem Weg zurück zum Anfang.\n6. Am Ende ein Abschnitt „Wenn es nicht klappt“ mit den 3 wahrscheinlichsten Problemen und was dann zu tun ist.\n7. Menünamen und Symbole unterscheiden sich je nach Gerät und Version. Wenn du dir bei einer Bezeichnung nicht sicher bist, schreib [PRÜFEN] dahinter, statt zu raten.\n\nStell mir zuerst bis zu 3 Rückfragen, falls dir etwas Wichtiges fehlt. Dann schreib die Anleitung.",
+   "hinweis": "Lücken ausfüllen und abschicken – Claude stellt Rückfragen und schreibt dann eine Anleitung mit „Du siehst“-Zeile unter jedem Schritt."
+  },
+  "guide": {
+   "titel": "Guide: Technik so erklären, dass Mama und Papa es allein schaffen",
+   "ziel": "Aus ein paar Infos eine Anleitung bauen, die ein Mensch ohne Technik-Erfahrung allein schafft – mit Kühlschrank-Zettel, Telefon-Probe und Hilfe, wenn es hängt.",
+   "schritte": [
+    {
+     "titel": "Infos sammeln.",
+     "text": "Für wen, welches Gerät (Android, iPhone, Laptop – Modell, wenn du es weißt), was sie können soll, was sie schon kann und woran sie bisher hängen bleibt."
+    },
+    {
+     "titel": "Anleitung bauen.",
+     "text": "Prompt 1 schicken, Rückfragen beantworten. Jeder Schritt ist eine Handlung, darunter steht, was man danach sieht."
+    },
+    {
+     "titel": "Selbst durchtippen.",
+     "text": "Geh die Anleitung einmal an einem gleichen oder ähnlichen Gerät durch. Alles mit [PRÜFEN] korrigierst du im Chat."
+    },
+    {
+     "titel": "Zettel drucken.",
+     "text": "Prompt 2 macht eine A4-Fassung mit großer Schrift und einem Hilfe-Kasten mit deiner Nummer."
+    },
+    {
+     "titel": "Erklären üben – und helfen, wenn es hängt.",
+     "text": "Prompt 3: Claude spielt die Person am Telefon. Prompt 4 nutzt du, wenn sie trotzdem irgendwo festhängt."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Anleitung, die man allein schafft",
+     "text": "Du hilfst mir, einem Menschen ohne Technik-Erfahrung etwas am Handy oder Computer zu erklären. Schreib eine Schritt-für-Schritt-Anleitung, die diese Person allein schafft.\n\nInfos:\n- Für wen: ___ (z. B. Mama, 74)\n- Gerät und Betriebssystem: ___ (z. B. Android-Handy, iPhone, Windows-Laptop – Modell, falls bekannt)\n- Was sie können soll: ___\n- Was sie schon kann: ___\n- Woran sie bisher hängen bleibt: ___\n\nRegeln:\n1. Ein Schritt = genau eine Handlung (ein Tippen, ein Wischen, ein Wort tippen).\n2. Unter jedem Schritt eine Zeile „Du siehst:“ – beschreib, was danach auf dem Bildschirm erscheint (Farbe, Form, Ort: oben, unten, links, rechts).\n3. Keine Fachwörter. Wenn eins nicht vermeidbar ist, erklär es in Klammern in höchstens 5 Wörtern.\n4. Kurze Sätze, Du-Form, freundlich, kein „einfach“ und kein „schnell“.\n5. Nach jedem dritten Schritt: „Wenn du dich verlaufen hast:“ mit dem Weg zurück zum Anfang.\n6. Am Ende ein Abschnitt „Wenn es nicht klappt“ mit den 3 wahrscheinlichsten Problemen und was dann zu tun ist.\n7. Menünamen und Symbole unterscheiden sich je nach Gerät und Version. Wenn du dir bei einer Bezeichnung nicht sicher bist, schreib [PRÜFEN] dahinter, statt zu raten.\n\nStell mir zuerst bis zu 3 Rückfragen, falls dir etwas Wichtiges fehlt. Dann schreib die Anleitung.",
+     "wann": "Zuerst, pro Aufgabe."
+    },
+    {
+     "titel": "Druckfassung für den Kühlschrank",
+     "text": "Mach aus der Anleitung oben eine Druckfassung für eine DIN-A4-Seite (für den Kühlschrank):\n- Überschrift: was man damit schafft, in höchstens 6 Wörtern.\n- Höchstens 8 nummerierte Schritte, je höchstens 8 Wörter. Die „Du siehst“-Zeilen nur dort, wo man sich sonst verläuft.\n- Unten ein Kasten „Hängt es?“ mit: ___ (Name und Telefonnummer der Person, die hilft) und dem Satz „Nichts kann kaputtgehen, wenn du auf Zurück tippst.“ – aber nur, wenn das für dieses Gerät stimmt.\n- Gib den Text so aus, dass ich ihn in ein Textprogramm kopieren und in Schriftgröße 20 oder größer drucken kann.",
+     "wann": "Direkt danach, im selben Chat."
+    },
+    {
+     "titel": "Telefon-Probe: Claude spielt Mama",
+     "text": "Spiel jetzt die Person, für die die Anleitung ist. Ich erkläre dir am Telefon, wie es geht – du kannst mich nicht sehen und ich sehe deinen Bildschirm nicht.\n- Verhalte dich realistisch: Du findest Symbole nicht, tippst mal daneben, beschreibst den Bildschirm ungenau („da ist so ein Kreis“), wirst unsicher oder hast Angst, etwas kaputt zu machen.\n- Antworte immer nur mit 1–2 Sätzen und warte auf meine nächste Erklärung.\n- Wenn ich „Stopp“ schreibe, beendest du die Rolle und gibst mir Feedback: Welche meiner Sätze waren klar? Wo habe ich Fachwörter benutzt oder zu viel auf einmal gesagt? Gib mir 3 bessere Formulierungen für die schwierigsten Stellen.",
+     "wann": "Bevor du anrufst oder es vor Ort zeigst."
+    },
+    {
+     "titel": "Fehler-Helfer, wenn es hängt",
+     "text": "Die Person hängt bei Schritt ___ der Anleitung oben. Sie beschreibt, was sie sieht: ___ (oder ich hänge einen Screenshot an, den sie mir geschickt hat).\n1. Sag mir, wo sie wahrscheinlich gerade ist und was passiert sein könnte (die 2 wahrscheinlichsten Möglichkeiten).\n2. Gib mir 3 kurze Sätze, die ich ihr am Telefon sagen kann, um sie zurück auf den richtigen Weg zu bringen – ohne Fachwörter.\n3. Wenn diese Stelle öfter Probleme macht: Schlag vor, wie ich den Schritt in der Anleitung und auf dem Zettel besser formuliere.\nWenn du nicht sicher bist, was auf ihrem Bildschirm ist, sag das und stell mir eine Frage, statt zu raten.",
+     "wann": "Wenn sie anruft und nicht weiterkommt."
+    }
+   ],
+   "beispiel": "Mama, 74, Android-Handy, kann anrufen und Chats lesen, soll Fotos in die Familiengruppe schicken. Claude macht daraus Schritte wie „Tippe unten auf die Büroklammer – Du siehst: ein Fenster mit runden Bildchen“ und markiert unsichere Menünamen mit [PRÜFEN]. Der Zettel hat 4 Schritte und „Hängt es? Lena anrufen“. In der Telefon-Probe sagt Claude als Mama „Da dreht sich so ein Kreis“ – das Feedback: ruhig erklärt, aber sag noch, wie lange es dauern kann.",
+   "check": [
+    "Jeder Schritt ist genau eine Handlung mit „Du siehst“-Zeile.",
+    "Alle [PRÜFEN]-Stellen am echten Gerät nachgesehen und korrigiert.",
+    "Zettel hat große Schrift und deine Telefonnummer.",
+    "Erklärung einmal mit Prompt 3 geübt."
+   ]
+  }
  }
 ]
