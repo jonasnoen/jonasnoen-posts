@@ -1,5 +1,8 @@
 # Jonas Noen English · @jonasnoen.ai (eigener Kanal, komplett getrennt vom deutschen)
 
+> **⛔ KANAL PAUSIERT (vom Nutzer, 03.12.2026): Für Jonas Noen English wird nichts mehr gepostet.** Tägliche Aufgabe und
+> Themen-Radar EN sind abgeschaltet. Nichts in Marke 7916347 planen, bis Jonas es ausdrücklich wieder freigibt.
+
 Englischer Ableger von @jonas.noen. **Gleiche Technik, gleicher Look, eigene Daten.** Jede Sitzung für den englischen Kanal
 liest zuerst diese Datei, dann `en/register.json` und für alle technischen Details die Haupt-`CLAUDE.md` (Engine, Look,
 Sounds, Lipsync, Guide-Aufbau, „Hype ja, Lügen nein“, Prompt-Pflicht). **Hier stehen nur die Abweichungen.**
