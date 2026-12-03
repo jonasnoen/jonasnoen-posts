@@ -2655,5 +2655,115 @@
         "firstComment": true
       }
     }
+  },
+  {
+    "id": "EK004",
+    "type": "carousel",
+    "createdAt": "2026-12-03",
+    "status": "sending",
+    "series": "Claude Prompts Part 4",
+    "slides": 8,
+    "design": "v2-reel-look",
+    "fromDe": "K006",
+    "topic": "Tech how-to for your parents: step by step with 'You'll see' lines, fridge note, phone rehearsal",
+    "angle": "Info about the person + device + goal → how-to with one action per step, 'You'll see' line and way back → printable one-page note with help box → Claude plays Mom on the phone (feedback) → troubleshooter when stuck; running example: Mom, 74, Android phone, sending photos to the family group chat.",
+    "hook": "Stop explaining Mom's phone for the tenth time.",
+    "themaQuelle": "DE K006",
+    "source": "No new Claude product claims and no numbers; only that Claude accepts images/screenshots (basic, well-known feature). Menu names deliberately generic; prompt marks uncertain labels with [CHECK]. DIN A4 → 'A4 or Letter'; example phone number shortened (555 …).",
+    "files": {
+      "instagram": [
+        "en/carousels/EK004/ig-01.png",
+        "en/carousels/EK004/ig-02.png",
+        "en/carousels/EK004/ig-03.png",
+        "en/carousels/EK004/ig-04.png",
+        "en/carousels/EK004/ig-05.png",
+        "en/carousels/EK004/ig-06.png",
+        "en/carousels/EK004/ig-07.png",
+        "en/carousels/EK004/ig-08.png"
+      ],
+      "tiktok": [
+        "en/carousels/EK004/tt-01.jpg",
+        "en/carousels/EK004/tt-02.jpg",
+        "en/carousels/EK004/tt-03.jpg",
+        "en/carousels/EK004/tt-04.jpg",
+        "en/carousels/EK004/tt-05.jpg",
+        "en/carousels/EK004/tt-06.jpg",
+        "en/carousels/EK004/tt-07.jpg",
+        "en/carousels/EK004/tt-08.jpg"
+      ],
+      "linkedin": [
+        "en/carousels/EK004/ig-01.png",
+        "en/carousels/EK004/ig-02.png",
+        "en/carousels/EK004/ig-03.png",
+        "en/carousels/EK004/ig-04.png",
+        "en/carousels/EK004/ig-05.png",
+        "en/carousels/EK004/ig-06.png",
+        "en/carousels/EK004/ig-07.png",
+        "en/carousels/EK004/li-08.png"
+      ]
+    },
+    "tiktokTitle": "Phone how-to for Mom with Claude",
+    "caption": "Stop explaining Mom's phone for the tenth time – let Claude write the how-to she actually gets. 📱\n\nThe problem: normal instructions are written for us. \"Tap the attachment icon\" – and on the phone you hear: \"Which icon?\"\n\nThe trick: you tell Claude who it's for, which device they have and where they get stuck. Claude writes every step as one single action – and under it, what they'll see on the screen next. Plus the way back if they get lost, and a note for the fridge.\n\nAnd before you call: Claude plays Mom on the phone, you practice your explanation and get feedback. Honest limit: Claude can't see her phone – menu names it's unsure about get marked [CHECK], so tap through it once yourself.\n\nSave this for the holidays. What do you have to explain to your parents the most?\n\nComment PROMPT and I'll send you the full guide.\n\n#ClaudeAI #AIPrompts #TechHelp #Parents #AITools",
+    "captionLinkedIn": "Over the holidays, a lot of us end up explaining tech to family – usually over the phone, without seeing their screen. It rarely fails because of willingness. It fails because of the instructions: they're written for people who already know what an \"attachment icon\" is.\n\nMy flow with Claude:\n1. I describe who the how-to is for, which device they use, what they can already do and where they usually get stuck.\n2. Claude writes a how-to where every step is exactly one action, with a line describing what they'll see next and the way back if they get lost.\n3. A printable one-page version for the fridge, with a \"Stuck? Call …\" box.\n4. A role-play where Claude plays the person on the phone and gives me feedback on how clearly I explain.\n5. A prompt for the moment they get stuck anyway.\n\nOne honest limit: Claude can't see their device, and menu names differ by version. The prompt marks labels it's unsure about with [CHECK] – tapping through it once yourself is part of the process.\n\nWhat's the one thing you explain to your family most often?\n\nFull guide with all prompts → link in the first comment 👇",
+    "vorlage": {
+      "titel": "Tech how-to for your parents (guide with 4 prompts)",
+      "text": "You're helping me explain something on a phone or computer to someone with no tech experience. Write a step-by-step how-to this person can follow on their own.\n\nInfo:\n- Who it's for: ___ (e.g. Mom, 74)\n- Device and operating system: ___ (e.g. Android phone, iPhone, Windows laptop – model if known)\n- What they should be able to do: ___\n- What they can already do: ___\n- Where they usually get stuck: ___\n\nRules:\n1. One step = exactly one action (one tap, one swipe, typing one word).\n2. Under every step add a line \"You'll see:\" – describe what appears on the screen next (color, shape, position: top, bottom, left, right).\n3. No tech jargon. If a term can't be avoided, explain it in brackets in 5 words or fewer.\n4. Short sentences, friendly, speak to them directly. Never use \"just\", \"simply\" or \"quickly\".\n5. After every third step: \"If you got lost:\" with the way back to the start.\n6. At the end, a section \"If it doesn't work\" with the 3 most likely problems and what to do.\n7. Menu names and icons differ by device and version. If you're not sure about a label, write [CHECK] after it instead of guessing.\n\nFirst ask me up to 3 questions if anything important is missing. Then write the how-to.",
+      "hinweis": "Fill in the blanks and send – Claude asks a few questions, then writes a how-to with a \"You'll see\" line under every step."
+    },
+    "guide": {
+      "titel": "Guide: Explain tech so Mom and Dad can do it on their own",
+      "ziel": "Turn a few details into a how-to that someone with no tech experience can follow alone – with a fridge note, a phone rehearsal and help when they get stuck.",
+      "schritte": [
+        {
+          "titel": "Collect the details.",
+          "text": "Who it's for, which device (Android, iPhone, laptop – model if you know it), what they should be able to do, what they can already do and where they usually get stuck."
+        },
+        {
+          "titel": "Build the how-to.",
+          "text": "Send prompt 1 and answer the questions. Every step is one action, with what they'll see next written underneath."
+        },
+        {
+          "titel": "Tap through it yourself.",
+          "text": "Go through the how-to once on the same or a similar device. Fix anything marked [CHECK] in the chat."
+        },
+        {
+          "titel": "Print the note.",
+          "text": "Prompt 2 makes a one-page version with big text and a help box with your number."
+        },
+        {
+          "titel": "Practice – and help when it's stuck.",
+          "text": "Prompt 3: Claude plays the person on the phone. Use prompt 4 when they get stuck anyway."
+        }
+      ],
+      "prompts": [
+        {
+          "titel": "A how-to they can follow alone",
+          "text": "You're helping me explain something on a phone or computer to someone with no tech experience. Write a step-by-step how-to this person can follow on their own.\n\nInfo:\n- Who it's for: ___ (e.g. Mom, 74)\n- Device and operating system: ___ (e.g. Android phone, iPhone, Windows laptop – model if known)\n- What they should be able to do: ___\n- What they can already do: ___\n- Where they usually get stuck: ___\n\nRules:\n1. One step = exactly one action (one tap, one swipe, typing one word).\n2. Under every step add a line \"You'll see:\" – describe what appears on the screen next (color, shape, position: top, bottom, left, right).\n3. No tech jargon. If a term can't be avoided, explain it in brackets in 5 words or fewer.\n4. Short sentences, friendly, speak to them directly. Never use \"just\", \"simply\" or \"quickly\".\n5. After every third step: \"If you got lost:\" with the way back to the start.\n6. At the end, a section \"If it doesn't work\" with the 3 most likely problems and what to do.\n7. Menu names and icons differ by device and version. If you're not sure about a label, write [CHECK] after it instead of guessing.\n\nFirst ask me up to 3 questions if anything important is missing. Then write the how-to.",
+          "wann": "First, once per task."
+        },
+        {
+          "titel": "Printable note for the fridge",
+          "text": "Turn the how-to above into a printable version for one page (A4 or Letter, for the fridge):\n- Heading: what you can do with it, in 6 words or fewer.\n- At most 8 numbered steps, each 8 words or fewer. Keep the \"You'll see\" lines only where people would otherwise get lost.\n- At the bottom a box \"Stuck?\" with: ___ (name and phone number of the person who helps) and the sentence \"Nothing breaks if you tap Back.\" – but only if that's true for this device.\n- Give me plain text I can paste into a word processor and print at font size 20 or larger.",
+          "wann": "Right after, in the same chat."
+        },
+        {
+          "titel": "Phone rehearsal: Claude plays Mom",
+          "text": "Now play the person this how-to is for. I'll explain it to you over the phone – you can't see me and I can't see your screen.\n- Act realistically: you can't find icons, tap the wrong thing, describe the screen vaguely (\"there's a circle thing\"), get unsure or worry about breaking something.\n- Only ever answer with 1–2 sentences and wait for my next explanation.\n- When I write \"Stop\", drop the role and give me feedback: Which of my sentences were clear? Where did I use jargon or say too much at once? Give me 3 better ways to phrase the hardest parts.",
+          "wann": "Before you call or show them in person."
+        },
+        {
+          "titel": "Troubleshooter when they're stuck",
+          "text": "The person is stuck at step ___ of the how-to above. They describe what they see: ___ (or I'm attaching a screenshot they sent me).\n1. Tell me where they probably are and what might have happened (the 2 most likely options).\n2. Give me 3 short sentences I can say on the phone to get them back on track – no jargon.\n3. If this step causes trouble often: suggest how to word it better in the how-to and on the fridge note.\nIf you're not sure what's on their screen, say so and ask me a question instead of guessing.",
+          "wann": "When they call and can't go on."
+        }
+      ],
+      "beispiel": "Mom, 74, Android phone, can make calls and read chats, should send photos to the family group chat. Claude writes steps like \"Tap the paperclip at the bottom – You'll see: a window with small round icons\" and marks uncertain menu names with [CHECK]. The fridge note has 4 steps and \"Stuck? Call Lena\". In the phone rehearsal, Claude as Mom says \"There's a circle spinning\" – the feedback: calm explanation, but also say how long it can take.",
+      "check": [
+        "Every step is exactly one action with a \"You'll see\" line.",
+        "Every [CHECK] spot verified on a real device and fixed.",
+        "The note has big text and your phone number.",
+        "You practiced the explanation once with prompt 3."
+      ]
+    }
   }
 ]
