@@ -3035,7 +3035,7 @@
   "id": "K006",
   "type": "carousel",
   "createdAt": "2026-12-03",
-  "status": "sending",
+  "status": "scheduled",
   "series": "Claude-Prompts Teil 6",
   "slides": 8,
   "design": "v2-reel-look",
@@ -3128,6 +3128,29 @@
     "Zettel hat große Schrift und deine Telefonnummer.",
     "Erklärung einmal mit Prompt 3 geübt."
    ]
+  },
+  "plannedFor": "2026-12-03T18:30:00+01:00",
+  "mediaCommit": "d43d6ed5d9db7f4b4be7e46f45a0ee182a575459",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 452888661,
+    "uuid": "963043950615415757",
+    "scheduledAt": "2026-12-03T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 452889298,
+    "uuid": "-3968963802460108686",
+    "scheduledAt": "2026-12-03T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 452889345,
+    "uuid": "-9156356448520484500",
+    "scheduledAt": "2026-12-03T18:30:00+01:00",
+    "firstComment": true
+   }
   }
  }
 ]
