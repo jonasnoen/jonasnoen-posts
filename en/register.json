@@ -2660,7 +2660,7 @@
     "id": "EK004",
     "type": "carousel",
     "createdAt": "2026-12-03",
-    "status": "sending",
+    "status": "scheduled",
     "series": "Claude Prompts Part 4",
     "slides": 8,
     "design": "v2-reel-look",
@@ -2764,6 +2764,29 @@
         "The note has big text and your phone number.",
         "You practiced the explanation once with prompt 3."
       ]
+    },
+    "plannedFor": "2026-12-03T20:30:00+01:00",
+    "mediaCommit": "a6e59ac05a34023464d698eafb7c1990acdd3101",
+    "platforms": {
+      "instagram": {
+        "status": "scheduled",
+        "metricoolPostId": 452996327,
+        "uuid": "-1855043645784242335",
+        "scheduledAt": "2026-12-03T20:30:00+01:00"
+      },
+      "tiktok": {
+        "status": "scheduled",
+        "metricoolPostId": 452996511,
+        "uuid": "-8305863205623019420",
+        "scheduledAt": "2026-12-03T20:30:00+01:00"
+      },
+      "linkedin": {
+        "status": "scheduled",
+        "metricoolPostId": 452996535,
+        "uuid": "7538261255679135327",
+        "scheduledAt": "2026-12-03T20:30:00+01:00",
+        "firstComment": true
+      }
     }
   }
 ]
