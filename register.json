@@ -3152,5 +3152,85 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R027",
+  "type": "reel",
+  "createdAt": "2026-12-04",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 26",
+  "topic": "Rohaufnahme → Schnittliste: Transkript mit Zeitstempeln einfügen → was raus kann (Versprecher, Wiederholungen, Pausen) mit von–bis, Schnittliste als Tabelle, stärkster Einstieg, Text-Einblendungen, Titelideen; Prompt 2 kürzt auf Ziellänge, Prompt 3 Einblendungen + Beschreibung",
+  "angle": "Nach dem Dreh: Claude als Schnitt-Planer für jede Schnitt-App. Ehrlich: Claude schneidet nicht selbst und hört die Aufnahme nicht, es arbeitet nur mit dem Transkript. Abgrenzung zu R019 (Skript aus einer Notiz, vor dem Dreh).",
+  "hook": "Dieser Prompt sagt dir, was aus deinem Video rausfliegt.",
+  "themaQuelle": "themen/de.md T20 (Themen-Radar 30.11.2026)",
+  "source": "Keine Produktaussagen über Claude nötig: Claude bekommt nur Text (Transkript) und liefert einen Plan, schneidet nicht selbst. Aufnahme, Zeitstempel und Schnittliste im Video sind ein ausgedachtes BEISPIEL, als solches markiert; keine Zeitersparnis versprochen.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R027/reel.mp4",
+  "fileLinkedin": "reels/R027/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt plant deinen Videoschnitt",
+  "caption": "Dieser Prompt sagt dir, was aus deinem Video rausfliegt. ✂️\n\nZwei Minuten Handy-Aufnahme voller „äh“, Neuanfänge und Pausen – und kein Plan, wo du schneiden sollst?\n\n👉 Transkript mit Zeitstempeln aus deiner Schnitt-App kopieren\n👉 Claude markiert Versprecher, Wiederholungen und Pausen und baut eine Schnittliste: was bleibt, was raus kann – von–bis\n👉 Obendrauf: der stärkste Einstieg, Text-Einblendungen und Titelideen\n\nEhrlich gesagt: Claude schneidet nicht selbst und hört die Aufnahme nicht – es liefert dir den Plan, den du in jeder App umsetzt.\n\nSpeicher dir das für deinen nächsten Dreh.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #VideoSchnitt #ContentCreator #PromptTipps #JonasNoen",
+  "captionLinkedin": "Der aufwendigste Teil an kurzen Videos ist selten das Filmen, sondern das Schneiden: Versprecher finden, Wiederholungen streichen, den besten Einstieg suchen.\n\nEin Ablauf, den ich mit Claude nutze:\n1. Transkript mit Zeitstempeln aus der Schnitt-App oder einem Transkriptionsdienst exportieren.\n2. Claude markiert, was raus kann – Versprecher, Wiederholungen, lange Lücken –, jeweils mit von–bis und Grund.\n3. Daraus baut es eine Schnittliste in der richtigen Reihenfolge, schlägt den stärksten Einstieg vor und rechnet die Gesamtlänge aus.\n4. Danach: Text-Einblendungen, Titel und Beschreibung.\n\nWichtig: Claude schneidet nicht selbst und hört die Aufnahme nicht. Unsichere Stellen markiert der Prompt mit „prüfen“ – die hört man selbst an.\n\nWie plant ihr euren Schnitt – direkt in der App oder vorher auf dem Papier?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Rohaufnahme → Schnittliste: was bleibt, was raus kann (Guide mit 3 Prompts)",
+   "text": "Du bist mein Video-Cutter. Du schneidest nicht selbst – du lieferst mir einen genauen Schnittplan, den ich in jeder Schnitt-App umsetzen kann.\n\nWORUM GEHT'S IM VIDEO (1 Satz): ___\nZIELLÄNGE: ___ Sekunden\nPLATTFORM (z. B. Instagram Reel, TikTok, YouTube): ___\nTRANSKRIPT MIT ZEITSTEMPELN (einfügen oder als Datei hochladen): ___\n\nGeh so vor:\n1. Lies das ganze Transkript und fass in 2 Sätzen zusammen, was die Kernaussage ist.\n2. Markiere alles, was raus kann: Versprecher, abgebrochene Sätze, Wiederholungen (behalte jeweils die beste Version), Abschweifungen und lange Lücken zwischen den Zeitstempeln. Pro Stelle: von–bis + Grund.\n3. Schlag den stärksten Einstieg vor: den Satz aus dem Transkript, der in den ersten 3 Sekunden am meisten Neugier weckt – mit Zeitstempel. Gibt es keinen guten, sag das und schlag einen Satz vor, den ich neu aufnehmen kann.\n4. Bau die Schnittliste als Tabelle: Reihenfolge | behalten von–bis | Inhalt in 5 Wörtern | Text-Einblendung (falls sinnvoll, max. 4 Wörter).\n5. Rechne die Gesamtlänge aus. Liegt sie über der Ziellänge, sag, welche Teile du als Nächstes streichen würdest.\n6. Zum Schluss: 3 Titelideen und 1 Satz für die Beschreibung.\n\nRegeln: Arbeite nur mit dem, was im Transkript steht – erfinde keine Inhalte und keine Zeitstempel. Du hörst und siehst die Aufnahme nicht: Wo du unsicher bist (z. B. ob eine Lücke eine Pause ist), markiere die Stelle mit „prüfen“. Fehlen Zeitstempel, sag mir das, bevor du anfängst.",
+   "hinweis": "Transkript mit Zeitstempeln aus deiner Schnitt-App oder einem Transkriptionsdienst exportieren, Thema, Ziellänge und Plattform eintragen, abschicken – Claude liefert die Schnittliste, den Einstieg und Titelideen."
+  },
+  "guide": {
+   "titel": "Guide: Vom Handy-Rohmaterial zur fertigen Schnittliste – mit Claude",
+   "ziel": "Aus dem Transkript deiner Aufnahme einen Schnittplan machen, den du in jeder Schnitt-App umsetzt: was bleibt, was raus kann, der stärkste Einstieg, Text-Einblendungen und Titel.",
+   "schritte": [
+    {
+     "titel": "Transkript mit Zeitstempeln holen.",
+     "text": "Viele Schnitt-Apps und Transkriptionsdienste erstellen automatisch Untertitel oder ein Transkript. Exportiere es als Text oder Untertiteldatei (.srt) – wichtig ist, dass Zeitstempel drin sind. Kurz gegenlesen, ob Namen und Fachwörter stimmen."
+    },
+    {
+     "titel": "Prompt 1 ausfüllen.",
+     "text": "Thema in einem Satz, Ziellänge und Plattform eintragen, Transkript einfügen oder als Datei hochladen. Claude fasst die Kernaussage zusammen, markiert, was raus kann, und baut die Schnittliste als Tabelle."
+    },
+    {
+     "titel": "„prüfen“-Stellen selbst anhören.",
+     "text": "Claude hört die Aufnahme nicht. Ob eine Lücke eine echte Pause ist oder ob ein Satz schön betont war, entscheidest du – kurz in der App reinhören."
+    },
+    {
+     "titel": "In der App umsetzen.",
+     "text": "Die Behalten-Blöcke der Reihe nach übernehmen, den Rest löschen. Ist es noch zu lang: Prompt 2 kürzt auf deine Ziellänge."
+    },
+    {
+     "titel": "Fertig machen.",
+     "text": "Prompt 3 liefert Text-Einblendungen mit Zeitpunkt, eine Kurzfassung für die ersten 3 Sekunden und die Beschreibung mit Frage und Hashtags."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Die Schnittliste (Haupt-Prompt)",
+     "text": "Du bist mein Video-Cutter. Du schneidest nicht selbst – du lieferst mir einen genauen Schnittplan, den ich in jeder Schnitt-App umsetzen kann.\n\nWORUM GEHT'S IM VIDEO (1 Satz): ___\nZIELLÄNGE: ___ Sekunden\nPLATTFORM (z. B. Instagram Reel, TikTok, YouTube): ___\nTRANSKRIPT MIT ZEITSTEMPELN (einfügen oder als Datei hochladen): ___\n\nGeh so vor:\n1. Lies das ganze Transkript und fass in 2 Sätzen zusammen, was die Kernaussage ist.\n2. Markiere alles, was raus kann: Versprecher, abgebrochene Sätze, Wiederholungen (behalte jeweils die beste Version), Abschweifungen und lange Lücken zwischen den Zeitstempeln. Pro Stelle: von–bis + Grund.\n3. Schlag den stärksten Einstieg vor: den Satz aus dem Transkript, der in den ersten 3 Sekunden am meisten Neugier weckt – mit Zeitstempel. Gibt es keinen guten, sag das und schlag einen Satz vor, den ich neu aufnehmen kann.\n4. Bau die Schnittliste als Tabelle: Reihenfolge | behalten von–bis | Inhalt in 5 Wörtern | Text-Einblendung (falls sinnvoll, max. 4 Wörter).\n5. Rechne die Gesamtlänge aus. Liegt sie über der Ziellänge, sag, welche Teile du als Nächstes streichen würdest.\n6. Zum Schluss: 3 Titelideen und 1 Satz für die Beschreibung.\n\nRegeln: Arbeite nur mit dem, was im Transkript steht – erfinde keine Inhalte und keine Zeitstempel. Du hörst und siehst die Aufnahme nicht: Wo du unsicher bist (z. B. ob eine Lücke eine Pause ist), markiere die Stelle mit „prüfen“. Fehlen Zeitstempel, sag mir das, bevor du anfängst.",
+     "wann": "Direkt nach dem Dreh, sobald du das Transkript mit Zeitstempeln hast."
+    },
+    {
+     "titel": "Auf Ziellänge kürzen",
+     "text": "Die Schnittliste ist ___ Sekunden zu lang. Kürze sie auf ___ Sekunden.\n\nRegeln:\n- Einstieg und Kernaussage bleiben drin.\n- Streiche zuerst Beispiele, die dasselbe zeigen, dann Überleitungen und Wiederholungen.\n- Schneide nicht mitten in einen Satz.\n\nGib mir die neue Tabelle (Reihenfolge | behalten von–bis | Inhalt) mit der neuen Gesamtlänge und eine Liste „gestrichen: von–bis, warum“. Wenn eine Kürzung den Sinn verändert, warne mich.",
+     "wann": "Wenn die Gesamtlänge aus Prompt 1 über deiner Ziellänge liegt."
+    },
+    {
+     "titel": "Einblendungen, Einstieg-Untertitel und Beschreibung",
+     "text": "Nimm die fertige Schnittliste.\n1. Schreib für jeden Abschnitt eine Text-Einblendung (max. 4 Wörter) mit dem Zeitpunkt im FERTIGEN Video (rechne die Behalten-Blöcke zusammen).\n2. Schreib eine Untertitel-Kurzfassung für die ersten 3 Sekunden, die auch ohne Ton funktioniert.\n3. Schreib eine Beschreibung für ___ (Plattform): 2–3 kurze Absätze, eine Frage an die Zuschauer, 4 passende Hashtags.\nVersprich nichts, was im Video nicht vorkommt.",
+     "wann": "Wenn der Schnitt steht und du ans Veröffentlichen gehst."
+    }
+   ],
+   "beispiel": "Du hast 1:12 Minuten Handy-Aufnahme zu „3 Fehler beim Filmen“, das Transkript aus deiner Schnitt-App hat Zeitstempel. Claude markiert den Versprecher am Anfang (00:00–00:06), eine Lücke (00:21–00:25, „prüfen“) und eine Wiederholung (00:48–00:55), schlägt 00:06 „Drei Fehler beim Filmen …“ als Einstieg vor und liefert drei Behalten-Blöcke mit den Einblendungen „FEHLER 1“ bis „FEHLER 3“. Ergebnis im Beispiel: 55 statt 72 Sekunden – bei deiner Aufnahme hängt das vom Material ab.",
+   "check": [
+    "Sind Zeitstempel im Transkript – und stimmen Namen und Fachwörter?",
+    "Jede „prüfen“-Stelle selbst angehört?",
+    "Ist der Einstieg in den ersten 3 Sekunden verständlich – auch ohne Ton?",
+    "Passt die Gesamtlänge zur Ziellänge?"
+   ]
+  },
+  "costUsd": 0.17,
+  "music": "assets/music/lofi-105.mp3",
+  "durationSec": 17.3,
+  "durationSecLinkedin": 15.2,
+  "sha256": "9963b0f46c02858d802a903ff7c825b7b9d61e0879cb8b1ff50fa074c2d9614a"
  }
 ]
