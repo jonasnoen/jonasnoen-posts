@@ -3157,7 +3157,7 @@
   "id": "R027",
   "type": "reel",
   "createdAt": "2026-12-04",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 26",
   "topic": "Rohaufnahme → Schnittliste: Transkript mit Zeitstempeln einfügen → was raus kann (Versprecher, Wiederholungen, Pausen) mit von–bis, Schnittliste als Tabelle, stärkster Einstieg, Text-Einblendungen, Titelideen; Prompt 2 kürzt auf Ziellänge, Prompt 3 Einblendungen + Beschreibung",
@@ -3231,6 +3231,37 @@
   "music": "assets/music/lofi-105.mp3",
   "durationSec": 17.3,
   "durationSecLinkedin": 15.2,
-  "sha256": "9963b0f46c02858d802a903ff7c825b7b9d61e0879cb8b1ff50fa074c2d9614a"
+  "sha256": "9963b0f46c02858d802a903ff7c825b7b9d61e0879cb8b1ff50fa074c2d9614a",
+  "plannedFor": "2026-12-04T18:30:00+01:00",
+  "mediaCommit": "9143d1333420153a11a359fcc5e23a7cab3bf2d3",
+  "metricool": {
+   "postId": 454459947,
+   "uuid": "-7456994107275589595",
+   "publishAt": "2026-12-04T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 454459947,
+    "scheduledAt": "2026-12-04T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 454459947,
+    "scheduledAt": "2026-12-04T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 454459986,
+    "uuid": "6112983059382747271",
+    "scheduledAt": "2026-12-04T18:30:00+01:00",
+    "file": "reels/R027/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
