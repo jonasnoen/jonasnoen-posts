@@ -3268,7 +3268,7 @@
   "id": "R028",
   "type": "reel",
   "createdAt": "2026-12-05",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 28.8,
   "series": "Claude-Codes Teil 27",
@@ -3290,7 +3290,7 @@
    "hinweis": "Aufgabe in einem Satz eintragen, die 6 Fragen beantworten – Claude schreibt die fertige SKILL.md, die du als ZIP-Ordner unter Skills hochlädst (oder als Kurzfassung in ein Projekt kopierst)."
   },
   "guide": {
-   "titel": "Guide: Dein eigener Claude-Skill in 15 Minuten – nie wieder dasselbe erklären",
+   "titel": "Guide: Dein eigener Claude-Skill – nie wieder dasselbe erklären",
    "ziel": "Eine Aufgabe, die du ständig wiederholst, einmal als Skill (Anleitung für Claude) festhalten – danach reicht im Chat ein Satz, und Claude arbeitet nach deinen Regeln.",
    "schritte": [
     {
@@ -3344,6 +3344,36 @@
   "music": "assets/music/groove-115.mp3",
   "durationSec": 14.4,
   "durationSecLinkedin": 12.3,
-  "sha256": "71f2b35577a7e8888440e26eaf4f61f186f2a33dd5642442d67809a442a2b9e6"
+  "sha256": "71f2b35577a7e8888440e26eaf4f61f186f2a33dd5642442d67809a442a2b9e6",
+  "mediaCommit": "f1ecabebac9f14edab23c7bfe87fcc5a3e2d7169",
+  "metricool": {
+   "postId": 455593434,
+   "uuid": "-554492878135408810",
+   "publishAt": "2026-12-05T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 455593434,
+    "scheduledAt": "2026-12-05T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 455593434,
+    "scheduledAt": "2026-12-05T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 455593556,
+    "uuid": "-2348881005580630510",
+    "scheduledAt": "2026-12-05T18:30:00+01:00",
+    "file": "reels/R028/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
