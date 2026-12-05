@@ -3263,5 +3263,87 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R028",
+  "type": "reel",
+  "createdAt": "2026-12-05",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 28.8,
+  "series": "Claude-Codes Teil 27",
+  "topic": "Eigenen Claude-Skill bauen: Claude interviewt dich mit 6 Fragen (Ziel, Eingabe, Schritte, Format, No-Gos, Beispiel) und schreibt eine fertige SKILL.md + Kurzfassung für Projekt-Anweisungen; Prompt 2 testet und schärft nach, Prompt 3 prüft die description (Auslöser)",
+  "angle": "Wiederkehrende Aufgabe einmal als eigene Arbeitsanweisung festhalten statt jeden Tag neu zu erklären. Abgrenzung zu R003 (fertige Video-Skills vorgestellt) und R020 (persönliches Profil für alle Chats): hier eine eigene Anleitung für eine konkrete Aufgabe, durchgehendes Beispiel Wochen-Update fürs Team.",
+  "hook": "Hör auf, Claude jeden Tag dasselbe zu erklären.",
+  "themaQuelle": "themen/de.md T18 (Themen-Radar 30.11.2026)",
+  "source": "Claude-Hilfe „Use skills in Claude“ (support.claude.com/en/articles/12512180, geprüft 05.12.2026): Skills für Free, Pro, Max, Ultra, Team, Enterprise; Code-Ausführung muss aktiv sein; eigene Skills als ZIP eines Ordners mit SKILL.md unter Customize → Skills hochladen; Ordnername muss zum Skill-Namen passen. Claude-Artikel „How to create Skills“ (claude.com/resources/articles/how-to-create-skills-key-steps-limitations-and-examples): Pflichtfelder name + description im YAML-Kopf. SKILL.md im Video ist ein ausgedachtes BEISPIEL; keine Zeitersparnis versprochen.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R028/reel.mp4",
+  "fileLinkedin": "reels/R028/reel_linkedin.mp4",
+  "tiktokTitle": "Hör auf, Claude jeden Tag dasselbe zu erklären",
+  "caption": "Hör auf, Claude jeden Tag dasselbe zu erklären. 🔁\n\nWochen-Update, Angebots-Mail, Social-Post: Jedes Mal tippst du wieder dieselben Regeln ab – Format, Ton, was nicht rein darf.\n\n👉 Mit einem Prompt interviewt Claude dich mit 6 Fragen: Ziel, Eingabe, Schritte, Format, No-Gos, Beispiel\n👉 Daraus schreibt es deinen eigenen Skill als fertige Datei (SKILL.md)\n👉 Einmal hochladen – danach reicht ein Satz wie „Mach mein Wochen-Update aus diesen Notizen“\n\nIm Guide: 3 Prompts (Interview, Test & Nachschärfen, Auslöser-Check) plus Schritt-für-Schritt zum Hochladen.\n\nSpeicher dir das, bevor du's vergisst.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #ClaudeSkills #Produktivität #PromptTipps #JonasNoen",
+  "captionLinkedin": "Viele Aufgaben erklären wir einer KI jede Woche neu: Format, Ton, Ablauf, was nicht passieren darf. Claude kann so etwas als „Skill“ dauerhaft speichern – eine Anleitung, die es bei passenden Anfragen selbst heranzieht.\n\nSo baue ich mir einen Skill:\n1. Claude interviewt mich mit 6 Fragen: Ziel, Eingabe, Schritte, Ausgabeformat, No-Gos und ein gutes Beispiel.\n2. Daraus entsteht eine SKILL.md mit Name, Beschreibung (wann der Skill gilt) und Anleitung.\n3. Ordner als ZIP in Claude hochladen (Skills, Code-Ausführung muss aktiv sein) – alternativ die Kurzfassung in die Anweisungen eines Projekts.\n4. Mit einer echten Eingabe testen und die Beschreibung nachschärfen, damit der Skill im richtigen Moment greift.\n\nDanach reicht ein Satz wie „Mach mein Wochen-Update aus diesen Notizen“.\n\nWelche Aufgabe würdet ihr als Erstes als Skill festhalten?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Dein eigener Claude-Skill: Claude interviewt dich und schreibt die SKILL.md (Guide mit 3 Prompts)",
+   "text": "Du hilfst mir, aus einer Aufgabe, die ich ständig wiederhole, einen eigenen Claude-Skill zu bauen – eine Anleitung, die Claude künftig automatisch nutzt.\n\nDIE AUFGABE (1 Satz): ___\n\nInterviewe mich zuerst. Stell mir diese 6 Fragen EINZELN nacheinander und warte jeweils auf meine Antwort:\n1. Ziel: Was soll am Ende rauskommen, und für wen?\n2. Eingabe: Was gebe ich dir jedes Mal (Text, Datei, Stichpunkte)?\n3. Schritte: Wie gehst du vor – in welcher Reihenfolge?\n4. Format: Wie soll das Ergebnis aussehen (Länge, Aufbau, Ton)?\n5. No-Gos: Was darf auf keinen Fall passieren?\n6. Beispiel: Füg ein gutes Ergebnis von früher ein (oder beschreib es genau).\nFehlt etwas oder ist eine Antwort unklar, frag einmal nach.\n\nDann schreib den fertigen Skill als Datei SKILL.md:\n- Ganz oben ein YAML-Block zwischen --- mit\n  name: kurzer Name, nur Kleinbuchstaben, Zahlen und Bindestriche (z. B. wochen-update)\n  description: 1–2 Sätze, WAS der Skill macht und WANN Claude ihn nutzen soll (mit typischen Formulierungen, die ich dabei schreibe)\n- Darunter in Markdown: ## Ziel, ## Eingabe, ## Schritte (nummeriert), ## Ausgabeformat, ## Regeln & No-Gos, ## Beispiel\n- Klar und knapp, als Anweisung an Claude formuliert. Nichts erfinden, was ich nicht gesagt habe – fehlende Infos als [OFFEN] markieren.\n\nZum Schluss:\n- eine Kurzfassung (max. 150 Wörter) zum Einfügen in die Anweisungen eines Claude-Projekts, falls ich keinen Skill hochladen will\n- 3 Beispiel-Sätze, mit denen ich den Skill später auslöse.",
+   "hinweis": "Aufgabe in einem Satz eintragen, die 6 Fragen beantworten – Claude schreibt die fertige SKILL.md, die du als ZIP-Ordner unter Skills hochlädst (oder als Kurzfassung in ein Projekt kopierst)."
+  },
+  "guide": {
+   "titel": "Guide: Dein eigener Claude-Skill in 15 Minuten – nie wieder dasselbe erklären",
+   "ziel": "Eine Aufgabe, die du ständig wiederholst, einmal als Skill (Anleitung für Claude) festhalten – danach reicht im Chat ein Satz, und Claude arbeitet nach deinen Regeln.",
+   "schritte": [
+    {
+     "titel": "Eine Aufgabe aussuchen.",
+     "text": "Nimm etwas, das du jede Woche gleich erklärst: Wochen-Update fürs Team, Angebots-Mail, Social-Post aus Notizen, Protokoll. Leg dir ein gutes Ergebnis von früher bereit – das ist das wichtigste Beispiel."
+    },
+    {
+     "titel": "Prompt 1: Claude interviewt dich.",
+     "text": "Aufgabe in einem Satz eintragen, abschicken und die 6 Fragen beantworten. Claude schreibt daraus die fertige SKILL.md mit Name, Beschreibung und Anleitung – plus eine Kurzfassung für Projekt-Anweisungen."
+    },
+    {
+     "titel": "Skill hochladen.",
+     "text": "Lege einen Ordner mit dem Skill-Namen an (z. B. wochen-update), speichere den Text als SKILL.md darin und packe den Ordner als ZIP. In Claude unter Anpassen → Skills hochladen (dafür muss Code-Ausführung bzw. „Dateien erstellen und bearbeiten“ in den Einstellungen an sein). Menünamen können sich ändern – im Zweifel in der Claude-Hilfe unter „Skills“ nachsehen. Ohne Skill: Kurzfassung in die Anweisungen eines Projekts kopieren."
+    },
+    {
+     "titel": "Prompt 2: testen und nachschärfen.",
+     "text": "Eine echte Eingabe durchlaufen lassen. Claude prüft sein Ergebnis gegen den Skill und schreibt eine verbesserte Version. Neue Fassung wieder hochladen."
+    },
+    {
+     "titel": "Prompt 3: Auslöser prüfen.",
+     "text": "Damit Claude den Skill im richtigen Moment nimmt, zählt vor allem die description oben in der Datei. Prompt 3 testet sie mit typischen Anfragen und schärft sie nach."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Skill-Interview (Haupt-Prompt)",
+     "text": "Du hilfst mir, aus einer Aufgabe, die ich ständig wiederhole, einen eigenen Claude-Skill zu bauen – eine Anleitung, die Claude künftig automatisch nutzt.\n\nDIE AUFGABE (1 Satz): ___\n\nInterviewe mich zuerst. Stell mir diese 6 Fragen EINZELN nacheinander und warte jeweils auf meine Antwort:\n1. Ziel: Was soll am Ende rauskommen, und für wen?\n2. Eingabe: Was gebe ich dir jedes Mal (Text, Datei, Stichpunkte)?\n3. Schritte: Wie gehst du vor – in welcher Reihenfolge?\n4. Format: Wie soll das Ergebnis aussehen (Länge, Aufbau, Ton)?\n5. No-Gos: Was darf auf keinen Fall passieren?\n6. Beispiel: Füg ein gutes Ergebnis von früher ein (oder beschreib es genau).\nFehlt etwas oder ist eine Antwort unklar, frag einmal nach.\n\nDann schreib den fertigen Skill als Datei SKILL.md:\n- Ganz oben ein YAML-Block zwischen --- mit\n  name: kurzer Name, nur Kleinbuchstaben, Zahlen und Bindestriche (z. B. wochen-update)\n  description: 1–2 Sätze, WAS der Skill macht und WANN Claude ihn nutzen soll (mit typischen Formulierungen, die ich dabei schreibe)\n- Darunter in Markdown: ## Ziel, ## Eingabe, ## Schritte (nummeriert), ## Ausgabeformat, ## Regeln & No-Gos, ## Beispiel\n- Klar und knapp, als Anweisung an Claude formuliert. Nichts erfinden, was ich nicht gesagt habe – fehlende Infos als [OFFEN] markieren.\n\nZum Schluss:\n- eine Kurzfassung (max. 150 Wörter) zum Einfügen in die Anweisungen eines Claude-Projekts, falls ich keinen Skill hochladen will\n- 3 Beispiel-Sätze, mit denen ich den Skill später auslöse.",
+     "wann": "Einmal pro Aufgabe, die du ständig wiederholst."
+    },
+    {
+     "titel": "Test & Nachschärfen",
+     "text": "Teste den Skill „___“, den du gerade geschrieben hast (oder den ich hier einfüge: ___).\n\nHier ist eine echte Eingabe von mir: ___\n\n1. Bearbeite die Eingabe genau so, wie der Skill es vorschreibt, und zeig mir das Ergebnis.\n2. Prüf danach dein eigenes Ergebnis Punkt für Punkt gegen den Skill: Ziel, Schritte, Ausgabeformat, Regeln & No-Gos. Tabelle: Vorgabe | eingehalten? (ja/teilweise/nein) | was fehlt.\n3. Frag mich, was mir am Ergebnis nicht gefällt (max. 2 Fragen).\n4. Schreib dann die verbesserte, vollständige SKILL.md – und liste darunter in 3–5 Stichpunkten, was du geändert hast und warum.",
+     "wann": "Direkt nach Prompt 1 mit einer echten Eingabe – und immer, wenn dir ein Ergebnis nicht passt."
+    },
+    {
+     "titel": "Auslöser-Check für die description",
+     "text": "Prüf, ob Claude meinen Skill im richtigen Moment benutzt. Hier ist die SKILL.md: ___\n\n1. Schreib 6 Anfragen, wie ich sie im Alltag tippen würde, bei denen der Skill benutzt werden SOLL – unterschiedlich formuliert, auch kurz und schlampig.\n2. Schreib 4 ähnliche Anfragen, bei denen er NICHT benutzt werden soll.\n3. Beurteile für jede Anfrage, ob die aktuelle description im YAML-Block eindeutig genug ist (passt / zu vage / zu breit).\n4. Schreib eine verbesserte description (max. 2 Sätze) und gib mir den kompletten YAML-Block zum Ersetzen.\n5. Sag mir zum Schluss, wie ich den Skill in einem neuen Chat mit einem einzigen Satz teste.",
+     "wann": "Wenn Claude den Skill nicht von selbst nutzt oder ihn bei falschen Anfragen nimmt."
+    }
+   ],
+   "beispiel": "Du schreibst jeden Freitag ein Wochen-Update ans Team. Prompt 1 fragt Ziel (1 Seite fürs Team), Eingabe (deine Stichpunkte), Schritte (sortieren → kürzen → Ton prüfen), Format (3 Blöcke: Erledigt · Läuft · Brauche Hilfe), No-Gos (keine Floskeln, nichts erfinden) und dein bestes altes Update ab. Heraus kommt die SKILL.md „wochen-update“. Nach dem Hochladen schreibst du nur noch „Mach mein Wochen-Update aus diesen Notizen“ und fügst die Stichpunkte ein.",
+   "check": [
+    "Steht im YAML-Block ein name (nur Kleinbuchstaben und Bindestriche) und eine description, die sagt, WANN der Skill gilt?",
+    "Ordnername = Skill-Name, SKILL.md liegt im Ordner, Ordner als ZIP?",
+    "Ist ein echtes gutes Beispiel drin?",
+    "Mit einer echten Eingabe getestet und [OFFEN]-Stellen ausgefüllt?"
+   ]
+  },
+  "costUsd": 0.17,
+  "plannedFor": "2026-12-05T18:30:00+01:00",
+  "music": "assets/music/groove-115.mp3",
+  "durationSec": 14.4,
+  "durationSecLinkedin": 12.3,
+  "sha256": "71f2b35577a7e8888440e26eaf4f61f186f2a33dd5642442d67809a442a2b9e6"
  }
 ]
