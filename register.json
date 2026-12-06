@@ -3375,5 +3375,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R029",
+  "type": "reel",
+  "createdAt": "2026-12-06",
+  "status": "sending",
+  "format": "experiment",
+  "style": "mini-doku",
+  "series": "Claude-Codes Teil 28",
+  "topic": "Hype-Check für KI-Behauptungen: viralen Post/Video-Text einfügen → jede Behauptung einzeln (Fakt/Meinung/Werbung), nötiger Beleg, Urteil belegt/unklar/unwahrscheinlich, Warnzeichen, 3 Fragen vor Kauf/Installation; Prompt 2 Quellen-Jagd mit Websuche, Prompt 3 Entscheidung + Antwort",
+  "angle": "Medienkompetenz statt Produktivität: Claude als nüchterner Faktencheck für KI-Werbeversprechen. Neu im Register (kein Eintrag zu Behauptungen prüfen). Stil-Experiment Mini-Doku: Erzählerstimme, Archiv-/Akten-Look mit Filmkorn, Perforation und Zeitcode, Beweisstück (ausgedachter Post), rote Prüfstempel, Kapitel-Titel, Zeitleiste der Prüfung statt Fortschrittskarte; Ergebnis (fertiger Prüfbericht mit Urteilen) ab Sekunde 2,5.",
+  "hook": "Dieser Prompt nimmt jeden KI-Hype auseinander.",
+  "themaQuelle": "themen/de.md T19 (Themen-Radar 30.11.2026, als Sonntags-Experiment mini-doku vorgeschlagen)",
+  "source": "Claude-Hilfe „Enable and use web search“ (support.claude.com/en/articles/10684626, geprüft 06.12.2026): Websuche lässt sich in Claude einschalten; ohne sie antwortet Claude aus seinem Trainingswissen. Der Beispiel-Post („5.000 € im Monat, ganz von allein“) ist ausgedacht und im Video als „ausgedacht“/„Beispiel-Post“ gekennzeichnet. Keine Zahlen, Tests oder Ergebnisse behauptet.",
+  "voice": "ElevenLabs „Richard – Calm Documentary Narrator“ (LDCdGI9VBV7e0FNytPbb, aus creative_list_voices), eleven_v4, Deutsch, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "keine (Stil-Experiment ohne Gesicht; Memoji als Polaroid im Hook, winkt im Outro)",
+  "file": "reels/R029/reel.mp4",
+  "fileLinkedin": "reels/R029/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt nimmt jeden KI-Hype auseinander",
+  "caption": "Dieser Prompt nimmt jeden KI-Hype auseinander. 🕵️\n\n„Diese KI verdient 5.000 € im Monat – ganz von allein.“ Solche Posts siehst du jeden Tag. Und meistens fehlt genau eins: der Beleg.\n\n👉 Du fügst den kompletten Post oder Video-Text ein\n👉 Claude zerlegt ihn in einzelne Behauptungen: Fakt, Meinung oder Werbung?\n👉 Pro Behauptung: welche Quelle sie bräuchte + Urteil BELEGT / UNKLAR / UNWAHRSCHEINLICH\n👉 Dazu die Verkaufstricks und 3 Fragen, bevor du etwas kaufst oder installierst\n\nUnd ehrlich: Ohne Websuche bestätigt Claude keine Neuigkeiten – der Prompt zwingt es, das offen zu sagen statt zu raten.\n\nIm Guide: 3 Prompts (Hype-Check, Quellen-Jagd, Entscheidung). Speicher dir das, bevor dir der nächste Hype begegnet.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Faktencheck #PromptTipps #KIHype #JonasNoen",
+  "captionLinkedin": "Fast täglich landet ein KI-Versprechen im Feed: „verdient 5.000 € im Monat“, „ganz von allein“, „Experten bestätigen“. Selten steht eine Quelle dabei.\n\nIch nutze Claude dafür als nüchternen Faktencheck:\n1. Den kompletten Post oder Video-Text einfügen und dazuschreiben, was ich damit vorhabe (kaufen, installieren, teilen).\n2. Claude zerlegt den Text in einzelne Behauptungen und ordnet jede ein: prüfbare Tatsache, Meinung oder Werbeversprechen.\n3. Für jede Tatsache: Welche Quelle müsste sie belegen? Dazu ein vorläufiges Urteil – belegt, unklar oder unwahrscheinlich.\n4. Am Ende: die Verkaufstricks im Text und drei Fragen, die ich vor einer Entscheidung klären sollte.\n\nWichtig: Ohne eingeschaltete Websuche kann Claude keine aktuellen Neuigkeiten bestätigen. Der Prompt verlangt deshalb ausdrücklich „nicht geprüft“ statt Raten.\n\nWelche KI-Behauptung ist euch zuletzt begegnet, bei der ihr gern einen Beleg gesehen hättet?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Hype-Check: Jede KI-Behauptung einzeln prüfen (Guide mit 3 Prompts)",
+   "text": "Du bist mein nüchterner Faktencheck für Behauptungen über KI. Ich füge dir unten einen Post, ein Video-Transkript oder eine Werbung ein.\n\nDER TEXT:\n___\n\nWO ICH ES GESEHEN HABE (Plattform, Datum, wer es gepostet hat): ___\nWAS ICH DAMIT VORHABE (z. B. kaufen, installieren, weiterschicken, nur verstehen): ___\n\nGeh so vor:\n1. ZERLEGEN: Schreib jede einzelne Behauptung aus dem Text als eigene, kurze Zeile auf (nummeriert). Auch versteckte Behauptungen („alle nutzen das schon“, „Experten bestätigen“).\n2. EINORDNEN: Ordne jede Behauptung ein: PRÜFBARE TATSACHE, MEINUNG/GEFÜHL oder WERBUNG/VERSPRECHEN.\n3. BELEG: Nenne für jede prüfbare Tatsache, welche Quelle sie belegen müsste (z. B. offizielle Ankündigung des Herstellers, Hilfe-Seite/Doku, Studie mit Methode, unabhängiger Test) und woran man eine schwache Quelle erkennt.\n4. URTEIL: Gib pro Behauptung ein vorläufiges Urteil: BELEGT, UNKLAR oder UNWAHRSCHEINLICH – mit einem Satz Begründung. Wenn du keine Websuche nutzen kannst oder nichts gefunden hast, schreib ausdrücklich „nicht geprüft – mein Wissen kann veraltet sein“ statt zu raten.\n5. WARNZEICHEN: Liste die Verkaufstricks im Text (Zeitdruck, Geld-Versprechen, „geheim“, fehlende Quelle, Screenshot statt Link).\n6. DEINE 3 FRAGEN: Formuliere 3 Fragen, die ich stellen oder klären sollte, bevor ich mit dem Text etwas mache (siehe „Was ich damit vorhabe“).\n\nAusgabe:\n- Eine Tabelle: Nr. | Behauptung | Art | Nötiger Beleg | Urteil\n- Darunter: Warnzeichen (Stichpunkte), 3 Fragen, Gesamturteil in 2 Sätzen.\nErfinde keine Quellen, Links, Zahlen oder Zitate. Was du nicht weißt, schreibst du als offen.",
+   "hinweis": "Kompletten Post oder Video-Text in DER TEXT einfügen, kurz sagen, was du damit vorhast – Claude zerlegt ihn in einzelne Behauptungen und gibt dir pro Punkt ein Urteil."
+  },
+  "guide": {
+   "titel": "Guide: Der Hype-Check – jede KI-Behauptung in 3 Schritten durchleuchten",
+   "ziel": "Einen viralen KI-Post, ein Video oder eine Werbung in einzelne Behauptungen zerlegen, jede einordnen und ein ehrliches Urteil bekommen – bevor du etwas kaufst, installierst oder weiterschickst.",
+   "schritte": [
+    {
+     "titel": "Den kompletten Text holen.",
+     "text": "Kopier den ganzen Post oder lass dir das Video-Transkript anzeigen (bei vielen Plattformen unter „…“ oder in der Beschreibung). Nicht nur die Überschrift – die Behauptungen stecken oft im Kleingedruckten. Notier dir, wo und wann du es gesehen hast."
+    },
+    {
+     "titel": "Websuche an, wenn du hast.",
+     "text": "In Claude kannst du die Websuche in den Einstellungen bzw. im Chat-Menü einschalten. Dann kann Claude nach offiziellen Ankündigungen und Hilfe-Seiten suchen. Ohne Websuche arbeitet Claude nur mit seinem Wissen, das ein Stichtag hat – der Prompt sagt das dann ausdrücklich."
+    },
+    {
+     "titel": "Prompt 1: Hype-Check.",
+     "text": "Text einfügen, Zweck dazuschreiben, abschicken. Du bekommst eine Tabelle: jede Behauptung einzeln, ob Fakt, Meinung oder Werbung, welcher Beleg nötig wäre und ein vorläufiges Urteil – plus Warnzeichen und 3 Fragen."
+    },
+    {
+     "titel": "Prompt 2: Quellen gezielt nachprüfen.",
+     "text": "Für die Behauptungen, auf die es ankommt, sucht Claude mit Websuche gezielt nach der Primärquelle (Hersteller, Doku, Studie) und sagt, ob sie die Behauptung wirklich stützt – oder nur so ähnlich klingt."
+    },
+    {
+     "titel": "Prompt 3: Entscheiden und antworten.",
+     "text": "Aus dem Ergebnis macht Claude eine Entscheidung (kaufen/installieren/teilen: ja, nein, erst wenn …) und auf Wunsch einen sachlichen Kommentar oder eine Antwort an die Person, die dir den Link geschickt hat."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Hype-Check (Haupt-Prompt)",
+     "wann": "Sobald dir ein KI-Post, -Video oder eine -Werbung zu gut vorkommt.",
+     "text": "Du bist mein nüchterner Faktencheck für Behauptungen über KI. Ich füge dir unten einen Post, ein Video-Transkript oder eine Werbung ein.\n\nDER TEXT:\n___\n\nWO ICH ES GESEHEN HABE (Plattform, Datum, wer es gepostet hat): ___\nWAS ICH DAMIT VORHABE (z. B. kaufen, installieren, weiterschicken, nur verstehen): ___\n\nGeh so vor:\n1. ZERLEGEN: Schreib jede einzelne Behauptung aus dem Text als eigene, kurze Zeile auf (nummeriert). Auch versteckte Behauptungen („alle nutzen das schon“, „Experten bestätigen“).\n2. EINORDNEN: Ordne jede Behauptung ein: PRÜFBARE TATSACHE, MEINUNG/GEFÜHL oder WERBUNG/VERSPRECHEN.\n3. BELEG: Nenne für jede prüfbare Tatsache, welche Quelle sie belegen müsste (z. B. offizielle Ankündigung des Herstellers, Hilfe-Seite/Doku, Studie mit Methode, unabhängiger Test) und woran man eine schwache Quelle erkennt.\n4. URTEIL: Gib pro Behauptung ein vorläufiges Urteil: BELEGT, UNKLAR oder UNWAHRSCHEINLICH – mit einem Satz Begründung. Wenn du keine Websuche nutzen kannst oder nichts gefunden hast, schreib ausdrücklich „nicht geprüft – mein Wissen kann veraltet sein“ statt zu raten.\n5. WARNZEICHEN: Liste die Verkaufstricks im Text (Zeitdruck, Geld-Versprechen, „geheim“, fehlende Quelle, Screenshot statt Link).\n6. DEINE 3 FRAGEN: Formuliere 3 Fragen, die ich stellen oder klären sollte, bevor ich mit dem Text etwas mache (siehe „Was ich damit vorhabe“).\n\nAusgabe:\n- Eine Tabelle: Nr. | Behauptung | Art | Nötiger Beleg | Urteil\n- Darunter: Warnzeichen (Stichpunkte), 3 Fragen, Gesamturteil in 2 Sätzen.\nErfinde keine Quellen, Links, Zahlen oder Zitate. Was du nicht weißt, schreibst du als offen."
+    },
+    {
+     "titel": "Prompt 2 · Quellen-Jagd (mit Websuche)",
+     "wann": "Direkt danach, im selben Chat, für die Behauptungen, die für deine Entscheidung zählen.",
+     "text": "Nimm aus deiner Tabelle die Behauptungen Nr. ___ (oder: alle mit Urteil UNKLAR).\n\nSuch für jede davon im Web gezielt nach der PRIMÄRQUELLE: offizielle Ankündigung oder Hilfe-Seite des Herstellers, Original-Studie, Gesetzestext – keine Blogs, die nur abschreiben.\n\nPro Behauptung:\n- Gefundene Quelle (Titel + Link) und Datum\n- Was die Quelle WÖRTLICH sagt (kurzes Zitat, max. 1 Satz)\n- Deckt sie die Behauptung? JA / TEILWEISE (was fehlt?) / NEIN\n- Neues Urteil: BELEGT, UNKLAR oder UNWAHRSCHEINLICH\n\nWenn du keine Websuche hast oder nichts Offizielles findest: sag das klar und nenn mir den Suchbegriff und die Seite, auf der ich selbst nachsehen sollte. Keine Quelle erfinden."
+    },
+    {
+     "titel": "Prompt 3 · Entscheidung + Antwort",
+     "wann": "Wenn du wissen willst, was du jetzt konkret tust – oder jemandem antworten willst.",
+     "text": "Fass den Check für mich zusammen und hilf mir entscheiden.\n\nMEIN VORHABEN: ___ (z. B. das Tool für 49 € kaufen / die Erweiterung installieren / den Post im Team teilen)\nWAS MIR WICHTIG IST: ___ (z. B. Geld, Datenschutz, Zeit)\n\n1. Entscheidung in einem Satz: JA, NEIN oder ERST WENN … (mit Bedingung).\n2. Die 2 wichtigsten Gründe aus dem Check.\n3. Was ich stattdessen tun kann, falls NEIN (sichere Alternative oder offizielle Quelle).\n4. Optional: Schreib eine kurze, freundliche Antwort (max. 3 Sätze) an die Person, die mir das geschickt hat – sachlich, ohne Besserwisserei, mit dem wichtigsten offenen Punkt als Frage."
+    }
+   ],
+   "beispiel": "BEISPIEL (ausgedacht): Ein Post sagt: „Diese KI verdient 5.000 € im Monat – ganz von allein. Experten bestätigen es. Nur heute 70 % Rabatt auf den Kurs!“ Der Hype-Check zerlegt das in 4 Behauptungen: (1) „verdient 5.000 € im Monat“ – prüfbare Tatsache, bräuchte nachprüfbare Einnahmen-Belege, Urteil UNKLAR; (2) „ganz von allein“ – Werbeversprechen, keine KI erledigt ein Geschäft ohne Arbeit und Risiko, Urteil UNWAHRSCHEINLICH; (3) „Experten bestätigen“ – keine Namen, keine Quelle, Urteil UNKLAR; (4) „nur heute 70 % Rabatt“ – Zeitdruck als Warnzeichen. 3 Fragen: Wer genau verdient das, belegt womit? Was kostet der Kurs nach dem „Rabatt“? Gibt es Rückgaberecht? Entscheidung mit Prompt 3: NEIN – erst, wenn echte Belege und klare Kosten vorliegen.",
+   "check": [
+    "Jede Behauptung steht einzeln in der Tabelle – auch „Experten sagen“ oder „alle nutzen das“.",
+    "Bei jedem BELEGT steht eine echte Quelle mit Link – kein „laut Berichten“.",
+    "Wo Claude nicht suchen konnte, steht ausdrücklich „nicht geprüft“.",
+    "Du weißt am Ende, was du tust: ja, nein oder erst wenn …"
+   ]
+  },
+  "music": "assets/music/special/doku-ermittlung.mp3 (neu, ElevenLabs Music v2.5, instrumental, Mix 0.11)",
+  "costUsd": 0.29,
+  "durationSec": 35.6,
+  "durationSecLinkedin": 33.4,
+  "sha256": "2c32f3c0cbcafc614d2018dc99b2033d1cca0c9681b93e0db2eccdec146f5c90"
  }
 ]

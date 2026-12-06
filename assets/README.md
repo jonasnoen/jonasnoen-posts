@@ -68,3 +68,4 @@ daraus die Avatar-Spur, die dann mit Veed Lipsync an die Stimme angepasst wird (
 
 - `music/special/japan-koto.mp3` – japanisch (Koto, Shakuhachi), ruhig, 92 s, ElevenLabs Music v2.5, instrumental. Erstellt für R003 (Ukiyo-e-Stil). Leise gemastert (-19.5 LUFS) → im Mix ca. 0.25 statt 0.10.
 - `music/special/japan-lofi.mp3` – japanischer Lo-Fi (Beat, Rhodes, Koto, Shakuhachi), 85 BPM, 92 s, ElevenLabs Music v2.5. Von Jonas für R003 gewählt (Mix 0.11).
+- `music/special/doku-ermittlung.mp3` – Doku-/Ermittlungs-Untermalung (Ticken, tiefe Streicher, pulsierender Synth-Bass, leises Klavier), 100 BPM, 40 s, ElevenLabs Music v2.5, instrumental (per Transkription geprüft). Erstellt für R029 (Stil `mini-doku`, Mix 0.11).
