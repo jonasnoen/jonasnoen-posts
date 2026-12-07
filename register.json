@@ -3492,7 +3492,7 @@
   "id": "R030",
   "type": "reel",
   "createdAt": "2026-12-07",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 29",
   "topic": "Daten-Fußabdruck-Inventur: E-Mail-Adressen, alte Nutzernamen und Anmeldungen eingeben → Inventur-Tabelle (Dienst, Daten, Risiko HOCH/MITTEL/NIEDRIG, was tun, Aufwand), Suchplan zum Selbst-Suchen, Ablauf für einen Nachmittag; Prompt 2 Löschanträge nach Art. 17 DSGVO in Serie mit Fristen-Tabelle, Prompt 3 Halbjahres-Kontrolle",
@@ -3564,9 +3564,39 @@
   },
   "costUsd": 0.17,
   "music": "assets/music/groove-115.mp3",
-  "plannedFor": null,
+  "plannedFor": "2026-12-07T18:30:00+01:00",
   "durationSec": 18.1,
   "durationSecLinkedin": 16.0,
-  "sha256": "8ba12a36c457f7bd3c20d2c0d53e86ce7b335c1b81f9b908183f26090f8ebef5"
+  "sha256": "8ba12a36c457f7bd3c20d2c0d53e86ce7b335c1b81f9b908183f26090f8ebef5",
+  "mediaCommit": "de6aae7d0b3e1fc3b2931035dac55cbdd12f148d",
+  "metricool": {
+   "postId": 458106639,
+   "uuid": "-1484679937623896462",
+   "publishAt": "2026-12-07T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 458106639,
+    "scheduledAt": "2026-12-07T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 458106639,
+    "scheduledAt": "2026-12-07T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 458106658,
+    "uuid": "-7373716117498871250",
+    "scheduledAt": "2026-12-07T18:30:00+01:00",
+    "file": "reels/R030/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
