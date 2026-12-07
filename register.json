@@ -3487,5 +3487,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R030",
+  "type": "reel",
+  "createdAt": "2026-12-07",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 29",
+  "topic": "Daten-Fußabdruck-Inventur: E-Mail-Adressen, alte Nutzernamen und Anmeldungen eingeben → Inventur-Tabelle (Dienst, Daten, Risiko HOCH/MITTEL/NIEDRIG, was tun, Aufwand), Suchplan zum Selbst-Suchen, Ablauf für einen Nachmittag; Prompt 2 Löschanträge nach Art. 17 DSGVO in Serie mit Fristen-Tabelle, Prompt 3 Halbjahres-Kontrolle",
+  "angle": "Überblick über ALLE Stellen, an denen man Daten hinterlassen hat, statt Brief an eine Firma (Abgrenzung zu R013). Ehrlich: Claude löscht nichts selbst und sucht ohne Websuche nichts – es organisiert und schreibt die Anträge.",
+  "hook": "Dieser Prompt macht Inventur von deiner ganzen Datenspur.",
+  "themaQuelle": "themen/de.md T24 (Themen-Radar 07.12.2026)",
+  "source": "Keine Produktaussagen über Claude nötig (arbeitet nur mit eingegebener Liste). Rechtsgrundlagen: Art. 17 DSGVO (Recht auf Löschung), Art. 15 (Auskunft), Art. 12 Abs. 3 (Antwort binnen eines Monats) – Verordnung (EU) 2016/679, eur-lex.europa.eu. Tabelle im Video ist ein ausgedachtes BEISPIEL, als solches markiert.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R030/reel.mp4",
+  "fileLinkedin": "reels/R030/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt räumt deine Datenspur auf",
+  "caption": "Dieser Prompt macht Inventur von deiner ganzen Datenspur. 🕵️\n\nAlte Foren, vergessene Shops, Apps, die du seit Jahren nicht mehr öffnest – und alle haben noch deine Daten.\n\n👉 Du gibst nur ein, wo du dich je angemeldet hast (Mails, alte Nutzernamen, Dienste)\n👉 Claude baut eine Tabelle: welcher Dienst, welche Daten, wie riskant – und was du tun musst\n👉 Obendrauf: ein Suchplan zum Selbst-Suchen und fertige Löschanträge nach DSGVO\n\nEhrlich gesagt: Claude löscht nichts für dich – aber du weißt danach genau, wo du anfangen musst.\n\nSpeicher dir das für einen ruhigen Nachmittag.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Datenschutz #DSGVO #PromptTipps #JonasNoen",
+  "captionLinkedin": "Wie viele Dienste haben eigentlich noch deine Daten? Die meisten von uns könnten das nicht aus dem Kopf beantworten – alte Foren, Shops, Apps, Newsletter, Vereinsseiten.\n\nEin Ablauf, den ich mit Claude dafür nutze:\n1. Alles auflisten, woran man sich erinnert: E-Mail-Adressen, alte Nutzernamen, Dienste.\n2. Claude baut daraus eine Inventur-Tabelle: Dienst, welche Daten dort vermutlich liegen, Risiko, nächster Schritt, Aufwand.\n3. Dazu ein Suchplan, den man selbst ausführt, und eine Reihenfolge nach Wirkung.\n4. Wo sich ein Konto nicht selbst löschen lässt: fertige Löschanträge nach Art. 17 DSGVO, inklusive Fristen-Tabelle.\n\nWichtig: Claude löscht nichts und sucht in diesem Ablauf nicht selbst im Netz. Es organisiert – abarbeiten muss man es selbst.\n\nWann habt ihr zuletzt aufgeräumt, wo eure Daten überall liegen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Datenspur-Inventur: wo deine Daten liegen und was du tun musst (Guide mit 3 Prompts)",
+   "text": "Du bist mein Datenschutz-Assistent. Du löschst nichts selbst und suchst nichts im Internet – du machst aus meinen Angaben eine Inventur und einen Plan, den ich selbst abarbeite.\n\nMEINE E-MAIL-ADRESSEN (auch alte): ___\nALTE NUTZERNAMEN / SPITZNAMEN IM NETZ: ___\nWO ICH MICH ERINNERE, ANGEMELDET ZU SEIN (Shops, Apps, Foren, soziale Netzwerke, Vereine, Portale, Newsletter): ___\nWAS MIR AM WICHTIGSTEN IST (z. B. Adresse aus dem Netz, alte Fotos weg, weniger Werbung): ___\n\nGeh so vor:\n1. Bau eine Inventur-Tabelle: Dienst | welche Daten dort vermutlich liegen | Risiko (HOCH / MITTEL / NIEDRIG) mit Begründung in 5 Wörtern | was ich tun sollte (Konto löschen, Einstellung ändern, Löschantrag, abmelden, behalten) | Aufwand (5 Min. / 15 Min. / länger).\n   Risiko HOCH = Adresse, Zahlungsdaten, Standort, Gesundheit, Fotos oder Dienste, die ich nicht mehr nutze.\n2. Frag mich am Ende nach Diensten, die ich vermutlich vergessen habe – nenn mir dafür typische Kategorien als Erinnerungshilfe (z. B. Gewinnspiele, Reiseportale, alte Messenger, Fitness-Tracker).\n3. Schreib einen Suchplan, den ich selbst ausführe: genaue Suchbegriffe (Name + Wohnort, alte Nutzernamen in Anführungszeichen, E-Mail-Adressen) und den Hinweis, meine Adressen bei einem Datenleck-Prüfdienst zu checken.\n4. Mach daraus einen Ablauf für einen Nachmittag: Reihenfolge nach Wirkung (erst HOCH mit wenig Aufwand), mit Häkchen-Liste.\n\nRegeln: Erfinde keine Dienste und keine Daten – markiere Vermutungen als „vermutlich“. Sag mir ehrlich, wo ein Löschantrag nötig ist, weil sich ein Konto nicht selbst löschen lässt. Keine Rechtsberatung: bei Streit verweise auf die Datenschutz-Aufsichtsbehörde oder eine Verbraucherzentrale.",
+   "hinweis": "Alle Mail-Adressen, alten Nutzernamen und Dienste eintragen, an die du dich erinnerst – Claude baut die Inventur-Tabelle, den Suchplan und einen Ablauf für einen Nachmittag."
+  },
+  "guide": {
+   "titel": "Guide: Deine Datenspur in einem Nachmittag aufräumen – mit Claude",
+   "ziel": "Herausfinden, wo deine Daten überall liegen, wie riskant das ist und was du jeweils tun musst – plus fertige Löschanträge und eine Kontrolle alle 6 Monate.",
+   "schritte": [
+    {
+     "titel": "Liste machen (10 Minuten).",
+     "text": "Schreib alle E-Mail-Adressen auf, die du je hattest, alte Nutzernamen und jeden Dienst, an den du dich erinnerst. Tipp: Such in deinem Postfach nach „Willkommen“, „Registrierung“ oder „Bestätige deine E-Mail“ – da tauchen vergessene Konten auf."
+    },
+    {
+     "titel": "Prompt 1: Inventur.",
+     "text": "Liste einfügen, abschicken. Claude baut die Tabelle mit Risiko und nächstem Schritt, fragt nach vergessenen Kategorien und gibt dir einen Suchplan."
+    },
+    {
+     "titel": "Selbst suchen.",
+     "text": "Den Suchplan ausführen und deine Adressen bei einem Datenleck-Prüfdienst checken (z. B. HPI Identity Leak Checker oder Have I Been Pwned). Neue Funde in den Chat schreiben – Claude ergänzt die Tabelle."
+    },
+    {
+     "titel": "Abarbeiten.",
+     "text": "Von oben nach unten: Konten löschen, Einstellungen ändern, abmelden. Wo es keinen Löschknopf gibt, schreibt Prompt 2 den Antrag."
+    },
+    {
+     "titel": "Dranbleiben.",
+     "text": "Prompt 3 baut eine 30-Minuten-Kontrolle für in 6 Monaten – inklusive Erinnerung für Anträge, auf die niemand geantwortet hat."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Die Datenspur-Inventur (Haupt-Prompt)",
+     "text": "Du bist mein Datenschutz-Assistent. Du löschst nichts selbst und suchst nichts im Internet – du machst aus meinen Angaben eine Inventur und einen Plan, den ich selbst abarbeite.\n\nMEINE E-MAIL-ADRESSEN (auch alte): ___\nALTE NUTZERNAMEN / SPITZNAMEN IM NETZ: ___\nWO ICH MICH ERINNERE, ANGEMELDET ZU SEIN (Shops, Apps, Foren, soziale Netzwerke, Vereine, Portale, Newsletter): ___\nWAS MIR AM WICHTIGSTEN IST (z. B. Adresse aus dem Netz, alte Fotos weg, weniger Werbung): ___\n\nGeh so vor:\n1. Bau eine Inventur-Tabelle: Dienst | welche Daten dort vermutlich liegen | Risiko (HOCH / MITTEL / NIEDRIG) mit Begründung in 5 Wörtern | was ich tun sollte (Konto löschen, Einstellung ändern, Löschantrag, abmelden, behalten) | Aufwand (5 Min. / 15 Min. / länger).\n   Risiko HOCH = Adresse, Zahlungsdaten, Standort, Gesundheit, Fotos oder Dienste, die ich nicht mehr nutze.\n2. Frag mich am Ende nach Diensten, die ich vermutlich vergessen habe – nenn mir dafür typische Kategorien als Erinnerungshilfe (z. B. Gewinnspiele, Reiseportale, alte Messenger, Fitness-Tracker).\n3. Schreib einen Suchplan, den ich selbst ausführe: genaue Suchbegriffe (Name + Wohnort, alte Nutzernamen in Anführungszeichen, E-Mail-Adressen) und den Hinweis, meine Adressen bei einem Datenleck-Prüfdienst zu checken.\n4. Mach daraus einen Ablauf für einen Nachmittag: Reihenfolge nach Wirkung (erst HOCH mit wenig Aufwand), mit Häkchen-Liste.\n\nRegeln: Erfinde keine Dienste und keine Daten – markiere Vermutungen als „vermutlich“. Sag mir ehrlich, wo ein Löschantrag nötig ist, weil sich ein Konto nicht selbst löschen lässt. Keine Rechtsberatung: bei Streit verweise auf die Datenschutz-Aufsichtsbehörde oder eine Verbraucherzentrale.",
+     "wann": "Zum Start, sobald du deine Liste hast."
+    },
+    {
+     "titel": "Löschanträge in Serie",
+     "text": "Schreib mir aus der Inventur-Tabelle für jeden Eintrag mit „Löschantrag“ einen fertigen Antrag auf Löschung nach Art. 17 DSGVO.\n\nMEIN NAME: ___\nE-MAIL-ADRESSE(N), DIE DORT HINTERLEGT SIND: ___\nNUTZERNAME / KUNDENNUMMER (falls bekannt): ___\n\nPro Antrag:\n- Betreff, kurzer sachlicher Text, Bitte um Bestätigung der Löschung,\n- Bitte um Auskunft nach Art. 15 DSGVO, falls nicht alles gelöscht werden darf (z. B. wegen Aufbewahrungspflichten),\n- Hinweis auf die Antwortfrist von einem Monat (Art. 12 Abs. 3 DSGVO),\n- wohin ich ihn schicke: frag mich nach der Datenschutz-Adresse aus der Datenschutzerklärung des Dienstes, statt eine zu erfinden.\nGib mir am Ende eine Tabelle: Dienst | gesendet am ___ | Frist bis ___ | Antwort erhalten? So kann ich nachhalten.",
+     "wann": "Für alle Einträge, bei denen du ein Konto nicht selbst löschen kannst."
+    },
+    {
+     "titel": "Halbjahres-Kontrolle",
+     "text": "Bau mir eine Halbjahres-Kontrolle für meine Datenspur (Dauer: max. 30 Minuten).\nNimm meine Inventur-Tabelle und die Tabelle der Löschanträge von oben.\n1. Liste, was ich in 6 Monaten erneut prüfen soll: offene Anträge, Dienste mit Risiko HOCH, Suchbegriffe aus dem Suchplan.\n2. Schreib eine Erinnerungsnotiz für meinen Kalender (Titel + 5 Stichpunkte).\n3. Für Anträge ohne Antwort nach Fristablauf: schreib eine höfliche, bestimmte Erinnerung und sag mir, welche Datenschutz-Aufsichtsbehörde ich als Nächstes anschreiben könnte (je nach Sitz des Unternehmens – ich prüfe das selbst).\n4. Gib mir 3 Regeln für neue Anmeldungen, damit die Datenspur kleiner bleibt (z. B. eigene Adresse für Newsletter).",
+     "wann": "Wenn die erste Runde erledigt ist – und dann alle 6 Monate."
+    }
+   ],
+   "beispiel": "Max listet zwei Mail-Adressen, den alten Nutzernamen „maxi_92“, ein Forum von früher, einen Online-Shop, eine Fitness-App, einen Newsletter und seinen Sportverein. Claude stuft Forum und Fitness-App als HOCH ein (Konto ungenutzt bzw. Standortdaten), den Shop als MITTEL (Adresse, Käufe), den Newsletter als NIEDRIG, und schlägt vor: Forum-Konto löschen, in der App Berechtigungen prüfen und das Konto löschen, beim Shop einen Löschantrag stellen, Newsletter abmelden, beim Verein nach dem Foto auf der Website fragen. Der Ablauf passt in einen Nachmittag; Prompt 2 schreibt den Antrag an den Shop mit Frist.",
+   "check": [
+    "Stehen alle alten Mail-Adressen und Nutzernamen in der Liste?",
+    "Ist jede Zeile mit „vermutlich“ selbst geprüft?",
+    "Antrag an die Datenschutz-Adresse aus der Datenschutzerklärung geschickt – und Datum notiert?",
+    "Erinnerung für die Halbjahres-Kontrolle im Kalender?"
+   ]
+  },
+  "costUsd": 0.17,
+  "music": "assets/music/groove-115.mp3",
+  "plannedFor": null,
+  "durationSec": 18.1,
+  "durationSecLinkedin": 16.0,
+  "sha256": "8ba12a36c457f7bd3c20d2c0d53e86ce7b335c1b81f9b908183f26090f8ebef5"
  }
 ]
