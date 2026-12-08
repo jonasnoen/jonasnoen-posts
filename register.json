@@ -3598,5 +3598,87 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R031",
+  "type": "reel",
+  "createdAt": "2026-12-08",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 115.8,
+  "series": "Claude-Codes Teil 30",
+  "topic": "Kleinanzeigen-Profi: Gegenstand, Zustand, Mängel, Zubehör und Neupreis eingeben → 3 Titel mit Suchwörtern, ehrliche Beschreibung, Preis-Spanne als Schätzung mit Begründung + Anleitung zum Selbst-Prüfen, Foto-Checkliste; Prompt 2 Antwort-Bausteine („Letzter Preis?“, Abholung, Versand), Prompt 3 Betrugs-Check für verdächtige Käufer-Nachrichten",
+  "angle": "Verkaufen statt kaufen (Abgrenzung zu R022 Kauf-Check): aus altem Zeug eine fertige, ehrliche Anzeige machen plus Schutz vor typischen Maschen gegen Verkäufer. Ehrlich: Claude kennt keine aktuellen Marktpreise – Preis ist eine Schätzung, die man selbst prüft.",
+  "hook": "Dieser Prompt macht aus altem Zeug fertige Kleinanzeigen.",
+  "themaQuelle": "themen/de.md T25 (Themen-Radar 07.12.2026)",
+  "source": "Keine Produktaussagen über Claude (arbeitet nur mit den Angaben). Betrugsmaschen gegen Verkäufer und Schutztipps aus Verbraucherzentrale „Betrug mit Kleinanzeigen: Diese Maschen sollten Sie kennen“ (verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/betrug-mit-kleinanzeigen-diese-maschen-sollten-sie-kennen-110389, Stand 23.09.2025, geprüft 08.12.2026): gefälschte Zahlungs-/„Sicher bezahlen“-Links, QR-Codes, Transportkosten vorstrecken, nur über Portal-Funktionen kommunizieren und zahlen. Anzeige, Preis und Nachrichten im Video sind ausgedachte BEISPIELE, als solche markiert; keine Verkaufserlöse versprochen.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R031/reel.mp4",
+  "fileLinkedin": "reels/R031/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt schreibt deine Kleinanzeigen",
+  "caption": "Dieser Prompt macht aus altem Zeug fertige Kleinanzeigen. 📦\n\nKeller voll, Schrank voll – aber eine Anzeige schreiben, Preis überlegen, Fotos machen? Genau da bleibt's liegen.\n\n👉 Du gibst nur ein: was, Zustand, Mängel, Neupreis\n👉 Claude schreibt Titel mit Suchwörtern, eine ehrliche Beschreibung und eine Preis-Spanne mit Begründung (plus wie du sie selbst prüfst)\n👉 Obendrauf: Antworten auf „Letzter Preis?“ und ein Betrugs-Check für komische Käufer-Nachrichten\n\nSpeicher dir das für den nächsten Aufräum-Tag.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Kleinanzeigen #Ausmisten #PromptTipps #JonasNoen",
+  "captionLinkedin": "Eine Kleinanzeige zu schreiben dauert oft länger als das Ausmisten selbst: Titel, Beschreibung, Preis, Fotos – und danach die immer gleichen Nachrichten.\n\nSo nutze ich Claude dafür:\n1. Gegenstand, Zustand, Mängel, Zubehör und Neupreis eingeben.\n2. Claude schreibt drei Titel mit den Wörtern, nach denen Käufer suchen, und eine ehrliche Beschreibung, in der Mängel klar benannt sind.\n3. Dazu eine Preis-Spanne mit Begründung – ausdrücklich als Schätzung, die man an vergleichbaren Anzeigen selbst prüft.\n4. Ein zweiter Prompt liefert Antwort-Bausteine für „Letzter Preis?“, Abholung und Versand, ein dritter prüft verdächtige Nachrichten auf typische Maschen wie gefälschte Zahlungslinks.\n\nClaude kennt keine aktuellen Marktpreise und kann nicht prüfen, ob ein Link echt ist – es strukturiert und formuliert. Entscheiden muss man selbst.\n\nWas liegt bei euch schon viel zu lange im Keller?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Kleinanzeigen-Profi: fertige Anzeige aus deinen Stichpunkten (Guide mit 3 Prompts)",
+   "text": "Du bist mein Kleinanzeigen-Profi. Du schreibst ehrliche Anzeigen, die gefunden werden und schnell verkaufen – ohne zu übertreiben.\n\nWAS ICH VERKAUFE (Marke, Modell, Größe/Farbe): ___\nZUSTAND (wie alt, wie oft benutzt): ___\nMÄNGEL (Kratzer, fehlende Teile, Macken – alles): ___\nZUBEHÖR / WAS DABEI IST: ___\nNEUPREIS (ungefähr) und wann gekauft: ___\nABHOLUNG / VERSAND (Ort, ob ich verschicke): ___\n\nLiefere:\n1. TITEL: 3 Varianten, max. 60 Zeichen, mit den Wörtern, nach denen Käufer suchen (Marke, Modell, Art, wichtigste Eigenschaft). Markier deinen Favoriten.\n2. BESCHREIBUNG: kurz und ehrlich, in dieser Reihenfolge: was es ist (1 Satz) → Zustand → Mängel klar benannt → Zubehör → Maße/Technik (nur was ich angegeben habe) → Abholung/Versand → „Privatverkauf, keine Garantie oder Rücknahme“. Keine Übertreibungen wie „wie neu“, wenn ich Mängel genannt habe.\n3. PREIS-SPANNE: ein Vorschlag „von – bis“ mit Begründung (Neupreis, Alter, Zustand, Zubehör). Markier ihn klar als SCHÄTZUNG – du kennst keine aktuellen Marktpreise. Sag mir dazu in 2 Sätzen, wie ich ihn selbst prüfe (vergleichbare aktuelle Anzeigen ansehen; bei eBay den Filter „Verkaufte Artikel“ nutzen).\n4. FOTO-CHECKLISTE: 5–7 Fotos, die ich machen soll (inklusive Mängel nah, Typenschild/Seriennummer, Zubehör zusammen).\n5. SUCHWÖRTER: 5 Begriffe, die in die Beschreibung gehören, falls das Portal Schlagwörter auswertet.\n\nRegeln: Nichts erfinden, was ich nicht gesagt habe – fehlende Angaben als [BITTE ERGÄNZEN] markieren. Ton: freundlich, sachlich, du-Form.",
+   "hinweis": "Gegenstand, Zustand, Mängel, Zubehör, Neupreis und Abholung eintragen – Claude liefert Titel, ehrliche Beschreibung, Preis-Spanne mit Begründung und Foto-Checkliste."
+  },
+  "guide": {
+   "titel": "Guide: Kleinanzeigen-Profi – vom Keller-Fund zur fertigen Anzeige",
+   "ziel": "Alte Sachen schnell und ehrlich inserieren: fertige Anzeige mit gutem Titel und begründetem Preis, Antworten für die typischen Nachrichten und ein Check, der Betrugsmaschen erkennt.",
+   "schritte": [
+    {
+     "titel": "Eckdaten sammeln.",
+     "text": "Marke/Modell (steht oft auf dem Typenschild), wie alt, Zustand, alle Mängel, Zubehör, ungefährer Neupreis. Ehrlich bei den Mängeln – das spart später Diskussionen."
+    },
+    {
+     "titel": "Prompt 1: Anzeige schreiben lassen.",
+     "text": "Eckdaten eintragen. Claude liefert 3 Titel, eine Beschreibung, eine Preis-Spanne mit Begründung und eine Foto-Checkliste. Stellen mit [BITTE ERGÄNZEN] ausfüllen."
+    },
+    {
+     "titel": "Preis selbst gegenprüfen.",
+     "text": "Die Spanne ist eine Schätzung – Claude kennt keine aktuellen Marktpreise. Schau dir 3–5 vergleichbare aktuelle Anzeigen an; bei eBay zeigt der Filter „Verkaufte Artikel“, was wirklich bezahlt wurde. Dann Preis festlegen."
+    },
+    {
+     "titel": "Prompt 2: Antworten vorbereiten.",
+     "text": "Wunschpreis und Schmerzgrenze eintragen – du bekommst kopierfertige Antworten für „Letzter Preis?“, Abholung, Versand, Reservierung und Absage."
+    },
+    {
+     "titel": "Prompt 3: bei komischen Nachrichten prüfen.",
+     "text": "Nachricht wörtlich einfügen. Claude zeigt Warnzeichen (fremde Zahlungslinks, QR-Codes, Kartendaten, Versandkosten vorstrecken) und was du tun solltest. Grundregel: nur über die Funktionen des Portals schreiben und zahlen, nichts anklicken."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Anzeigen-Profi (Haupt-Prompt)",
+     "text": "Du bist mein Kleinanzeigen-Profi. Du schreibst ehrliche Anzeigen, die gefunden werden und schnell verkaufen – ohne zu übertreiben.\n\nWAS ICH VERKAUFE (Marke, Modell, Größe/Farbe): ___\nZUSTAND (wie alt, wie oft benutzt): ___\nMÄNGEL (Kratzer, fehlende Teile, Macken – alles): ___\nZUBEHÖR / WAS DABEI IST: ___\nNEUPREIS (ungefähr) und wann gekauft: ___\nABHOLUNG / VERSAND (Ort, ob ich verschicke): ___\n\nLiefere:\n1. TITEL: 3 Varianten, max. 60 Zeichen, mit den Wörtern, nach denen Käufer suchen (Marke, Modell, Art, wichtigste Eigenschaft). Markier deinen Favoriten.\n2. BESCHREIBUNG: kurz und ehrlich, in dieser Reihenfolge: was es ist (1 Satz) → Zustand → Mängel klar benannt → Zubehör → Maße/Technik (nur was ich angegeben habe) → Abholung/Versand → „Privatverkauf, keine Garantie oder Rücknahme“. Keine Übertreibungen wie „wie neu“, wenn ich Mängel genannt habe.\n3. PREIS-SPANNE: ein Vorschlag „von – bis“ mit Begründung (Neupreis, Alter, Zustand, Zubehör). Markier ihn klar als SCHÄTZUNG – du kennst keine aktuellen Marktpreise. Sag mir dazu in 2 Sätzen, wie ich ihn selbst prüfe (vergleichbare aktuelle Anzeigen ansehen; bei eBay den Filter „Verkaufte Artikel“ nutzen).\n4. FOTO-CHECKLISTE: 5–7 Fotos, die ich machen soll (inklusive Mängel nah, Typenschild/Seriennummer, Zubehör zusammen).\n5. SUCHWÖRTER: 5 Begriffe, die in die Beschreibung gehören, falls das Portal Schlagwörter auswertet.\n\nRegeln: Nichts erfinden, was ich nicht gesagt habe – fehlende Angaben als [BITTE ERGÄNZEN] markieren. Ton: freundlich, sachlich, du-Form.",
+     "wann": "Für jeden Gegenstand, den du verkaufen willst."
+    },
+    {
+     "titel": "Antwort-Bausteine",
+     "text": "Schreib mir Antwort-Bausteine für meine Kleinanzeige: ___ (Titel einfügen). Mein Wunschpreis: ___ €, meine Schmerzgrenze: ___ €. Abholung: ___, Versand: ja/nein.\n\nJe 1–2 kurze, freundliche Antworten (max. 3 Sätze) zum Kopieren für:\n1. „Was ist letzter Preis?“ (ohne gleich auf die Schmerzgrenze zu gehen)\n2. Ein Angebot weit unter meinem Preis (höflich ablehnen + Gegenangebot)\n3. „Ist das noch da?“ ohne weitere Frage (Gespräch in Gang bringen)\n4. Terminvereinbarung zur Abholung (2 Zeitvorschläge, Barzahlung vor Ort)\n5. Versandanfrage (Kosten, wer zahlt, Bezahlung nur über die Funktion des Portals)\n6. Reservierungswunsch („Kannst du es bis Samstag zurücklegen?“)\n7. Absage, weil schon verkauft\n\nBau meinen Wunschpreis und die Schmerzgrenze richtig ein und verrate die Schmerzgrenze nie direkt.",
+     "wann": "Direkt nach dem Inserieren – dann hast du für jede typische Nachricht eine Antwort parat."
+    },
+    {
+     "titel": "Betrugs-Check",
+     "text": "Prüf diese Nachricht eines angeblichen Käufers auf Betrugsanzeichen. Ich verkaufe: ___. Die Nachricht (wörtlich): ___\n\n1. Urteil: SIEHT NORMAL AUS / VORSICHT / FINGER WEG – mit 1 Satz Begründung.\n2. Liste jedes Warnzeichen, das du in der Nachricht findest, und erklär kurz, warum es eins ist. Achte besonders auf: Links oder QR-Codes zu „Zahlung bestätigen“ oder „Sicher bezahlen“, Abfrage von Karten- oder Kontodaten, Vorstrecken von Versand- oder Transportkosten, externe Zahlungsdienste, Wechsel weg vom Portal, Zeitdruck, Mitleidsgeschichten, Zahlung, die angeblich schon da ist.\n3. Was ich jetzt tun soll – in 3 Schritten (z. B. nicht klicken, nur über die Funktionen des Portals bleiben, Nutzer melden).\n4. Eine kurze, sichere Antwort, die ich schicken kann (oder: besser gar nicht antworten).\nWichtig: Du kannst nicht prüfen, ob ein Link echt ist – sag das ehrlich. Im Zweifel gilt: nichts anklicken, keine Daten eingeben.",
+     "wann": "Sobald eine Nachricht mit Link, QR-Code, Zahlungsbestätigung oder Zeitdruck kommt."
+    }
+   ],
+   "beispiel": "Du verkaufst eine Siebträger-Espressomaschine: 3 Jahre alt, guter Zustand, Kratzer am Deckel, Milchkanne dabei, Neupreis ca. 300 €. Prompt 1 schreibt den Titel „Siebträger-Espressomaschine Edelstahl + Milchkanne“, eine Beschreibung mit dem Kratzer klar benannt und schlägt als Schätzung z. B. 120–150 € VB vor – du prüfst das an vergleichbaren Anzeigen. Prompt 2 liefert die Antwort auf „Letzter Preis?“, Prompt 3 erkennt die Nachricht „Zahlung fehlgeschlagen, bitte hier Kartendaten bestätigen“ als Masche.",
+   "check": [
+    "Sind alle Mängel in der Beschreibung genannt und die [BITTE ERGÄNZEN]-Stellen ausgefüllt?",
+    "Preis an vergleichbaren Anzeigen bzw. verkauften Artikeln geprüft?",
+    "Fotos von Mängeln, Typenschild und Zubehör gemacht?",
+    "Kommunikation und Bezahlung nur über das Portal – keine Links, QR-Codes oder Kartendaten?"
+   ]
+  },
+  "costUsd": 0.19,
+  "music": "assets/music/lofi-105.mp3",
+  "plannedFor": "2026-12-08T18:30:00+01:00",
+  "durationSec": 19.4,
+  "durationSecLinkedin": 17.3,
+  "sha256": "9184ce8e39ea3c549e1148e024d6c3a701f1b29e4b4197b3af7fb93c85fa41c4"
  }
 ]
