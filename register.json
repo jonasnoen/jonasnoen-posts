@@ -3603,7 +3603,7 @@
   "id": "R031",
   "type": "reel",
   "createdAt": "2026-12-08",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 115.8,
   "series": "Claude-Codes Teil 30",
@@ -3679,6 +3679,36 @@
   "plannedFor": "2026-12-08T18:30:00+01:00",
   "durationSec": 19.4,
   "durationSecLinkedin": 17.3,
-  "sha256": "9184ce8e39ea3c549e1148e024d6c3a701f1b29e4b4197b3af7fb93c85fa41c4"
+  "sha256": "9184ce8e39ea3c549e1148e024d6c3a701f1b29e4b4197b3af7fb93c85fa41c4",
+  "mediaCommit": "3671d1cc9c6c20b3ed805fa32a72019675840b9d",
+  "metricool": {
+   "postId": 459634209,
+   "uuid": "-2903162577429182536",
+   "publishAt": "2026-12-08T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 459634209,
+    "scheduledAt": "2026-12-08T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 459634209,
+    "scheduledAt": "2026-12-08T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 459634428,
+    "uuid": "-7153857042373653508",
+    "scheduledAt": "2026-12-08T18:30:00+01:00",
+    "file": "reels/R031/reel_linkedin.mp4",
+    "firstComment": true
+   }
+  }
  }
 ]
