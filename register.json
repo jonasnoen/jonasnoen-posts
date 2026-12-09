@@ -3715,7 +3715,7 @@
   "id": "R032",
   "type": "reel",
   "createdAt": "2026-12-09",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 31",
   "topic": "Arbeitszeugnis-Decoder: Zeugnis einfügen → Tabelle Satz für Satz (steht da / heißt vermutlich / Notenstufe / Sicherheit), Vollständigkeits-Check (Tätigkeiten, Leistung, Verhalten, Schlussformel), geschätzte Gesamtnote, konkrete Änderungswünsche alt → neu; Prompt 2 höfliche Mail an die Personalabteilung mit Formulierungsvorschlägen, Prompt 3 Zeugnis-Entwurf zum Selbst-Vorschlagen",
@@ -3728,7 +3728,7 @@
   "file": "reels/R032/reel.mp4",
   "fileLinkedin": "reels/R032/reel_linkedin.mp4",
   "tiktokTitle": "Dieser Prompt übersetzt dein Arbeitszeugnis",
-  "caption": "Dieser Prompt übersetzt dein Arbeitszeugnis in Klartext. 📄\n\nKlingt alles nett – aber „zu unserer vollen Zufriedenheit“ ist in Zeugnissprache nur eine 3. Kein Mensch erklärt dir das, wenn du's in der Hand hast.\n\n👉 Du fügst nur dein Zeugnis ein (Name und Firma darfst du schwärzen)\n👉 Claude macht eine Tabelle: Satz für Satz, was da steht, was es heißt, welche Note\n👉 Obendrauf: was fehlt, konkrete Änderungswünsche und eine höfliche Mail an die Personalabteilung\n\nSpeicher dir das, bevor du dein nächstes Zeugnis unterschreibst oder abheftest. (Keine Rechtsberatung – bei Streit Gewerkschaft oder Fachanwalt.)\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Arbeitszeugnis #Karriere #PromptTipps #JonasNoen",
+  "caption": "Dieser Prompt übersetzt dein Arbeitszeugnis in Klartext. 📄\n\nKlingt alles nett – aber „zu unserer vollen Zufriedenheit“ ist in Zeugnissprache nur eine 3. Kein Mensch erklärt dir das, wenn du's in der Hand hast.\n\n👉 Du fügst nur dein Zeugnis ein (Name und Firma darfst du schwärzen)\n👉 Claude macht eine Tabelle: Satz für Satz, was da steht, was es heißt, welche Note\n👉 Obendrauf: was fehlt, konkrete Änderungswünsche und eine höfliche Mail an die Personalabteilung\n\nSpeicher dir das, bevor du dein nächstes Zeugnis einfach abheftest. (Keine Rechtsberatung – bei Streit Gewerkschaft oder Fachanwalt.)\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Arbeitszeugnis #Karriere #PromptTipps #JonasNoen",
   "captionLinkedin": "Arbeitszeugnisse klingen fast immer freundlich. Ob sie auch gut sind, steckt in der Zeugnissprache: „zu unserer vollen Zufriedenheit“ entspricht nach üblicher Lesart nur einem Befriedigend, „stets zu unserer vollsten Zufriedenheit“ einem Sehr gut.\n\nSo nutze ich Claude dafür:\n1. Zeugnis einfügen (Name und Firma gern schwärzen).\n2. Claude baut eine Tabelle, Satz für Satz: was da steht, was es vermutlich heißt, welche Notenstufe – und wo eine Formulierung Auslegungssache ist.\n3. Ein Vollständigkeits-Check zeigt, ob Tätigkeiten, Leistung, Verhalten oder die Schlussformel fehlen. Ehrlich dazu: Die Schlussformel ist üblich, ein Anspruch darauf besteht laut Bundesarbeitsgericht nicht.\n4. Zum Schluss formuliert Claude konkrete Änderungswünsche und eine höfliche Mail an die Personalabteilung.\n\nWichtig: Das ersetzt keine Rechtsberatung. Aber es hilft, das eigene Zeugnis überhaupt richtig zu lesen, bevor man es abheftet.\n\nHabt ihr euer letztes Zeugnis jemals Satz für Satz geprüft?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
   "vorlage": {
    "titel": "Arbeitszeugnis-Decoder: jeder Satz in Klartext mit Note (Guide mit 3 Prompts)",
@@ -3789,6 +3789,35 @@
   "music": "assets/music/groove-115.mp3",
   "durationSec": 18.2,
   "durationSecLinkedin": 16.0,
-  "sha256": "da3a2130c3e25a8366d4b2c436dab14da4be6de613227d85706ad941ca3e7f0c"
+  "sha256": "da3a2130c3e25a8366d4b2c436dab14da4be6de613227d85706ad941ca3e7f0c",
+  "plannedFor": "2026-12-09T18:30:00+01:00",
+  "mediaCommit": "c3880955fe7756671d2c316ba08671c04d2fc5a6",
+  "metricool": {
+   "postId": 461187656,
+   "uuid": "-2447070789397887132",
+   "publishAt": "2026-12-09T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 461187656,
+    "scheduledAt": "2026-12-09T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 461187656,
+    "scheduledAt": "2026-12-09T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 461187924,
+    "uuid": "3688173530595017694",
+    "scheduledAt": "2026-12-09T18:30:00+01:00"
+   }
+  }
  }
 ]
