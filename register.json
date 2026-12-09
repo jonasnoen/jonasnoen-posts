@@ -3710,5 +3710,85 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R032",
+  "type": "reel",
+  "createdAt": "2026-12-09",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 31",
+  "topic": "Arbeitszeugnis-Decoder: Zeugnis einfügen → Tabelle Satz für Satz (steht da / heißt vermutlich / Notenstufe / Sicherheit), Vollständigkeits-Check (Tätigkeiten, Leistung, Verhalten, Schlussformel), geschätzte Gesamtnote, konkrete Änderungswünsche alt → neu; Prompt 2 höfliche Mail an die Personalabteilung mit Formulierungsvorschlägen, Prompt 3 Zeugnis-Entwurf zum Selbst-Vorschlagen",
+  "angle": "Dokument → Klartext-Tabelle mit Note (Ergebnis zuerst). Abgrenzung zu R016 (Brief vom Amt) und R008 (Vertrag prüfen): hier die Zeugnissprache und was man daraus macht. Ehrlich: übliche Konvention, keine Geheimcodes, keine Rechtsberatung; Schlussformel ist üblich, aber kein Anspruch.",
+  "hook": "Dieser Prompt übersetzt dein Arbeitszeugnis in Klartext.",
+  "themaQuelle": "themen/de.md T26 (Themen-Radar 07.12.2026)",
+  "source": "Keine Produktaussagen über Claude (arbeitet nur mit dem eingefügten Text). § 109 GewO (gesetze-im-internet.de/gewo/__109.html, geprüft 09.12.2026): Zeugnis muss klar und verständlich sein, keine versteckten Merkmale. Zufriedenheits-Skala (vollsten = sehr gut … „zu unserer vollen Zufriedenheit“ = befriedigend) laut IHK Dresden, Merkblatt Arbeitszeugnis (ihk.de/dresden/…/arbeitszeugnis-rechte-fristen-formulierungen-6717034, geprüft 09.12.2026). Kein Anspruch auf Dankes-/Wunschformel: BAG 25.01.2022, 9 AZR 146/21 (dbb.de, geprüft 09.12.2026). Tabelle und Mail im Video sind BEISPIELE, als solche markiert.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R032/reel.mp4",
+  "fileLinkedin": "reels/R032/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt übersetzt dein Arbeitszeugnis",
+  "caption": "Dieser Prompt übersetzt dein Arbeitszeugnis in Klartext. 📄\n\nKlingt alles nett – aber „zu unserer vollen Zufriedenheit“ ist in Zeugnissprache nur eine 3. Kein Mensch erklärt dir das, wenn du's in der Hand hast.\n\n👉 Du fügst nur dein Zeugnis ein (Name und Firma darfst du schwärzen)\n👉 Claude macht eine Tabelle: Satz für Satz, was da steht, was es heißt, welche Note\n👉 Obendrauf: was fehlt, konkrete Änderungswünsche und eine höfliche Mail an die Personalabteilung\n\nSpeicher dir das, bevor du dein nächstes Zeugnis unterschreibst oder abheftest. (Keine Rechtsberatung – bei Streit Gewerkschaft oder Fachanwalt.)\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Arbeitszeugnis #Karriere #PromptTipps #JonasNoen",
+  "captionLinkedin": "Arbeitszeugnisse klingen fast immer freundlich. Ob sie auch gut sind, steckt in der Zeugnissprache: „zu unserer vollen Zufriedenheit“ entspricht nach üblicher Lesart nur einem Befriedigend, „stets zu unserer vollsten Zufriedenheit“ einem Sehr gut.\n\nSo nutze ich Claude dafür:\n1. Zeugnis einfügen (Name und Firma gern schwärzen).\n2. Claude baut eine Tabelle, Satz für Satz: was da steht, was es vermutlich heißt, welche Notenstufe – und wo eine Formulierung Auslegungssache ist.\n3. Ein Vollständigkeits-Check zeigt, ob Tätigkeiten, Leistung, Verhalten oder die Schlussformel fehlen. Ehrlich dazu: Die Schlussformel ist üblich, ein Anspruch darauf besteht laut Bundesarbeitsgericht nicht.\n4. Zum Schluss formuliert Claude konkrete Änderungswünsche und eine höfliche Mail an die Personalabteilung.\n\nWichtig: Das ersetzt keine Rechtsberatung. Aber es hilft, das eigene Zeugnis überhaupt richtig zu lesen, bevor man es abheftet.\n\nHabt ihr euer letztes Zeugnis jemals Satz für Satz geprüft?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Arbeitszeugnis-Decoder: jeder Satz in Klartext mit Note (Guide mit 3 Prompts)",
+   "text": "Du bist mein Zeugnis-Übersetzer. Du kennst die übliche deutsche Zeugnissprache und erklärst sie mir ehrlich. Keine Rechtsberatung – wo es um Rechte oder Fristen geht, sagst du mir, dass ich das prüfen lassen soll (z. B. Gewerkschaft, Fachanwalt für Arbeitsrecht).\n\nMEIN ZEUGNIS (Name und Firma darf ich schwärzen): ___\nMEINE STELLE / DAUER: ___\nWAS ICH SELBST FÜR EINE NOTE ERWARTET HÄTTE (und warum): ___\n\nGeh so vor:\n1. Bau eine Tabelle, Satz für Satz: Steht da (Zitat) | Heißt vermutlich | Notenstufe 1–5 oder „neutral“ | Sicherheit (übliche Formel / Auslegungssache).\n   Nutze die übliche Zufriedenheits-Skala (z. B. „stets zu unserer vollsten Zufriedenheit“ = sehr gut, „zu unserer vollen Zufriedenheit“ = befriedigend) und sag dazu, wenn eine Formulierung nicht eindeutig ist.\n2. Check auf Vollständigkeit: Einleitung mit Dauer, Tätigkeiten, Leistung, Verhalten gegenüber Vorgesetzten UND Kollegen (und ggf. Kunden), Schlussformel (Dank, Bedauern, gute Wünsche). Markier, was fehlt oder auffällig knapp ist – und sag ehrlich: Eine Schlussformel ist üblich, aber kein Anspruch.\n3. Gib eine geschätzte Gesamtnote mit Begründung in 2 Sätzen und vergleich sie mit meiner Erwartung.\n4. Liste konkrete Änderungswünsche: Satz alt → Vorschlag neu, sortiert nach Wirkung, höchstens 5.\n\nRegeln: Erfinde keine „Geheimcodes“. Wo die Bedeutung umstritten ist, sag das. Keine Panikmache – wenn das Zeugnis gut ist, sag es.",
+   "hinweis": "Zeugnis einfügen (Name und Firma darfst du schwärzen) – Claude zeigt Satz für Satz, was es heißt, was fehlt und was du ändern lassen solltest."
+  },
+  "guide": {
+   "titel": "Guide: Dein Arbeitszeugnis in Klartext – und wie du es verbessern lässt",
+   "ziel": "Verstehen, welche Note wirklich in deinem Zeugnis steht, was fehlt – und mit einer höflichen Mail oder einem eigenen Entwurf eine bessere Fassung bekommen.",
+   "schritte": [
+    {
+     "titel": "Zeugnis vorbereiten (2 Minuten).",
+     "text": "Text abtippen oder als Foto/PDF hochladen. Name, Adresse und Firma darfst du schwärzen – für die Übersetzung braucht Claude sie nicht."
+    },
+    {
+     "titel": "Prompt 1: Klartext-Tabelle.",
+     "text": "Zeugnis einfügen, Stelle und deine Erwartung dazuschreiben. Claude zeigt Satz für Satz Bedeutung und Notenstufe, prüft, was fehlt, und schätzt die Gesamtnote."
+    },
+    {
+     "titel": "Gegenchecken.",
+     "text": "Die Zufriedenheits-Skala ist eine übliche Konvention, kein Gesetz. Wo Claude „Auslegungssache“ schreibt, lieber zweite Meinung holen. Gesetzlich gilt: Ein Zeugnis muss klar und verständlich sein und darf keine versteckten Botschaften enthalten (§ 109 GewO)."
+    },
+    {
+     "titel": "Prompt 2: Mail an die Personalabteilung.",
+     "text": "Die wichtigsten Änderungswünsche auswählen und mit dem belegen, was du wirklich gemacht hast. Claude schreibt zwei Varianten – diplomatisch und direkt."
+    },
+    {
+     "titel": "Prompt 3: Eigenen Entwurf vorschlagen.",
+     "text": "Viele Arbeitgeber nehmen gern einen Entwurf an. Claude stellt dir Fragen und schreibt ein vollständiges Zeugnis; Annahmen sind mit [PRÜFEN] markiert. Bei echtem Streit: Gewerkschaft oder Fachanwalt für Arbeitsrecht."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Zeugnis-Decoder (Haupt-Prompt)",
+     "text": "Du bist mein Zeugnis-Übersetzer. Du kennst die übliche deutsche Zeugnissprache und erklärst sie mir ehrlich. Keine Rechtsberatung – wo es um Rechte oder Fristen geht, sagst du mir, dass ich das prüfen lassen soll (z. B. Gewerkschaft, Fachanwalt für Arbeitsrecht).\n\nMEIN ZEUGNIS (Name und Firma darf ich schwärzen): ___\nMEINE STELLE / DAUER: ___\nWAS ICH SELBST FÜR EINE NOTE ERWARTET HÄTTE (und warum): ___\n\nGeh so vor:\n1. Bau eine Tabelle, Satz für Satz: Steht da (Zitat) | Heißt vermutlich | Notenstufe 1–5 oder „neutral“ | Sicherheit (übliche Formel / Auslegungssache).\n   Nutze die übliche Zufriedenheits-Skala (z. B. „stets zu unserer vollsten Zufriedenheit“ = sehr gut, „zu unserer vollen Zufriedenheit“ = befriedigend) und sag dazu, wenn eine Formulierung nicht eindeutig ist.\n2. Check auf Vollständigkeit: Einleitung mit Dauer, Tätigkeiten, Leistung, Verhalten gegenüber Vorgesetzten UND Kollegen (und ggf. Kunden), Schlussformel (Dank, Bedauern, gute Wünsche). Markier, was fehlt oder auffällig knapp ist – und sag ehrlich: Eine Schlussformel ist üblich, aber kein Anspruch.\n3. Gib eine geschätzte Gesamtnote mit Begründung in 2 Sätzen und vergleich sie mit meiner Erwartung.\n4. Liste konkrete Änderungswünsche: Satz alt → Vorschlag neu, sortiert nach Wirkung, höchstens 5.\n\nRegeln: Erfinde keine „Geheimcodes“. Wo die Bedeutung umstritten ist, sag das. Keine Panikmache – wenn das Zeugnis gut ist, sag es.",
+     "wann": "Sobald du ein Zeugnis bekommst – Zwischenzeugnis oder Endzeugnis."
+    },
+    {
+     "titel": "Die höfliche Mail an die Personalabteilung",
+     "text": "Schreib mir jetzt eine höfliche, kurze Mail an die Personalabteilung, in der ich um Anpassung meines Arbeitszeugnisses bitte.\n\n- Ton: freundlich, sachlich, kein Vorwurf. Ich will die Beziehung nicht beschädigen.\n- Bezieh dich nur auf die Änderungswünsche aus deiner Tabelle, die ich hier auswähle: ___\n- Für jeden Punkt: alter Satz → mein konkreter Formulierungsvorschlag, kurz begründet mit dem, was ich tatsächlich gemacht habe: ___\n- Biete an, einen kompletten Entwurf zu schicken, falls das die Arbeit erleichtert.\n- Schließ mit einer freundlichen Bitte um Rückmeldung bis ___ (Datum).\nGib mir 2 Varianten: „sehr diplomatisch“ und „klar und direkt“, plus 3 Betreffzeilen.",
+     "wann": "Direkt nach Prompt 1, im selben Chat, wenn du etwas ändern lassen willst."
+    },
+    {
+     "titel": "Zeugnis-Entwurf zum Selbst-Vorschlagen",
+     "text": "Mein Arbeitgeber hat angeboten, dass ich selbst einen Zeugnisentwurf vorschlage. Schreib ihn mit mir.\n\n1. Stell mir zuerst bis zu 8 Fragen: Aufgaben (mit Anteilen), Verantwortung (Budget, Team, Projekte), messbare Erfolge, Weiterbildungen, Zusammenarbeit, Grund des Ausscheidens.\n2. Dann schreib ein vollständiges, wohlwollendes und wahres Zeugnis in üblicher Zeugnissprache für die Note ___: Einleitung, Tätigkeitsbeschreibung, Leistung (Fachwissen, Arbeitsweise, Erfolge, Zusammenfassung), Verhalten (Vorgesetzte, Kollegen, ggf. Kunden), Schlussformel.\n3. Markier mir jede Stelle, an der du etwas angenommen hast, mit [PRÜFEN].\nRegeln: Nichts erfinden, was ich nicht gesagt habe. Keine Übertreibungen, die mein Arbeitgeber nicht unterschreiben würde.",
+     "wann": "Wenn dein Arbeitgeber einen Entwurf von dir annimmt oder du ihn anbieten willst."
+    }
+   ],
+   "beispiel": "Lena, Projektassistentin, 3 Jahre. Im Zeugnis steht: „Sie erledigte ihre Aufgaben zu unserer vollen Zufriedenheit.“ Claude markiert das als Stufe 3 (befriedigend), sieht, dass ihr Verhalten gegenüber Kollegen nicht erwähnt ist und die Schlussformel fehlt, und schlägt vor: „stets zu unserer vollen Zufriedenheit“ (gut), belegt mit dem Messe-Projekt, das sie allein organisiert hat. Prompt 2 macht daraus eine freundliche Mail mit genau zwei Änderungswünschen. (Ausgedachtes Beispiel.)",
+   "check": [
+    "Jede Notenstufe aus der Tabelle ist als übliche Formel oder Auslegungssache gekennzeichnet.",
+    "Änderungswünsche sind mit echten Aufgaben und Erfolgen belegt – nichts geschönt, was nicht stimmt.",
+    "Mail ist freundlich, nennt höchstens 3–5 Punkte und ein Datum für die Rückmeldung.",
+    "Bei Streit oder Fristen: Gewerkschaft, Betriebsrat oder Fachanwalt fragen – Claude ersetzt keine Rechtsberatung."
+   ]
+  },
+  "costUsd": 0.17,
+  "music": "assets/music/groove-115.mp3",
+  "durationSec": 18.2,
+  "durationSecLinkedin": 16.0,
+  "sha256": "da3a2130c3e25a8366d4b2c436dab14da4be6de613227d85706ad941ca3e7f0c"
  }
 ]
