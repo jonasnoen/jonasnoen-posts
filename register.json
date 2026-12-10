@@ -3819,5 +3819,99 @@
     "scheduledAt": "2026-12-09T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "K007",
+  "type": "carousel",
+  "createdAt": "2026-12-10",
+  "status": "sending",
+  "series": "Claude-Prompts Teil 7",
+  "slides": 8,
+  "design": "v2-reel-look",
+  "topic": "Jahresrückblick + Ziele 2027: Claude interviewt dich mit 10 Fragen zu 2026 → ehrlicher Rückblick mit Mustern → 3 Ziele mit Quartalsplan + „Hör auf damit“-Liste → Check-in Ende März",
+  "themenRadar": "T21",
+  "angle": "Ziele aus dem eigenen Jahr ableiten statt Vorsätze aus dem Katalog: Interview (eine Frage pro Nachricht) → Rückblick-Tabelle + 3 Muster → 3 Ziele mit Q1–Q4-Meilensteinen, erstem Schritt, Stolperstein, Machbarkeits-Check → Check-in-Prompt für Ende März (Ampel, nachsteuern). Durchgehendes Beispiel: Selbstständige, Sport ab März eingeschlafen, Mails am Abend. Abgrenzung zu R025 (Jahresmail an Kunden) und R020 (Profil).",
+  "hook": "Mach diesen Prompt, bevor du dir Vorsätze ausdenkst.",
+  "source": "Keine Claude-Produktaussagen außer Chat-Grundfunktion, keine Zahlen/Statistiken. Erinnerung legt man selbst im Kalender an (so im Karussell formuliert).",
+  "files": {
+   "instagram": [
+    "carousels/K007/ig-01.png",
+    "carousels/K007/ig-02.png",
+    "carousels/K007/ig-03.png",
+    "carousels/K007/ig-04.png",
+    "carousels/K007/ig-05.png",
+    "carousels/K007/ig-06.png",
+    "carousels/K007/ig-07.png",
+    "carousels/K007/ig-08.png"
+   ],
+   "tiktok": [
+    "carousels/K007/tt-01.jpg",
+    "carousels/K007/tt-02.jpg",
+    "carousels/K007/tt-03.jpg",
+    "carousels/K007/tt-04.jpg",
+    "carousels/K007/tt-05.jpg",
+    "carousels/K007/tt-06.jpg",
+    "carousels/K007/tt-07.jpg",
+    "carousels/K007/tt-08.jpg"
+   ]
+  },
+  "tiktokTitle": "Jahresrückblick + Ziele 2027 mit Claude",
+  "caption": "Mach diesen Prompt, bevor du dir Vorsätze ausdenkst.\n\nDas Problem: „Gib mir Vorsätze für 2027“ liefert den Katalog – mehr Sport, gesünder essen, weniger Handy. Klingt gut, hat aber nichts mit deinem Jahr zu tun. Darum halten sie nicht.\n\nDer Trick: Claude interviewt dich zuerst – 10 Fragen zu 2026, immer nur eine auf einmal. Was lief, was nicht, was dir Energie geraubt hat. Daraus baut Claude einen ehrlichen Rückblick mit deinen Mustern. Und erst dann 3 Ziele mit Plan pro Quartal, einem ersten Schritt für diese Woche und einer „Hör auf damit“-Liste.\n\nDas Beste: Ende März gibt's einen Check-in-Prompt. Ampel pro Ziel, nachsteuern statt aufgeben.\n\nSpeicher dir das für die Tage zwischen den Jahren. Was war dein Highlight 2026?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Jahresrückblick #Ziele2027 #JonasNoen",
+  "captionLinkedin": "Viele Vorsätze für das neue Jahr scheitern nicht an der Disziplin, sondern daran, dass sie mit dem eigenen Jahr wenig zu tun haben. „Mehr Sport, weniger Handy“ passt auf jeden – und deshalb auf niemanden richtig.\n\nMein Ablauf mit Claude für die Tage zwischen den Jahren: Zuerst ein Interview mit 10 Fragen zu 2026, immer nur eine Frage auf einmal – worauf ich stolz bin, was nicht geklappt hat, was Energie gegeben und was sie gekostet hat. Daraus entsteht ein Rückblick als Tabelle plus drei Muster, die Claude in meinen Antworten erkennt.\n\nErst danach kommen die Ziele: höchstens drei, jedes mit Begründung aus dem Rückblick, einem Meilenstein pro Quartal, einem ersten Schritt für diese Woche und einem Abgleich, ob das alles in eine normale Woche passt. Dazu eine Liste mit Dingen, die ich bewusst weglasse.\n\nDer wichtigste Teil ist für mich der Check-in Ende März: Ampel pro Ziel, und bei Gelb oder Rot wird nachgesteuert statt aufgegeben.\n\nWichtig: Claude kennt nur, was man erzählt. Je ehrlicher die Antworten, desto brauchbarer die Ziele.\n\nWie geht ihr eure Planung für 2027 an?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Jahresrückblick + Ziele 2027 (Guide mit 3 Prompts)",
+   "text": "Du bist mein ehrlicher Jahres-Coach. Wir machen zusammen meinen Rückblick auf 2026, bevor ich mir Ziele für 2027 überlege.\n\nAblauf:\n1. Stell mir die folgenden 10 Fragen – immer nur EINE Frage pro Nachricht. Warte auf meine Antwort. Wenn meine Antwort vage ist („lief so mittel“), frag einmal kurz nach einem konkreten Beispiel.\n   1) Worauf bist du 2026 am meisten stolz?\n   2) Was war dein schönster Moment?\n   3) Was hattest du dir für 2026 vorgenommen – und was wurde daraus?\n   4) Was hat nicht geklappt – und woran lag es wirklich?\n   5) Was hat dir Energie gegeben?\n   6) Was hat dir Energie geraubt?\n   7) Welche Menschen haben dein Jahr besser gemacht?\n   8) Was hast du über dich gelernt?\n   9) Was willst du 2027 nicht mehr machen?\n   10) Stell dir vor, es ist Dezember 2027 und das Jahr war gut: Woran merkst du das?\n2. Nach Frage 10 schreibst du meinen Rückblick:\n   - Eine Tabelle mit den Zeilen Highlights / Lief nicht / Energie-Quellen / Energie-Räuber / Menschen – je 1–3 Stichpunkte in meinen Worten.\n   - 3 Muster, die du in meinen Antworten erkennst (z. B. „Klappt, wenn es einen festen Termin hat“), jeweils mit der Antwort, aus der du das ableitest.\n   - Einen ehrlichen Absatz (max. 80 Wörter): Was ich mir selbst vielleicht nicht eingestehe. Freundlich, aber nicht schönfärben.\n\nRegeln: Erfinde nichts dazu, was ich nicht gesagt habe. Keine Motivationssprüche. Bereich, auf den ich mich besonders konzentrieren will: ___ (z. B. Job, Gesundheit, Familie, alles).",
+   "hinweis": "Bereich eintragen, abschicken und die 10 Fragen einzeln beantworten – danach Prompt 2 für die Ziele im selben Chat."
+  },
+  "guide": {
+   "titel": "Guide: Jahresrückblick 2026 und 3 Ziele für 2027, die zu dir passen",
+   "ziel": "Mit einem ehrlichen Rückblick auf 2026 starten und daraus höchstens 3 Ziele für 2027 mit Plan pro Quartal ableiten – plus Check-in, damit sie nicht im Februar einschlafen.",
+   "schritte": [
+    {
+     "titel": "30 Minuten Ruhe einplanen.",
+     "text": "Am besten zwischen den Jahren. Kalender und Fotos von 2026 kurz durchscrollen hilft beim Erinnern."
+    },
+    {
+     "titel": "Interview machen.",
+     "text": "Prompt 1 schicken und die 10 Fragen einzeln beantworten. Ehrlich und konkret – Claude kennt nur, was du erzählst."
+    },
+    {
+     "titel": "Rückblick prüfen.",
+     "text": "Stimmen die Muster? Wenn nicht, sag Claude, was nicht passt, bevor du weitermachst."
+    },
+    {
+     "titel": "Ziele ableiten.",
+     "text": "Prompt 2 im selben Chat. Höchstens 3 Ziele, jedes mit Quartalsplan, erstem Schritt und Stolperstein. Ersten Schritt diese Woche erledigen."
+    },
+    {
+     "titel": "Check-in im Kalender eintragen.",
+     "text": "Termin Ende März anlegen und Prompt 3 plus deine Ziele in die Notiz kopieren. Claude erinnert dich nicht von selbst."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Interview + ehrlicher Rückblick",
+     "text": "Du bist mein ehrlicher Jahres-Coach. Wir machen zusammen meinen Rückblick auf 2026, bevor ich mir Ziele für 2027 überlege.\n\nAblauf:\n1. Stell mir die folgenden 10 Fragen – immer nur EINE Frage pro Nachricht. Warte auf meine Antwort. Wenn meine Antwort vage ist („lief so mittel“), frag einmal kurz nach einem konkreten Beispiel.\n   1) Worauf bist du 2026 am meisten stolz?\n   2) Was war dein schönster Moment?\n   3) Was hattest du dir für 2026 vorgenommen – und was wurde daraus?\n   4) Was hat nicht geklappt – und woran lag es wirklich?\n   5) Was hat dir Energie gegeben?\n   6) Was hat dir Energie geraubt?\n   7) Welche Menschen haben dein Jahr besser gemacht?\n   8) Was hast du über dich gelernt?\n   9) Was willst du 2027 nicht mehr machen?\n   10) Stell dir vor, es ist Dezember 2027 und das Jahr war gut: Woran merkst du das?\n2. Nach Frage 10 schreibst du meinen Rückblick:\n   - Eine Tabelle mit den Zeilen Highlights / Lief nicht / Energie-Quellen / Energie-Räuber / Menschen – je 1–3 Stichpunkte in meinen Worten.\n   - 3 Muster, die du in meinen Antworten erkennst (z. B. „Klappt, wenn es einen festen Termin hat“), jeweils mit der Antwort, aus der du das ableitest.\n   - Einen ehrlichen Absatz (max. 80 Wörter): Was ich mir selbst vielleicht nicht eingestehe. Freundlich, aber nicht schönfärben.\n\nRegeln: Erfinde nichts dazu, was ich nicht gesagt habe. Keine Motivationssprüche. Bereich, auf den ich mich besonders konzentrieren will: ___ (z. B. Job, Gesundheit, Familie, alles).",
+     "wann": "Zuerst, mit etwas Zeit."
+    },
+    {
+     "titel": "3 Ziele mit Quartalsplan",
+     "text": "Leite jetzt aus meinem Rückblick oben genau 3 Ziele für 2027 ab.\n\nFür jedes Ziel:\n- Ziel in einem Satz, so konkret, dass ich im Dezember 2027 klar sagen kann: geschafft oder nicht.\n- Warum: welche Antwort oder welches Muster aus meinem Rückblick dahintersteckt.\n- Plan pro Quartal: Q1, Q2, Q3, Q4 – je ein Meilenstein.\n- Erster Schritt diese Woche (höchstens 15 Minuten).\n- Größter Stolperstein laut meinem Rückblick und wie ich ihn umgehe.\n\nDanach:\n- Eine „Hör auf damit“-Liste mit 3 Dingen, die ich 2027 weglasse, um Platz für die Ziele zu machen (aus meinen Energie-Räubern abgeleitet).\n- Prüf die 3 Ziele zusammen: Passen sie in eine normale Woche mit ___ Stunden freier Zeit? Wenn nicht, sag mir, welches Ziel ich kleiner machen soll.\n\nMaximal 3 Ziele, auch wenn ich mehr will. Keine Ziele, die nichts mit meinem Rückblick zu tun haben.",
+     "wann": "Direkt danach, im selben Chat."
+    },
+    {
+     "titel": "Check-in Ende März",
+     "text": "Check-in Ende März 2027. Hier sind meine 3 Ziele mit dem Quartalsplan: ___ (Ziele aus dem Plan einfügen)\n\nSo lief Q1 bei mir: ___ (pro Ziel 1–2 Sätze, ehrlich)\n\n1. Gib jedem Ziel eine Ampel: GRÜN (läuft), GELB (hakt), ROT (eingeschlafen) – mit einem Satz Begründung.\n2. Für GELB und ROT: Woran lag es wahrscheinlich? Stell mir dazu höchstens 2 Rückfragen, bevor du antwortest.\n3. Schlag für Q2 vor: Ziel beibehalten, kleiner machen oder bewusst streichen – mit neuem Meilenstein für Q2 und einem ersten Schritt für diese Woche.\n4. Schreib mir zum Schluss einen Satz, den ich mir für Ende Juni als nächsten Check-in in den Kalender schreibe.",
+     "wann": "Ende März 2027 (Termin jetzt im Kalender speichern)."
+    }
+   ],
+   "beispiel": "Eine Selbstständige erzählt: stolz auf den ersten großen Kunden, Sport ab März eingeschlafen, Mails am Abend rauben Energie, Projekte mit einer Kollegin geben Energie. Claude erkennt das Muster „Klappt, wenn es im Kalender steht“. Ziel 1: zweimal pro Woche laufen – Q1 feste Termine im Kalender, Q2 5-km-Strecke ohne Pause, Q3 Lauftreff ausprobieren, Q4 durchhalten im Herbst. Auf der „Hör auf damit“-Liste: Mails nach 20 Uhr beantworten. Im März-Check-in steht Ziel 2 auf Gelb und wird für Q2 kleiner gemacht.",
+   "check": [
+    "Alle 10 Fragen ehrlich und konkret beantwortet.",
+    "Jedes Ziel lässt sich im Dezember 2027 klar mit „geschafft/nicht geschafft“ beantworten.",
+    "Erster Schritt für diese Woche erledigt.",
+    "Check-in Ende März im Kalender – mit Prompt 3 in der Notiz."
+   ]
+  }
  }
 ]
