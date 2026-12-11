@@ -3936,5 +3936,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R033",
+  "type": "reel",
+  "createdAt": "2026-12-11",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 163.8,
+  "series": "Claude-Codes Teil 32",
+  "topic": "Handy-Privatsphäre-Check: App-Liste (oder Screenshot) + Handy-Modell/System eingeben → Tabelle pro App (welche Berechtigung, braucht sie die wirklich, Urteil AUS / NUR BEI NUTZUNG / UNGEFÄHRER STANDORT / LASSEN), Top 5, Menüpfade fürs eigene System, was man besser anlässt; Prompt 2 begleitet App für App, Prompt 3 prüft vor der Installation die Datenschutzangaben aus dem Store",
+  "angle": "Berechtigungen auf dem eigenen Handy (Abgrenzung zu R030 Daten im Netz/Datenhändler, R026 Speicher aufräumen). Ehrlich: Claude sieht das Handy nicht, arbeitet nur mit der Liste, Vermutungen werden markiert; umstellen macht man selbst.",
+  "hook": "Deine Apps wissen mehr über dich, als du denkst.",
+  "themaQuelle": "themen/de.md T30 (Themen-Radar 07.12.2026)",
+  "source": "Keine neuen Produktaussagen über Claude (arbeitet mit Liste/Screenshot). Systemfunktionen geprüft 11.12.2026: android.com/intl/de_de/safety/privacy (Privatsphäredashboard: Zugriffe auf Kamera, Mikrofon, Standort der letzten 24 Std.; Berechtigung jederzeit/einmalig/nie; ungefährer Standort; Berechtigungen nicht genutzter Apps werden automatisch zurückgesetzt; Abschnitt Datensicherheit bei Google Play), apple.com/de/privacy/control (App-Tracking-Transparenz seit iOS 14.5; genauer vs. ungefährer Standort; Datenschutzbericht für Apps; Datenschutzlabel im App Store), support.google.com/android/answer/12623953 (Menü Einstellungen > Apps > [App]). Apps, Urteile und Menüpfad im Video sind ausgedachte BEISPIELE (Android), als solche markiert; keine echten App-Logos.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R033/reel.mp4",
+  "fileLinkedin": "reels/R033/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt checkt deine App-Berechtigungen",
+  "caption": "Deine Apps wissen mehr über dich, als du denkst. 📱\n\nTaschenlampe mit Standort? Spiel mit Mikrofon? Irgendwann mal schnell auf „Erlauben“ getippt – und nie wieder nachgesehen.\n\n👉 Du gibst Claude nur deine App-Liste (oder einen Screenshot) und dein Handy-Modell\n👉 Claude baut eine Tabelle: welche App will was – und braucht sie das wirklich? Mit Urteil: AUS, nur bei Nutzung, ungefährer Standort oder lassen\n👉 Dazu der Menüpfad für dein System und was du besser anlässt, damit nichts kaputtgeht\n\nEhrlich: Claude sieht dein Handy nicht – es arbeitet mit deiner Liste. Umstellen machst du selbst, Schritt für Schritt.\n\nSpeicher dir das für heute Abend auf dem Sofa.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Datenschutz #Smartphone #PromptTipps #JonasNoen",
+  "captionLinkedin": "Wann hast du zuletzt nachgesehen, welche App auf deinem Handy Standort, Mikrofon oder Kontakte nutzen darf?\n\nIch habe dafür einen Prompt gebaut, der den Check strukturiert:\n1. App-Liste (oder Screenshot) und Handy-Modell samt System-Version eingeben.\n2. Claude erstellt eine Tabelle: welche Berechtigungen eine App typischerweise anfragt, ob sie die für ihren Zweck braucht, und eine Empfehlung – aus, nur bei Nutzung, ungefährer Standort oder lassen.\n3. Dazu die Menüpfade fürs eigene System und eine Liste, was man besser nicht abschaltet, damit Navi, Messenger oder Banking weiter funktionieren.\n4. Ein zweiter Prompt begleitet App für App beim Umstellen, ein dritter prüft vor der Installation die Datenschutzangaben im App Store bzw. den Abschnitt „Datensicherheit“ bei Google Play.\n\nWichtig: Claude sieht das Handy nicht und kennt nur die Liste – Vermutungen werden markiert, umstellen muss man selbst. Ergänzend lohnt der Blick in die eingebauten Übersichten (Android: Privatsphäredashboard, iPhone: Datenschutzbericht für Apps).\n\nWelche App hat dich beim letzten Check am meisten überrascht?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Handy-Privatsphäre-Check: Welche App darf was? (Guide mit 3 Prompts)",
+   "text": "Du bist mein Datenschutz-Coach fürs Handy. Hilf mir, meine App-Berechtigungen aufzuräumen – verständlich, ohne Panik und ohne dass danach etwas Wichtiges nicht mehr funktioniert.\n\nMEIN HANDY (Hersteller, Modell, System-Version, z. B. Android 15 oder iOS 18): ___\nMEINE APPS (Liste oder Screenshot der App-Liste): ___\nWOFÜR ICH UNKLARE APPS NUTZE (Stichworte reichen): ___\nWAS MIR BESONDERS WICHTIG IST (z. B. Standort, Fotos, Kontakte): ___\n\nLiefere:\n1. TABELLE – eine Zeile pro App: App | Berechtigungen, die sie typischerweise anfragt (Standort, Mikrofon, Kamera, Kontakte, Fotos, Geräte in der Nähe, Benachrichtigungen, Tracking) | Braucht sie das für ihren Zweck? | Empfehlung: AUS / NUR BEI NUTZUNG / UNGEFÄHRER STANDORT / LASSEN | Begründung in einem Satz.\n2. TOP 5: die fünf Änderungen mit der größten Wirkung, sortiert.\n3. MENÜPFADE für mein System: wo ich Berechtigungen pro App ändere, wo die Übersicht nach Berechtigung ist, wo ich Tracking und genauen Standort einstelle. Bist du dir bei einem Menünamen unsicher, sag das und nenn mir das Suchwort für die Suche in den Einstellungen.\n4. BESSER ANLASSEN: was ich nicht abschalten sollte, weil sonst eine Funktion kaputtgeht (z. B. Navi braucht Standort während der Nutzung), und was ich danach kurz testen soll.\n5. AUSMISTEN: Apps, die viel verlangen und die ich vielleicht nicht mehr brauche – mit Hinweis, ein Konto vorher in der App zu löschen.\n\nRegeln: Du siehst mein Handy nicht. Arbeite nur mit meiner Liste, markiere Vermutungen als VERMUTUNG und erfinde nichts als Tatsache. Ton: ruhig, du-Form, Fachbegriffe kurz erklären.",
+   "hinweis": "Handy-Modell mit System-Version und deine App-Liste (oder Screenshots) einfügen – Claude liefert die Tabelle mit Urteil pro App, die Top 5, Menüpfade und was du besser anlässt."
+  },
+  "guide": {
+   "titel": "Guide: Handy-Privatsphäre-Check – App-Berechtigungen in einem Abend aufräumen",
+   "ziel": "Herausfinden, welche App auf Standort, Mikrofon, Kamera oder Kontakte zugreifen darf, ohne es zu brauchen – und das gezielt abstellen, ohne dass Navi, Messenger oder Banking kaputtgehen.",
+   "schritte": [
+    {
+     "titel": "App-Liste und Handy-Daten holen.",
+     "text": "Screenshots vom App-Bildschirm machen oder die Liste unter Einstellungen › Apps abtippen. Dazu Modell und System-Version notieren (Android: Einstellungen › Über das Telefon; iPhone: Einstellungen › Allgemein › Info). Die Menünamen können je nach Hersteller etwas anders heißen."
+    },
+    {
+     "titel": "Prompt 1: Check-Tabelle.",
+     "text": "Alles einfügen. Claude zeigt pro App, welche Berechtigungen sie typischerweise will, ob sie die braucht, und gibt ein Urteil – plus Top 5, Menüpfade und eine Liste, was du besser anlässt."
+    },
+    {
+     "titel": "Prompt 2: App für App umstellen.",
+     "text": "Claude führt dich durch eine App nach der anderen, du antwortest nur mit „erledigt“, „finde ich nicht“ oder „überspringen“. Am Ende bekommst du eine Notiz, was du geändert hast."
+    },
+    {
+     "titel": "Gegenchecken mit den eingebauten Übersichten.",
+     "text": "Android: Im Privatsphäredashboard siehst du, welche Apps in den letzten 24 Stunden auf Kamera, Mikrofon und Standort zugegriffen haben. iPhone: Den „Datenschutzbericht für Apps“ aktivieren und nach ein paar Tagen ansehen, was die Apps gemacht haben. So prüfst du Claudes Vermutungen mit echten Daten."
+    },
+    {
+     "titel": "Prompt 3 vor jeder neuen App.",
+     "text": "Bevor du etwas installierst, den Datenschutz-Abschnitt aus dem Store (App Store: Datenschutzangaben, Google Play: Datensicherheit) reinkopieren. Claude übersetzt ihn und sagt dir, was du beim ersten Start ablehnen kannst."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 – Der Privatsphäre-Check",
+     "text": "Du bist mein Datenschutz-Coach fürs Handy. Hilf mir, meine App-Berechtigungen aufzuräumen – verständlich, ohne Panik und ohne dass danach etwas Wichtiges nicht mehr funktioniert.\n\nMEIN HANDY (Hersteller, Modell, System-Version, z. B. Android 15 oder iOS 18): ___\nMEINE APPS (Liste oder Screenshot der App-Liste): ___\nWOFÜR ICH UNKLARE APPS NUTZE (Stichworte reichen): ___\nWAS MIR BESONDERS WICHTIG IST (z. B. Standort, Fotos, Kontakte): ___\n\nLiefere:\n1. TABELLE – eine Zeile pro App: App | Berechtigungen, die sie typischerweise anfragt (Standort, Mikrofon, Kamera, Kontakte, Fotos, Geräte in der Nähe, Benachrichtigungen, Tracking) | Braucht sie das für ihren Zweck? | Empfehlung: AUS / NUR BEI NUTZUNG / UNGEFÄHRER STANDORT / LASSEN | Begründung in einem Satz.\n2. TOP 5: die fünf Änderungen mit der größten Wirkung, sortiert.\n3. MENÜPFADE für mein System: wo ich Berechtigungen pro App ändere, wo die Übersicht nach Berechtigung ist, wo ich Tracking und genauen Standort einstelle. Bist du dir bei einem Menünamen unsicher, sag das und nenn mir das Suchwort für die Suche in den Einstellungen.\n4. BESSER ANLASSEN: was ich nicht abschalten sollte, weil sonst eine Funktion kaputtgeht (z. B. Navi braucht Standort während der Nutzung), und was ich danach kurz testen soll.\n5. AUSMISTEN: Apps, die viel verlangen und die ich vielleicht nicht mehr brauche – mit Hinweis, ein Konto vorher in der App zu löschen.\n\nRegeln: Du siehst mein Handy nicht. Arbeite nur mit meiner Liste, markiere Vermutungen als VERMUTUNG und erfinde nichts als Tatsache. Ton: ruhig, du-Form, Fachbegriffe kurz erklären.",
+     "wann": "Einmal für alle Apps auf dem Handy – am besten am Abend mit dem Handy in der Hand."
+    },
+    {
+     "titel": "Prompt 2 – App für App umstellen",
+     "text": "Wir gehen jetzt deine Tabelle von eben gemeinsam durch – eine App nach der anderen, beginnend mit deiner TOP 5.\n\nZeig mir immer nur EINE App:\n1. Was ich öffnen soll, Schritt für Schritt für mein System (___).\n2. Was ich dort genau umstelle und warum.\n3. Was ich danach kurz teste, damit nichts Wichtiges kaputt ist.\n\nIch antworte mit „erledigt“, „finde ich nicht“ (dann hilf mir mit dem Suchwort für die Einstellungs-Suche oder ich schick dir einen Screenshot) oder „überspringen“.\n\nWenn alle Apps durch sind: Fasse in einer kurzen Notiz zusammen, was ich geändert habe und was ich bewusst gelassen habe – zum Speichern für den nächsten Check.",
+     "wann": "Direkt danach im selben Chat, wenn du die Tabelle hast."
+    },
+    {
+     "titel": "Prompt 3 – Neue App vor dem Installieren prüfen",
+     "text": "Ich überlege, diese App zu installieren: ___\n\nHier ist der Datenschutz-Abschnitt aus dem Store, einfach reinkopiert (App Store: „App-Datenschutz“ / Google Play: „Datensicherheit“): ___\n\nErklär mir in einfachen Worten:\n1. Welche Daten werden laut Angabe erfasst – und wofür?\n2. Was davon wird mit mir verknüpft oder an andere weitergegeben?\n3. Welche Berechtigungen sollte ich beim ersten Start erlauben, welche kann ich ablehnen, und was funktioniert dann nicht?\n4. Gibt es Warnsignale (z. B. Standort oder Kontakte, obwohl die App das für ihren Zweck nicht braucht)?\n5. Fazit in einem Satz: installieren, mit Einschränkungen installieren oder lieber Alternative suchen.\n\nWichtig: Das sind Angaben der Entwickler – sag mir dazu, dass du nicht prüfen kannst, ob sie stimmen.",
+     "wann": "Jedes Mal, bevor du eine neue App installierst."
+    }
+   ],
+   "beispiel": "Android-Handy mit Taschenlampe, Wetter, Puzzle-Spiel und Messenger (ausgedachtes Beispiel). Claude empfiehlt: Taschenlampe – Standort AUS (fürs Licht nicht nötig); Wetter – auf ungefähren Standort stellen; Puzzle-Spiel – Mikrofon AUS; Messenger – Kontakte LASSEN, sonst findest du deine Kontakte nicht. Menüpfad: Einstellungen › Apps › Taschenlampe › Berechtigungen › Standort › Nicht zulassen. Besser anlassen: Navi-App mit Standort „Bei Nutzung der App“.",
+   "check": [
+    "Vermutungen (VERMUTUNG) in der App oder im Dashboard selbst nachgeprüft?",
+    "Nach dem Umstellen kurz getestet: Navi, Messenger, Banking, Kamera?",
+    "Nichts abgeschaltet, was du für Notruf, die Ortung eines verlorenen Handys oder Sicherheits-Updates brauchst?",
+    "Notiz aus Prompt 2 gespeichert und in ein paar Monaten mit neuer App-Liste wiederholt?"
+   ]
+  },
+  "costUsd": 0.09,
+  "music": "assets/music/lofi-105.mp3",
+  "durationSec": 17.0,
+  "durationSecLinkedin": 14.9,
+  "sha256": "1bfca5dc118486dbdf4536dabf93b6593ec418fb82a3b92ad64bdeff2c75a3d7"
  }
 ]
