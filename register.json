@@ -4046,5 +4046,85 @@
     "scheduledAt": "2026-12-11T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R034",
+  "type": "reel",
+  "createdAt": "2026-12-12",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 33",
+  "topic": "Arzttermin-Spickzettel: chaotische Stichpunkte zu Beschwerden, Medikamente und Ziel eingeben → Rückfragen (seit wann, wie stark, was hilft) → Spickzettel für eine Handyseite (Grund in 1 Satz, Zeitleiste, 3 wichtigste Fragen, Medikamenten-Tabelle, „nicht vergessen zu erwähnen“, Einstieg für die ersten 30 Sekunden); Prompt 2 übersetzt den Arztbrief/Befund in Klartext (Begriffe-Tabelle mit Sicherheit, Zusammenfassung, To-dos, Rückfragen), Prompt 3 Beschwerde-Tagebuch bis zum Termin",
+  "angle": "Vor und nach dem Arzttermin: eigene Angaben sortieren und Fachsprache übersetzen – ausdrücklich OHNE Diagnose und ohne Behandlungstipps (Notfall-Hinweis 112). Abgrenzung zu R016 (Brief vom Amt) und R032 (Arbeitszeugnis): hier Gesundheit/Arztgespräch; zu R014 (Gespräch üben): hier Vorbereitung als Spickzettel.",
+  "hook": "Geh nie wieder unvorbereitet zum Arzt.",
+  "themaQuelle": "eigenes Thema (offene Radar-Themen passten nicht zum Tag: T27 Sonntags-Experiment, T28 Karussell, T29 erst ab 26.12.)",
+  "source": "Keine Produktaussagen über Claude (arbeitet nur mit eingegebenem Text). Keine Zahlen/Statistiken. Fachbegriffe im Beispiel: Cephalgie = Kopfschmerz, DD = Differenzialdiagnose (Allgemeinwissen Medizin-Terminologie). Notruf 112 und ärztlicher Bereitschaftsdienst 116117 (bundesweite Nummern). Spickzettel, Arztbrief und Medikamente im Video sind ausgedachte BEISPIELE, als solche markiert.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R034/reel.mp4",
+  "fileLinkedin": "reels/R034/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt bereitet deinen Arzttermin vor",
+  "caption": "Geh nie wieder unvorbereitet zum Arzt. 🩺\n\nDu sitzt drin, hast nur ein paar Minuten – und vergisst genau die Frage, wegen der du eigentlich da bist. Kennt jeder.\n\n👉 Du tippst nur deine Stichpunkte ein, egal wie chaotisch\n👉 Claude fragt nach, was fehlt, und baut dir einen Spickzettel: Zeitleiste, deine 3 wichtigsten Fragen, alle Medikamente\n👉 Danach übersetzt Claude deinen Arztbrief in Klartext – ohne Diagnose, nur Erklärung\n\nSpeicher dir das für deinen nächsten Termin. (Ersetzt keinen Arzt – im Notfall 112.)\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Arzttermin #Gesundheit #PromptTipps #JonasNoen",
+  "captionLinkedin": "Viele Arzttermine sind kurz – und hinterher fällt einem die wichtigste Frage ein. Genau dafür nutze ich Claude inzwischen vor jedem Termin.\n\nSo funktioniert es:\n1. Ich tippe meine Stichpunkte ein, so ungeordnet, wie sie sind: Beschwerden, seit wann, Medikamente, was ich mir vom Termin erhoffe.\n2. Claude stellt ein paar Rückfragen und baut daraus einen Spickzettel für eine Handyseite: Zeitleiste, meine drei wichtigsten Fragen, Medikamenten-Tabelle und einen Einstieg für die ersten 30 Sekunden.\n3. Nach dem Termin übersetzt Claude den Arztbrief in Alltagssprache – Begriff für Begriff, mit Hinweis, wo man besser in der Praxis nachfragt.\n\nWichtig: Der Prompt stellt bewusst keine Diagnose und gibt keine Behandlungstipps. Er sortiert nur, was man selbst sagt, damit das Gespräch mit Ärztin oder Arzt besser wird. Namen und Versicherungsnummer lasse ich weg.\n\nWie bereitet ihr euch auf Arzttermine vor – oder geht ihr einfach hin?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Arzttermin-Spickzettel: vorbereitet rein, Arztbrief in Klartext (Guide mit 3 Prompts)",
+   "text": "Du hilfst mir, einen Arzttermin vorzubereiten. Du stellst KEINE Diagnose und gibst keine Behandlungs- oder Medikamentenempfehlungen – du sortierst nur, was ich sage, damit ich es in der kurzen Zeit beim Arzt gut rüberbringe.\n\nTERMIN BEI (Hausarzt / Facharzt / Zahnarzt …): ___\nMEINE STICHPUNKTE (so chaotisch, wie sie sind): ___\nMEDIKAMENTE, NAHRUNGSERGÄNZUNG, ALLERGIEN (soweit ich sie weiß): ___\nWAS ICH MIR VON DEM TERMIN ERHOFFE: ___\n\nGeh so vor:\n1. Wenn etwas Wichtiges fehlt (seit wann, wie oft, wie stark von 1–10, was es besser oder schlechter macht), stell mir höchstens 5 kurze Rückfragen – eine Nachricht, nummeriert. Warte auf meine Antwort.\n2. Dann bau einen Spickzettel für EINE Handyseite:\n   - In einem Satz: Warum ich da bin.\n   - Zeitleiste: was seit wann, in meinen Worten, nichts dazuerfinden.\n   - Meine 3 wichtigsten Fragen, nach Wichtigkeit sortiert.\n   - Medikamenten-Liste als Tabelle: Name | Dosis | wie oft | seit wann (Lücken mit „?“ markieren).\n   - „Nicht vergessen zu erwähnen“: Punkte, die mir peinlich sein könnten oder die ich sonst weglasse.\n3. Schreib mir den Einstieg, den ich in den ersten 30 Sekunden sage (höchstens 3 Sätze).\n4. Wenn in meinen Stichpunkten etwas nach Notfall klingt (z. B. Brustschmerz, Atemnot, plötzliche Lähmung), sag mir als Erstes klar: nicht auf den Termin warten, 112 anrufen.",
+   "hinweis": "Stichpunkte, Medikamente und Ziel des Termins einfügen – Claude fragt kurz nach und baut dir einen Spickzettel für eine Handyseite. Keine Diagnose."
+  },
+  "guide": {
+   "titel": "Guide: Gut vorbereitet zum Arzt – und den Arztbrief danach verstehen",
+   "ziel": "In wenigen Minuten einen Spickzettel bauen, damit du im Termin nichts Wichtiges vergisst, und den Arztbrief danach Wort für Wort verstehen – ohne dass Claude Arzt spielt.",
+   "schritte": [
+    {
+     "titel": "Stichpunkte sammeln (2 Minuten).",
+     "text": "Alles aufschreiben, was dir einfällt: Beschwerden, seit wann, was hilft, Medikamente (Packungen abfotografieren hilft beim Abtippen). Name, Geburtsdatum und Versicherungsnummer brauchst du nicht – lass sie weg."
+    },
+    {
+     "titel": "Prompt 1: Spickzettel.",
+     "text": "Stichpunkte einfügen. Claude stellt höchstens 5 Rückfragen und baut dann eine Seite: Grund in einem Satz, Zeitleiste, 3 wichtigste Fragen, Medikamenten-Tabelle, „nicht vergessen“, Einstieg für die ersten 30 Sekunden. Als Screenshot aufs Handy."
+    },
+    {
+     "titel": "Bis zum Termin: Prompt 3 (optional).",
+     "text": "Wenn der Termin noch Tage weg ist, baut Claude dir ein 1-Minuten-Tagebuch. Am Ende fasst es die Einträge zusammen und aktualisiert den Spickzettel."
+    },
+    {
+     "titel": "Nach dem Termin: Prompt 2.",
+     "text": "Arztbrief oder Befund geschwärzt einfügen. Claude erklärt Begriffe und Abkürzungen, fasst zusammen, listet die To-dos und Fragen für die Praxis – und markiert, wo es unsicher ist."
+    },
+    {
+     "titel": "Grenzen kennen.",
+     "text": "Claude stellt keine Diagnose und ersetzt keine Ärztin und keinen Arzt. Bei akuten Beschwerden: 112 (Notfall) oder ärztlicher Bereitschaftsdienst 116117 – nicht erst einen Prompt schreiben."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Arzttermin-Spickzettel (Haupt-Prompt)",
+     "text": "Du hilfst mir, einen Arzttermin vorzubereiten. Du stellst KEINE Diagnose und gibst keine Behandlungs- oder Medikamentenempfehlungen – du sortierst nur, was ich sage, damit ich es in der kurzen Zeit beim Arzt gut rüberbringe.\n\nTERMIN BEI (Hausarzt / Facharzt / Zahnarzt …): ___\nMEINE STICHPUNKTE (so chaotisch, wie sie sind): ___\nMEDIKAMENTE, NAHRUNGSERGÄNZUNG, ALLERGIEN (soweit ich sie weiß): ___\nWAS ICH MIR VON DEM TERMIN ERHOFFE: ___\n\nGeh so vor:\n1. Wenn etwas Wichtiges fehlt (seit wann, wie oft, wie stark von 1–10, was es besser oder schlechter macht), stell mir höchstens 5 kurze Rückfragen – eine Nachricht, nummeriert. Warte auf meine Antwort.\n2. Dann bau einen Spickzettel für EINE Handyseite:\n   - In einem Satz: Warum ich da bin.\n   - Zeitleiste: was seit wann, in meinen Worten, nichts dazuerfinden.\n   - Meine 3 wichtigsten Fragen, nach Wichtigkeit sortiert.\n   - Medikamenten-Liste als Tabelle: Name | Dosis | wie oft | seit wann (Lücken mit „?“ markieren).\n   - „Nicht vergessen zu erwähnen“: Punkte, die mir peinlich sein könnten oder die ich sonst weglasse.\n3. Schreib mir den Einstieg, den ich in den ersten 30 Sekunden sage (höchstens 3 Sätze).\n4. Wenn in meinen Stichpunkten etwas nach Notfall klingt (z. B. Brustschmerz, Atemnot, plötzliche Lähmung), sag mir als Erstes klar: nicht auf den Termin warten, 112 anrufen.",
+     "wann": "Ein paar Tage oder Stunden vor dem Termin."
+    },
+    {
+     "titel": "Arztbrief in Klartext",
+     "text": "Hier ist mein Arztbrief / Befund (Name, Geburtsdatum und Versicherungsnummer habe ich geschwärzt): ___\n\nÜbersetz ihn mir in Klartext. Du stellst keine eigene Diagnose und bewertest die Behandlung nicht.\n1. Tabelle: Fachbegriff oder Abkürzung | was das heißt (in Alltagssprache) | wie sicher du dir bei der Übersetzung bist (sicher / wahrscheinlich / unklar – nachfragen).\n2. Zusammenfassung in 5 einfachen Sätzen: Was wurde untersucht, was wurde gefunden, was ist der nächste Schritt laut Brief.\n3. Was ich laut Brief tun soll (Termine, Kontrollen, Medikamente) als Liste mit Datum, wenn eins drinsteht.\n4. 3–5 Fragen, die ich meiner Ärztin oder meinem Arzt dazu stellen sollte.\nRegeln: Nichts dazuerfinden, was nicht im Brief steht. Keine Prognosen, keine Panik. Wenn etwas unklar ist, sag „Das bitte in der Praxis nachfragen“.",
+     "wann": "Nach dem Termin, wenn du einen Brief, Befund oder Laborzettel bekommst."
+    },
+    {
+     "titel": "Beschwerde-Tagebuch bis zum Termin",
+     "text": "Ich habe in ___ Tagen einen Arzttermin wegen ___. Bau mir ein einfaches Beschwerde-Tagebuch, das ich bis dahin jeden Abend in 1 Minute ausfülle.\n1. Gib mir eine Tabelle mit den Spalten: Datum | Beschwerde 1–10 | wann/wie lange | was vorher war (Essen, Stress, Schlaf, Sport) | Medikament genommen? | Notiz.\n2. Schlag mir höchstens 2 zusätzliche Spalten vor, die zu meinen Beschwerden passen.\n3. Wenn ich dir am Ende alle Einträge schicke: Fass sie für den Arzt in 5 Sätzen zusammen, zeig auffällige Muster als Beobachtung (nicht als Ursache) und aktualisiere meinen Spickzettel aus dem ersten Prompt.\nKeine Diagnose, keine Behandlungstipps.",
+     "wann": "Wenn bis zum Termin noch Tage vergehen und die Beschwerden schwanken."
+    }
+   ],
+   "beispiel": "Mara hat seit drei Wochen Kopfweh, vor allem morgens, schläft schlecht und nimmt ab und zu Ibuprofen. Ihre Notizen: „kopfweh seit ca 3 wo, v.a. morgens / schlafe schlecht?? stress im job / nehm manchmal ibu“. Claude fragt nach Stärke, Häufigkeit und Bildschirmzeit, dann steht der Spickzettel: Zeitleiste, die Fragen „Woher kann das kommen? Was kann ich selbst tun? Wann soll ich wiederkommen?“, Medikamenten-Tabelle mit „Dosis ?“. Nach dem Termin erklärt Prompt 2 im Brief „Cephalgie“ (Kopfschmerz) und „DD“ (Differenzialdiagnose – was es auch sein könnte). (Ausgedachtes Beispiel.)",
+   "check": [
+    "Der Spickzettel passt auf eine Handyseite und enthält nur, was du selbst gesagt hast.",
+    "Medikamente stehen mit Dosis und Häufigkeit drin – Lücken sind mit „?“ markiert.",
+    "Claude hat keine Diagnose gestellt; Unklares im Arztbrief ist als „in der Praxis nachfragen“ markiert.",
+    "Namen, Geburtsdatum und Versicherungsnummer hast du weggelassen."
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "durationSec": 18.8,
+  "durationSecLinkedin": 16.6,
+  "costUsd": 0.09,
+  "sha256": "de1dc3b1d55cfabd88ffe2d8e771a52e633d3f25d2a64fbf46b60a7dddc893ee"
  }
 ]
