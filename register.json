@@ -4051,7 +4051,7 @@
   "id": "R034",
   "type": "reel",
   "createdAt": "2026-12-12",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 33",
   "topic": "Arzttermin-Spickzettel: chaotische Stichpunkte zu Beschwerden, Medikamente und Ziel eingeben → Rückfragen (seit wann, wie stark, was hilft) → Spickzettel für eine Handyseite (Grund in 1 Satz, Zeitleiste, 3 wichtigste Fragen, Medikamenten-Tabelle, „nicht vergessen zu erwähnen“, Einstieg für die ersten 30 Sekunden); Prompt 2 übersetzt den Arztbrief/Befund in Klartext (Begriffe-Tabelle mit Sicherheit, Zusammenfassung, To-dos, Rückfragen), Prompt 3 Beschwerde-Tagebuch bis zum Termin",
@@ -4065,7 +4065,7 @@
   "fileLinkedin": "reels/R034/reel_linkedin.mp4",
   "tiktokTitle": "Dieser Prompt bereitet deinen Arzttermin vor",
   "caption": "Geh nie wieder unvorbereitet zum Arzt. 🩺\n\nDu sitzt drin, hast nur ein paar Minuten – und vergisst genau die Frage, wegen der du eigentlich da bist. Kennt jeder.\n\n👉 Du tippst nur deine Stichpunkte ein, egal wie chaotisch\n👉 Claude fragt nach, was fehlt, und baut dir einen Spickzettel: Zeitleiste, deine 3 wichtigsten Fragen, alle Medikamente\n👉 Danach übersetzt Claude deinen Arztbrief in Klartext – ohne Diagnose, nur Erklärung\n\nSpeicher dir das für deinen nächsten Termin. (Ersetzt keinen Arzt – im Notfall 112.)\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Arzttermin #Gesundheit #PromptTipps #JonasNoen",
-  "captionLinkedin": "Viele Arzttermine sind kurz – und hinterher fällt einem die wichtigste Frage ein. Genau dafür nutze ich Claude inzwischen vor jedem Termin.\n\nSo funktioniert es:\n1. Ich tippe meine Stichpunkte ein, so ungeordnet, wie sie sind: Beschwerden, seit wann, Medikamente, was ich mir vom Termin erhoffe.\n2. Claude stellt ein paar Rückfragen und baut daraus einen Spickzettel für eine Handyseite: Zeitleiste, meine drei wichtigsten Fragen, Medikamenten-Tabelle und einen Einstieg für die ersten 30 Sekunden.\n3. Nach dem Termin übersetzt Claude den Arztbrief in Alltagssprache – Begriff für Begriff, mit Hinweis, wo man besser in der Praxis nachfragt.\n\nWichtig: Der Prompt stellt bewusst keine Diagnose und gibt keine Behandlungstipps. Er sortiert nur, was man selbst sagt, damit das Gespräch mit Ärztin oder Arzt besser wird. Namen und Versicherungsnummer lasse ich weg.\n\nWie bereitet ihr euch auf Arzttermine vor – oder geht ihr einfach hin?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "captionLinkedin": "Viele Arzttermine sind kurz – und hinterher fällt einem die wichtigste Frage ein. Genau dafür ist dieser Claude-Prompt gebaut.\n\nSo funktioniert es:\n1. Du tippst deine Stichpunkte ein, so ungeordnet, wie sie sind: Beschwerden, seit wann, Medikamente, was du dir vom Termin erhoffst.\n2. Claude stellt ein paar Rückfragen und baut daraus einen Spickzettel für eine Handyseite: Zeitleiste, deine drei wichtigsten Fragen, Medikamenten-Tabelle und einen Einstieg für die ersten 30 Sekunden.\n3. Nach dem Termin übersetzt Claude den Arztbrief in Alltagssprache – Begriff für Begriff, mit Hinweis, wo man besser in der Praxis nachfragt.\n\nWichtig: Der Prompt stellt bewusst keine Diagnose und gibt keine Behandlungstipps. Er sortiert nur, was man selbst sagt, damit das Gespräch mit Ärztin oder Arzt besser wird. Namen und Versicherungsnummer lässt man einfach weg.\n\nWie bereitet ihr euch auf Arzttermine vor – oder geht ihr einfach hin?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
   "vorlage": {
    "titel": "Arzttermin-Spickzettel: vorbereitet rein, Arztbrief in Klartext (Guide mit 3 Prompts)",
    "text": "Du hilfst mir, einen Arzttermin vorzubereiten. Du stellst KEINE Diagnose und gibst keine Behandlungs- oder Medikamentenempfehlungen – du sortierst nur, was ich sage, damit ich es in der kurzen Zeit beim Arzt gut rüberbringe.\n\nTERMIN BEI (Hausarzt / Facharzt / Zahnarzt …): ___\nMEINE STICHPUNKTE (so chaotisch, wie sie sind): ___\nMEDIKAMENTE, NAHRUNGSERGÄNZUNG, ALLERGIEN (soweit ich sie weiß): ___\nWAS ICH MIR VON DEM TERMIN ERHOFFE: ___\n\nGeh so vor:\n1. Wenn etwas Wichtiges fehlt (seit wann, wie oft, wie stark von 1–10, was es besser oder schlechter macht), stell mir höchstens 5 kurze Rückfragen – eine Nachricht, nummeriert. Warte auf meine Antwort.\n2. Dann bau einen Spickzettel für EINE Handyseite:\n   - In einem Satz: Warum ich da bin.\n   - Zeitleiste: was seit wann, in meinen Worten, nichts dazuerfinden.\n   - Meine 3 wichtigsten Fragen, nach Wichtigkeit sortiert.\n   - Medikamenten-Liste als Tabelle: Name | Dosis | wie oft | seit wann (Lücken mit „?“ markieren).\n   - „Nicht vergessen zu erwähnen“: Punkte, die mir peinlich sein könnten oder die ich sonst weglasse.\n3. Schreib mir den Einstieg, den ich in den ersten 30 Sekunden sage (höchstens 3 Sätze).\n4. Wenn in meinen Stichpunkten etwas nach Notfall klingt (z. B. Brustschmerz, Atemnot, plötzliche Lähmung), sag mir als Erstes klar: nicht auf den Termin warten, 112 anrufen.",
@@ -4125,6 +4125,35 @@
   "durationSec": 18.8,
   "durationSecLinkedin": 16.6,
   "costUsd": 0.09,
-  "sha256": "de1dc3b1d55cfabd88ffe2d8e771a52e633d3f25d2a64fbf46b60a7dddc893ee"
+  "sha256": "de1dc3b1d55cfabd88ffe2d8e771a52e633d3f25d2a64fbf46b60a7dddc893ee",
+  "plannedFor": "2026-12-12T18:30:00+01:00",
+  "mediaCommit": "3242751d4c7f2a11b9e0153f8ca5c6dfa631c341",
+  "metricool": {
+   "postId": 465398146,
+   "uuid": "5712155443647627960",
+   "publishAt": "2026-12-12T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 465398146,
+    "scheduledAt": "2026-12-12T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 465398146,
+    "scheduledAt": "2026-12-12T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 465398274,
+    "uuid": "-2792817489591384217",
+    "scheduledAt": "2026-12-12T18:30:00+01:00"
+   }
+  }
  }
 ]
