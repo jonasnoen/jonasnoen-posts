@@ -4155,5 +4155,87 @@
     "scheduledAt": "2026-12-12T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R035",
+  "type": "reel",
+  "createdAt": "2026-12-13",
+  "status": "sending",
+  "format": "experiment",
+  "style": "one-take",
+  "series": "Claude-Codes Teil 34",
+  "topic": "Aufgaben-Audit „Was kann Claude mir abnehmen?“: Claude interviewt dich zu deiner typischen Woche (wiederkehrend, Dauer, Nerv-Faktor, Risiko) → sortiert jede Aufgabe in „Claude macht den Entwurf / Claude hilft / bleibt bei dir“ mit Begründung → Top 3 zum Starten mit fertigem Start-Prompt; Prompt 2 macht daraus eine feste Projekt-Anweisung, Prompt 3 Wochen-Check nach 7 Tagen",
+  "angle": "Entscheiden, WAS man abgibt (statt Tools aufzählen oder einen Skill zu bauen). Abgrenzung zu R028 (Skill bauen), R020 (persönliches Profil) und R007 (Meeting-Notizen). Stil-Experiment one-take: eine einzige durchgehende Kamerafahrt über ein Karopapier-Board ohne Schnitte und ohne Abblenden – sechs Stationen entlang einer gestrichelten Route, Schwenk mit leichtem Zoom-Dip und Neigung zwischen den Stationen, Sucher-Ecken + durchlaufender ONE-TAKE-Zeitcode; am Schluss fährt die Kamera zurück und zeigt die ganze Route, Folgen-Karte, Memoji winkt. Ergebnis (fertige 3-Spalten-Woche) ab ca. 3,5 s.",
+  "hook": "Alle reden von KI-Mitarbeitern. Mach zuerst diesen Prompt.",
+  "themaQuelle": "themen/de.md T27 (Themen-Radar 07.12.2026, als Sonntags-Experiment one-take vorgeschlagen)",
+  "source": "Claude-Hilfe „How can I create and manage projects?“ (support.claude.com/en/articles/9519177, geprüft 13.12.2026): Projekte haben „Set project instructions“; Claude nutzt diese Anweisungen für alle Chats im Projekt; Projekte gibt es auch im kostenlosen Plan (max. 5). Beispiel-Woche im Video ist ausgedacht und als „Beispiel“ gekennzeichnet. Keine Zeitersparnis, Zahlen oder Tests behauptet.",
+  "voice": "ElevenLabs „Jonas Noen“ (74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "keine (Stil-Experiment ohne Gesicht; Memoji groß im Hook, Mund folgt der Lautstärke; winkt im Outro)",
+  "file": "reels/R035/reel.mp4",
+  "fileLinkedin": "reels/R035/reel_linkedin.mp4",
+  "tiktokTitle": "Bevor du KI-Mitarbeiter einstellst: dieser Prompt",
+  "caption": "Alle reden von KI-Mitarbeitern. Aber welchen Job gibst du eigentlich ab? 🎬\n\nDie meisten starten mit dem Tool – richtig wäre: mit deiner Woche.\n\n👉 Claude interviewt dich: Was kommt jede Woche wieder, wie lange dauert es, was nervt dich?\n👉 Dann sortiert es alles in 3 Spalten: „Claude macht den Entwurf“, „Claude hilft“, „bleibt bei dir“ – mit Begründung\n👉 Du bekommst deine Top 3 zum Starten, jeweils mit fertigem Start-Prompt\n\nIm Guide: 3 Prompts – Aufgaben-Audit, feste Projekt-Anweisung, Wochen-Check nach 7 Tagen. Speicher dir das, bevor du das nächste KI-Tool installierst.\n\nPS: Das ganze Video ist ein One-Take – kein einziger Schnitt. 👀\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Produktivität #PromptTipps #KIMitarbeiter #JonasNoen",
+  "captionLinkedin": "„KI-Mitarbeiter“ ist gerade überall. Die Frage davor stellt kaum jemand: Welche meiner Aufgaben lassen sich überhaupt sinnvoll abgeben?\n\nIch lasse Claude das mit einem Aufgaben-Audit klären:\n1. Claude stellt mir Fragen zu meiner typischen Woche: Was wiederholt sich, wie lange dauert es, was nervt, wo wären Fehler teuer, was ist vertraulich?\n2. Jede Aufgabe landet in einer von drei Spalten: Claude macht den Entwurf, Claude hilft, bleibt bei mir – jeweils mit Begründung.\n3. Für die drei besten Kandidaten gibt es direkt einen Start-Prompt.\n4. Was funktioniert, wird eine feste Projekt-Anweisung; nach einer Woche folgt ein ehrlicher Check.\n\nWichtig ist mir die dritte Spalte: Gespräche, Entscheidungen und Verantwortung bleiben bewusst beim Menschen.\n\nWelche wiederkehrende Aufgabe würdet ihr als Erstes abgeben – und welche auf keinen Fall?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Aufgaben-Audit: Was kann Claude mir abnehmen? (Guide mit 3 Prompts)",
+   "text": "Du bist mein ehrlicher Arbeits-Coach. Finde mit mir heraus, welche meiner wiederkehrenden Aufgaben du mir wirklich abnehmen kannst – und welche besser bei mir bleiben.\n\nMEIN JOB / MEINE ROLLE: ___\nWAS ICH KI SCHON NUTZE (oder „noch gar nicht“): ___\n\nGeh so vor:\n1. INTERVIEW: Stell mir nacheinander 8 kurze Fragen zu meiner typischen Woche – immer nur 2 Fragen auf einmal, warte auf meine Antwort. Frag nach: was jede Woche wiederkommt, wie lange es ungefähr dauert, was mich nervt, wo Fehler teuer wären, was vertraulich ist und wofür ich Fingerspitzengefühl brauche.\n2. LISTE: Mach daraus eine Liste aller Aufgaben, die ich genannt habe.\n3. SORTIEREN: Ordne jede Aufgabe einer Spalte zu:\n   - CLAUDE MACHT DEN ENTWURF (ich prüfe nur noch)\n   - CLAUDE HILFT (ich mache es, Claude unterstützt bei Teilen)\n   - BLEIBT BEI DIR (Beziehung, Entscheidung, Verantwortung oder vertrauliche Daten)\n   Begründe jede Zuordnung in einem Satz.\n4. TOP 3: Wähle 3 Aufgaben zum Starten – die mit dem meisten Nerv-Faktor und dem geringsten Risiko.\n5. START-PROMPTS: Schreib für jede der Top 3 einen fertigen Prompt zum Kopieren, mit Lücken ___ für das, was ich jedes Mal einfügen muss.\n\nAusgabe:\n- Tabelle: Aufgabe | Spalte | Warum | Was ich selbst prüfen muss\n- Darunter: Top 3 mit je einem Start-Prompt\nRegeln: Versprich keine Zeitersparnis in Minuten oder Prozent. Wenn du etwas nicht einschätzen kannst, frag nach statt zu raten. Weise mich bei vertraulichen Daten darauf hin, was ich vorher anonymisieren sollte.",
+   "hinweis": "Job und bisherige KI-Nutzung eintragen, abschicken und Claudes Fragen ehrlich beantworten – am Ende hast du deine Woche in drei Spalten und drei fertige Start-Prompts."
+  },
+  "guide": {
+   "titel": "Guide: Das Aufgaben-Audit – herausfinden, welchen Job du an Claude abgibst",
+   "ziel": "Deine wiederkehrenden Aufgaben ehrlich sortieren, mit den drei besten Kandidaten starten und daraus eine feste Routine machen – ohne Tool-Chaos und ohne leere Versprechen.",
+   "schritte": [
+    {
+     "titel": "Woche im Kopf durchgehen.",
+     "text": "Nimm dir 10 Minuten und denk an eine normale Arbeitswoche: Mails, Protokolle, Updates, Angebote, Recherchen, Planung. Du musst nichts vorbereiten – Claude fragt nach. Hilfreich: Kalender oder To-do-Liste der letzten Woche offen haben."
+    },
+    {
+     "titel": "Prompt 1: Aufgaben-Audit.",
+     "text": "Job eintragen, abschicken, Claudes Fragen beantworten (immer zwei auf einmal). Du bekommst eine Tabelle mit drei Spalten – „Claude macht den Entwurf“, „Claude hilft“, „bleibt bei dir“ – plus Top 3 mit fertigen Start-Prompts."
+    },
+    {
+     "titel": "Eine Woche mit den Top 3 testen.",
+     "text": "Nutze die Start-Prompts bei der echten Aufgabe. Prüf jedes Ergebnis selbst, bevor es rausgeht, und notier dir kurz, was du nacharbeiten musstest. Vertrauliche Daten vorher anonymisieren."
+    },
+    {
+     "titel": "Prompt 2: Feste Projekt-Anweisung.",
+     "text": "Für die Aufgabe, die am besten lief, schreibt Claude eine feste Anweisung. Die speicherst du in einem Claude-Projekt unter „Projektanweisungen“ – Claude nutzt sie dann in allen Chats dieses Projekts. Projekte gibt es laut Claude-Hilfe auch im kostenlosen Plan (bis zu 5)."
+    },
+    {
+     "titel": "Prompt 3: Wochen-Check.",
+     "text": "Nach 7 Tagen gibst du ein, wie es lief. Claude sortiert: hat geholfen, anpassen, lieber selbst – und schreibt die Änderungen für die Projekt-Anweisung gleich mit."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Aufgaben-Audit (Haupt-Prompt)",
+     "wann": "Einmal am Anfang – oder wenn sich dein Job verändert hat.",
+     "text": "Du bist mein ehrlicher Arbeits-Coach. Finde mit mir heraus, welche meiner wiederkehrenden Aufgaben du mir wirklich abnehmen kannst – und welche besser bei mir bleiben.\n\nMEIN JOB / MEINE ROLLE: ___\nWAS ICH KI SCHON NUTZE (oder „noch gar nicht“): ___\n\nGeh so vor:\n1. INTERVIEW: Stell mir nacheinander 8 kurze Fragen zu meiner typischen Woche – immer nur 2 Fragen auf einmal, warte auf meine Antwort. Frag nach: was jede Woche wiederkommt, wie lange es ungefähr dauert, was mich nervt, wo Fehler teuer wären, was vertraulich ist und wofür ich Fingerspitzengefühl brauche.\n2. LISTE: Mach daraus eine Liste aller Aufgaben, die ich genannt habe.\n3. SORTIEREN: Ordne jede Aufgabe einer Spalte zu:\n   - CLAUDE MACHT DEN ENTWURF (ich prüfe nur noch)\n   - CLAUDE HILFT (ich mache es, Claude unterstützt bei Teilen)\n   - BLEIBT BEI DIR (Beziehung, Entscheidung, Verantwortung oder vertrauliche Daten)\n   Begründe jede Zuordnung in einem Satz.\n4. TOP 3: Wähle 3 Aufgaben zum Starten – die mit dem meisten Nerv-Faktor und dem geringsten Risiko.\n5. START-PROMPTS: Schreib für jede der Top 3 einen fertigen Prompt zum Kopieren, mit Lücken ___ für das, was ich jedes Mal einfügen muss.\n\nAusgabe:\n- Tabelle: Aufgabe | Spalte | Warum | Was ich selbst prüfen muss\n- Darunter: Top 3 mit je einem Start-Prompt\nRegeln: Versprich keine Zeitersparnis in Minuten oder Prozent. Wenn du etwas nicht einschätzen kannst, frag nach statt zu raten. Weise mich bei vertraulichen Daten darauf hin, was ich vorher anonymisieren sollte."
+    },
+    {
+     "titel": "Prompt 2 · Feste Projekt-Anweisung",
+     "wann": "Sobald eine Aufgabe aus den Top 3 gut funktioniert hat.",
+     "text": "Ich will die Aufgabe „___“ ab jetzt jede Woche mit dir erledigen. Schreib mir dafür eine feste Anweisung, die ich in einem Claude-Projekt unter „Projektanweisungen“ speichere.\n\nSo läuft die Aufgabe heute: ___\nWas ich jedes Mal einfüge (z. B. Notizen, Stichpunkte, Mail-Verlauf): ___\nWie das Ergebnis aussehen soll (Länge, Aufbau, Ton): ___\nEin Beispiel, das mir gefallen hat (optional): ___\n\nDie Anweisung soll enthalten:\n1. Ziel der Aufgabe in einem Satz.\n2. Feste Schritte, die du jedes Mal gehst.\n3. Das Ausgabeformat (Überschriften, Reihenfolge, Länge).\n4. Ton und No-Gos (Wörter, Floskeln, Dinge, die nie rein dürfen).\n5. Die Regel: Wenn etwas fehlt oder unklar ist, stellst du zuerst bis zu 3 Rückfragen, bevor du schreibst.\n6. Eine Checkliste mit 3 Punkten, die ich vor dem Abschicken prüfe.\nGib mir die Anweisung als einen Block zum Kopieren, höchstens 250 Wörter."
+    },
+    {
+     "titel": "Prompt 3 · Wochen-Check nach 7 Tagen",
+     "wann": "Eine Woche nach dem Start – danach gern einmal im Monat.",
+     "text": "Wir haben vor einer Woche diese Aufgaben an dich abgegeben: ___\nSo lief es (pro Aufgabe ein, zwei Sätze – was gut war, was ich nacharbeiten musste): ___\n\nMach einen ehrlichen Wochen-Check:\n1. Tabelle: Aufgabe | hat geholfen / anpassen / lieber selbst | Grund | was ich nacharbeiten musste\n2. Für jede Aufgabe mit „anpassen“: die konkrete Änderung an der Projekt-Anweisung (als Text zum Ersetzen).\n3. Für „lieber selbst“: kurz, warum – und ob ein kleinerer Teil davon trotzdem abgegeben werden kann.\n4. Ein Vorschlag für die nächste Aufgabe aus der Spalte „Claude hilft“, die wir als Nächstes testen.\nKeine Schönfärberei: Wenn es mehr Arbeit gemacht hat als vorher, sag es."
+    }
+   ],
+   "beispiel": "Beispiel (ausgedacht): Lena ist Projektleiterin. Im Audit landen „Wochen-Update ans Team“, „Protokoll aus Notizen“ und „Angebot vorformulieren“ in „Claude macht den Entwurf“, „Präsentation gliedern“ und „Rechnung gegenchecken“ in „Claude hilft“, „Gespräch mit Kunden“ und „Budget entscheiden“ bleiben bei ihr. Top 1 sind die Protokolle, weil sie am meisten nerven und wenig Risiko haben. Mit Prompt 2 entsteht das Projekt „Protokolle“ (sachlich, kurz, Beschlüsse · To-dos · offen, bei Lücken erst nachfragen). Im Wochen-Check: Protokolle haben geholfen, das Wochen-Update braucht einen anderen Ton, Angebote schreibt sie lieber selbst.",
+   "check": [
+    "Jede Aufgabe hat eine Spalte UND eine Begründung – nicht nur ein Bauchgefühl.",
+    "Bei vertraulichen Daten (Kunden, Gehälter, Gesundheit) steht dabei, was du vorher anonymisierst.",
+    "Ergebnisse aus Spalte 1 prüfst du trotzdem selbst, bevor sie rausgehen.",
+    "Nach 7 Tagen machst du den Wochen-Check, statt einfach weiterzumachen."
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3",
+  "sha256": "990470fba5508205b5017ee594f7a511d930a7170d58d0f2f30b87f58764c416",
+  "durationSec": 31.2,
+  "durationSecLinkedin": 29.0,
+  "costUsd": 0.05,
+  "plannedFor": "2026-12-13T18:30:00+01:00"
  }
 ]
