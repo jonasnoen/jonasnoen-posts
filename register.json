@@ -4266,5 +4266,86 @@
     "file": "reels/R035/reel_linkedin.mp4"
    }
   }
+ },
+ {
+  "id": "R036",
+  "type": "reel",
+  "createdAt": "2026-12-14",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 2.4,
+  "series": "Claude-Codes Teil 35",
+  "topic": "Festessen-Regieplan: Menü, Gäste, Essenszeit und Küche (Öfen, Kochfelder, Kühlschrank) eingeben → Vortag-Liste + Ablaufplan für den Festtag rückwärts ab Essenszeit (Uhrzeit, Gerät, Dauer, Puffer), Ofen-Check mit markierten Konflikten, Einkaufsliste nach Abteilung, 3 Stolperfallen; Prompt 2 Einkauf in zwei Runden mit Vorrats-Check und Ersatz, Prompt 3 Küchen-Begleiter am Festtag, der bei Verspätung neu rechnet",
+  "angle": "Zeitplanung eines einzelnen Festessens (rückwärts ab Uhrzeit, Ofen-Konflikte). Abgrenzung zu K003 (Wochen-Essensplan + Einkaufsliste), K004 (Geschenke) und R023 (Familienfest-Konter). Ergebnis (fertiger Regieplan als Tabelle) ab ca. 2,6 s.",
+  "hook": "Dieser Prompt plant dein Weihnachtsessen rückwärts.",
+  "themaQuelle": "eigenes Thema (themen/de.md: offene Themen passen nicht – T28 ist Karussell, T29 erst ab 26.12.)",
+  "source": "Keine Produktaussagen über Claude außer normalem Chat. Uhrzeiten, Menü und Ofen-Check im Video sind ausgedachte BEISPIELE (als „Beispiel“ markiert); keine Garzeiten als Fakten behauptet – der Prompt nimmt sie aus den eigenen Rezepten und markiert Schätzungen. Keine Zahlen, Tests oder Zeitersparnis behauptet.",
+  "voice": "ElevenLabs „Jonas Noen“ (74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15 (Wort-Zeiten aus der ElevenLabs-Ausrichtung der Generierung, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R036/reel.mp4",
+  "fileLinkedin": "reels/R036/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt plant dein Weihnachtsessen rückwärts",
+  "caption": "Dieser Prompt plant dein Weihnachtsessen rückwärts. 🎄\n\nKennst du das? 17:30, der Braten braucht noch, die Klöße kochen schon, der Ofen ist voll – und alle sitzen am Tisch.\n\n👉 Du gibst Claude nur Menü, Gäste, Essenszeit und deine Küche (wie viele Öfen, Platz im Kühlschrank)\n👉 Claude rechnet rückwärts ab der Essenszeit: was am Vortag geht, was wann in den Ofen muss, mit Puffer\n👉 Dazu ein Ofen-Check, der Staus markiert, und die Einkaufsliste nach Abteilung\n\nEhrlich: Garzeiten nimmt Claude aus deinen Rezepten – was es schätzt, wird markiert, damit du es prüfen kannst.\n\nSpeicher dir das jetzt, bevor die Feiertage kommen.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachtsessen #Kochen #PromptTipps #JonasNoen",
+  "captionLinkedin": "Das Weihnachtsessen ist ein kleines Projektmanagement: ein Ofen, drei Gänge, sechs Gäste und eine feste Uhrzeit.\n\nIch plane so etwas inzwischen mit einem Prompt, der rückwärts rechnet:\n1. Menü, Gäste (inkl. Allergien), Essenszeit und die eigene Küche eingeben – Anzahl Öfen, Kochfelder, Platz im Kühlschrank, Helfer.\n2. Claude erstellt eine Vortag-Liste und einen Ablaufplan für den Festtag als Tabelle: Uhrzeit, Schritt, Gerät, Dauer – rückwärts ab der Essenszeit, mit Puffer.\n3. Ein Ofen-Check zeigt, wann zwei Dinge gleichzeitig mit unterschiedlicher Temperatur in den Ofen müssten, und schlägt eine Lösung vor.\n4. Dazu kommt eine Einkaufsliste nach Abteilung. Ein zweiter Prompt teilt den Einkauf in „haltbar früh“ und „frisch kurz vorher“, ein dritter begleitet am Festtag und rechnet neu, wenn etwas länger dauert.\n\nWichtig: Garzeiten kommen aus den eigenen Rezepten. Was Claude schätzt, wird markiert – bei Fleisch zählt am Ende die Kerntemperatur, nicht die Uhr.\n\nWie plant ihr große Essen – mit Zettel, im Kopf oder gar nicht?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇\n\n#Claude #KI #Produktivität #Planung #JonasNoen",
+  "vorlage": {
+   "titel": "Festessen-Regieplan: Weihnachtsessen rückwärts planen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Küchen-Regisseur für ein Festessen. Plane mein Essen RÜCKWÄRTS ab der Essenszeit, damit am Ende alles gleichzeitig fertig ist und ich nicht in Panik gerate.\n\nMENÜ (Vorspeise, Hauptgang mit Beilagen, Nachtisch): ___\nREZEPTE / GARZEITEN, die ich schon habe (einfügen oder „keine“): ___\nGÄSTE (Anzahl, Kinder, vegetarisch/vegan, Allergien): ___\nESSENSZEIT (Tag + Uhrzeit): ___\nMEINE KÜCHE (Anzahl Öfen, Kochfelder, Mikrowelle, Platz im Kühlschrank, Helfer): ___\nWAS ICH SCHON AM VORTAG MACHEN KANN (Zeitfenster): ___\n\nLiefere:\n1. VORTAG-LISTE: Was sich sinnvoll vorher erledigen lässt (vorkochen, schneiden, kalt stellen, Tisch decken), mit Dauer.\n2. REGIEPLAN FESTTAG als Tabelle: Uhrzeit | Was | Gerät (Ofen/Herd/Kühlschrank) | Dauer | Hinweis. Rückwärts gerechnet ab der Essenszeit, mit 15 Minuten Puffer vor dem Servieren.\n3. OFEN-CHECK: Zeige, wann Ofen und Kochfelder belegt sind. Wenn zwei Dinge gleichzeitig mit verschiedenen Temperaturen rein müssten, markiere das als KONFLIKT und schlag eine Lösung vor (vorziehen, warmhalten, anderes Gerät).\n4. EINKAUFSLISTE für die Gästezahl, sortiert nach Abteilung (Obst/Gemüse, Fleisch/Fisch, Kühlregal, Vorrat, Getränke). Markiere, was frisch am Festtag oder Vortag gekauft werden sollte.\n5. DREI STOLPERFALLEN in meinem Plan (z. B. etwas muss stundenlang auftauen oder kühlen).\n\nRegeln: Garzeiten und Temperaturen nimm aus meinen Rezepten. Wo ich keine angebe, schätze sie und markiere sie mit „(geschätzt – im Rezept prüfen)“. Wenn dir etwas fehlt, frag zuerst nach, höchstens 3 Fragen.",
+   "hinweis": "Menü, Gäste, Essenszeit und deine Küche einfügen – Claude plant rückwärts, zeigt Ofen-Konflikte und schreibt die Einkaufsliste."
+  },
+  "guide": {
+   "titel": "Guide: Festessen-Regieplan – das Weihnachtsessen rückwärts planen, damit alles gleichzeitig fertig ist",
+   "ziel": "Aus Menü, Gästen und Essenszeit einen Zeitplan rückwärts bauen: was am Vortag geht, was wann in Ofen und Topf muss, wo sich der Ofen staut – plus Einkaufsliste und ein Begleiter für den Festtag.",
+   "schritte": [
+    {
+     "titel": "Eckdaten sammeln.",
+     "text": "Menü, Gäste (inkl. Allergien, vegetarisch), Essenszeit und deine Küche aufschreiben: wie viele Öfen, Kochfelder, Platz im Kühlschrank, ob dir jemand hilft. Rezepte mit Garzeiten, die du schon hast, gleich mit einfügen – dann rechnet Claude mit echten Zeiten statt mit Schätzungen."
+    },
+    {
+     "titel": "Prompt 1: Regieplan rückwärts.",
+     "text": "Alles einfügen. Du bekommst eine Vortag-Liste, eine Tabelle für den Festtag mit Uhrzeit, Gerät und Dauer, einen Ofen-Check mit markierten Konflikten, die Einkaufsliste nach Abteilung und drei Stolperfallen. Geschätzte Garzeiten sind markiert – die gleichst du mit deinem Rezept ab."
+    },
+    {
+     "titel": "Prompt 2: Einkauf in zwei Runden.",
+     "text": "Im selben Chat weiter: Claude teilt den Einkauf in haltbar (früh) und frisch (kurz vorher), mit Mengen, Vorrats-Check zum Abhaken und Ersatz, falls etwas ausverkauft ist."
+    },
+    {
+     "titel": "Plan einmal laut durchgehen.",
+     "text": "Am Vortag den Festtag-Plan einmal durchlesen: Passt alles in den Kühlschrank? Ist der Bräter groß genug? Hat jemand Zeit für den Salat? Änderungen einfach in den Chat schreiben, Claude passt den Plan an."
+    },
+    {
+     "titel": "Prompt 3: Begleiter am Festtag.",
+     "text": "Am Festtag den Chat offen lassen und kurz schreiben, wie spät es ist. Claude sagt dir die nächsten Schritte – und rechnet neu, wenn etwas länger dauert."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 – Festessen-Regieplan (rückwärts ab Essenszeit)",
+     "text": "Du bist mein Küchen-Regisseur für ein Festessen. Plane mein Essen RÜCKWÄRTS ab der Essenszeit, damit am Ende alles gleichzeitig fertig ist und ich nicht in Panik gerate.\n\nMENÜ (Vorspeise, Hauptgang mit Beilagen, Nachtisch): ___\nREZEPTE / GARZEITEN, die ich schon habe (einfügen oder „keine“): ___\nGÄSTE (Anzahl, Kinder, vegetarisch/vegan, Allergien): ___\nESSENSZEIT (Tag + Uhrzeit): ___\nMEINE KÜCHE (Anzahl Öfen, Kochfelder, Mikrowelle, Platz im Kühlschrank, Helfer): ___\nWAS ICH SCHON AM VORTAG MACHEN KANN (Zeitfenster): ___\n\nLiefere:\n1. VORTAG-LISTE: Was sich sinnvoll vorher erledigen lässt (vorkochen, schneiden, kalt stellen, Tisch decken), mit Dauer.\n2. REGIEPLAN FESTTAG als Tabelle: Uhrzeit | Was | Gerät (Ofen/Herd/Kühlschrank) | Dauer | Hinweis. Rückwärts gerechnet ab der Essenszeit, mit 15 Minuten Puffer vor dem Servieren.\n3. OFEN-CHECK: Zeige, wann Ofen und Kochfelder belegt sind. Wenn zwei Dinge gleichzeitig mit verschiedenen Temperaturen rein müssten, markiere das als KONFLIKT und schlag eine Lösung vor (vorziehen, warmhalten, anderes Gerät).\n4. EINKAUFSLISTE für die Gästezahl, sortiert nach Abteilung (Obst/Gemüse, Fleisch/Fisch, Kühlregal, Vorrat, Getränke). Markiere, was frisch am Festtag oder Vortag gekauft werden sollte.\n5. DREI STOLPERFALLEN in meinem Plan (z. B. etwas muss stundenlang auftauen oder kühlen).\n\nRegeln: Garzeiten und Temperaturen nimm aus meinen Rezepten. Wo ich keine angebe, schätze sie und markiere sie mit „(geschätzt – im Rezept prüfen)“. Wenn dir etwas fehlt, frag zuerst nach, höchstens 3 Fragen.",
+     "wann": "Ein paar Tage vorher, sobald Menü und Gästezahl feststehen."
+    },
+    {
+     "titel": "Prompt 2 – Einkauf in zwei Runden",
+     "text": "Hier ist mein Regieplan von eben. Mach daraus meinen EINKAUF in zwei Runden:\n1. RUNDE 1 (bis ___, haltbare Sachen + alles für den Vortag) und RUNDE 2 (frische Sachen, am ___).\n2. Pro Runde eine Liste nach Abteilung mit Mengen für ___ Personen. Mengen, die du schätzt, markierst du mit „(geschätzt)“.\n3. VORRATS-CHECK: Liste mit Dingen, die man oft schon zu Hause hat (Gewürze, Mehl, Butter, Alufolie, Küchengarn, Fleischthermometer) – ich hake ab, was da ist.\n4. PLAN B: Für die 3 wichtigsten Zutaten je ein Ersatz, falls der Laden sie nicht mehr hat.\nGib die Listen so aus, dass ich sie direkt in meine Notizen-App kopieren kann (Kästchen „☐“ vor jedem Punkt).",
+     "wann": "Direkt danach im selben Chat."
+    },
+    {
+     "titel": "Prompt 3 – Küchen-Begleiter am Festtag",
+     "text": "Sei heute mein Küchen-Begleiter. Mein Regieplan steht oben im Chat. Ich schreibe dir, wie spät es ist und was gerade passiert.\n- Sag mir immer nur die nächsten 1–3 Schritte mit Uhrzeit, kurz und klar.\n- Wenn ich schreibe „Verspätung ___ Minuten“ oder „___ ist schiefgegangen“, rechne den Rest des Plans neu und sag mir, was ich weglassen, vereinfachen oder warmhalten kann, damit das Essen trotzdem zusammen fertig ist.\n- Erinnere mich 10 Minuten vorher an Dinge, die man leicht vergisst (Ofen vorheizen, Teller anwärmen, Nachtisch aus dem Kühlschrank).\n- Bei Fleisch nenn mir die Kerntemperatur aus meinem Rezept zum Prüfen mit dem Thermometer, statt nur nach Zeit zu gehen.\nStart: Es ist ___ Uhr.",
+     "wann": "Am Festtag, morgens im selben Chat starten."
+    }
+   ],
+   "beispiel": "6 Gäste (1× ohne Fleisch), Essen am 1. Feiertag um 18:00, ein Ofen. Menü: Feldsalat mit Brötchen, Gänsekeulen mit Rotkohl und Klößen, Mousse au Chocolat. Claude legt Rotkohl und Mousse auf den Vortag, plant die Keulen nach deinem Rezept zurückgerechnet ab 18:00 in den Ofen, das Klößwasser für kurz vor dem Essen und markiert einen Ofen-Konflikt: Die Brötchen brauchen eine andere Temperatur – Lösung: Keulen kurz abgedeckt ruhen lassen und in der Zeit die Brötchen aufbacken. Für den Gast ohne Fleisch schlägt Claude eine Beilage vor, die ohnehin im Ofen mitläuft. (Ausgedachtes Beispiel – die Uhrzeiten hängen von deinen Rezepten ab.)",
+   "check": [
+    "Geschätzte Garzeiten mit deinem Rezept oder der Packung abgleichen – Claude markiert sie mit „(geschätzt)“.",
+    "Bei Fleisch nach Kerntemperatur gehen (Thermometer), nicht nur nach Uhrzeit.",
+    "Kühlschrank-Platz für alles, was am Vortag vorbereitet wird, vorher prüfen.",
+    "15 Minuten Puffer vor dem Servieren einplanen – der ist im Prompt schon drin."
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "costUsd": 0.09,
+  "sha256": "e0d455259aafc4d1edd57bfae315f59b97914d83b95a7985c36c087fb8149be3",
+  "durationSec": 17.9,
+  "durationSecLinkedin": 15.6
  }
 ]
