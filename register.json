@@ -4271,7 +4271,7 @@
   "id": "R036",
   "type": "reel",
   "createdAt": "2026-12-14",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 2.4,
   "series": "Claude-Codes Teil 35",
@@ -4286,7 +4286,7 @@
   "fileLinkedin": "reels/R036/reel_linkedin.mp4",
   "tiktokTitle": "Dieser Prompt plant dein Weihnachtsessen rückwärts",
   "caption": "Dieser Prompt plant dein Weihnachtsessen rückwärts. 🎄\n\nKennst du das? 17:30, der Braten braucht noch, die Klöße kochen schon, der Ofen ist voll – und alle sitzen am Tisch.\n\n👉 Du gibst Claude nur Menü, Gäste, Essenszeit und deine Küche (wie viele Öfen, Platz im Kühlschrank)\n👉 Claude rechnet rückwärts ab der Essenszeit: was am Vortag geht, was wann in den Ofen muss, mit Puffer\n👉 Dazu ein Ofen-Check, der Staus markiert, und die Einkaufsliste nach Abteilung\n\nEhrlich: Garzeiten nimmt Claude aus deinen Rezepten – was es schätzt, wird markiert, damit du es prüfen kannst.\n\nSpeicher dir das jetzt, bevor die Feiertage kommen.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachtsessen #Kochen #PromptTipps #JonasNoen",
-  "captionLinkedin": "Das Weihnachtsessen ist ein kleines Projektmanagement: ein Ofen, drei Gänge, sechs Gäste und eine feste Uhrzeit.\n\nIch plane so etwas inzwischen mit einem Prompt, der rückwärts rechnet:\n1. Menü, Gäste (inkl. Allergien), Essenszeit und die eigene Küche eingeben – Anzahl Öfen, Kochfelder, Platz im Kühlschrank, Helfer.\n2. Claude erstellt eine Vortag-Liste und einen Ablaufplan für den Festtag als Tabelle: Uhrzeit, Schritt, Gerät, Dauer – rückwärts ab der Essenszeit, mit Puffer.\n3. Ein Ofen-Check zeigt, wann zwei Dinge gleichzeitig mit unterschiedlicher Temperatur in den Ofen müssten, und schlägt eine Lösung vor.\n4. Dazu kommt eine Einkaufsliste nach Abteilung. Ein zweiter Prompt teilt den Einkauf in „haltbar früh“ und „frisch kurz vorher“, ein dritter begleitet am Festtag und rechnet neu, wenn etwas länger dauert.\n\nWichtig: Garzeiten kommen aus den eigenen Rezepten. Was Claude schätzt, wird markiert – bei Fleisch zählt am Ende die Kerntemperatur, nicht die Uhr.\n\nWie plant ihr große Essen – mit Zettel, im Kopf oder gar nicht?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇\n\n#Claude #KI #Produktivität #Planung #JonasNoen",
+  "captionLinkedin": "Das Weihnachtsessen ist ein kleines Projektmanagement: ein Ofen, drei Gänge, sechs Gäste und eine feste Uhrzeit.\n\nIch plane so etwas inzwischen mit einem Prompt, der rückwärts rechnet:\n1. Menü, Gäste (inkl. Allergien), Essenszeit und die eigene Küche eingeben – Anzahl Öfen, Kochfelder, Platz im Kühlschrank, Helfer.\n2. Claude erstellt eine Vortag-Liste und einen Ablaufplan für den Festtag als Tabelle: Uhrzeit, Schritt, Gerät, Dauer – rückwärts ab der Essenszeit, mit Puffer.\n3. Ein Ofen-Check zeigt, wann zwei Dinge gleichzeitig mit unterschiedlicher Temperatur in den Ofen müssten, und schlägt eine Lösung vor.\n4. Dazu kommt eine Einkaufsliste nach Abteilung. Ein zweiter Prompt teilt den Einkauf in „haltbar früh“ und „frisch kurz vorher“, ein dritter begleitet am Festtag und rechnet neu, wenn etwas länger dauert.\n\nWichtig: Garzeiten kommen aus den eigenen Rezepten. Was Claude schätzt, wird markiert – bei Fleisch zählt am Ende die Kerntemperatur, nicht die Uhr.\n\nWie plant ihr große Essen – mit Zettel, im Kopf oder gar nicht?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
   "vorlage": {
    "titel": "Festessen-Regieplan: Weihnachtsessen rückwärts planen (Guide mit 3 Prompts)",
    "text": "Du bist mein Küchen-Regisseur für ein Festessen. Plane mein Essen RÜCKWÄRTS ab der Essenszeit, damit am Ende alles gleichzeitig fertig ist und ich nicht in Panik gerate.\n\nMENÜ (Vorspeise, Hauptgang mit Beilagen, Nachtisch): ___\nREZEPTE / GARZEITEN, die ich schon habe (einfügen oder „keine“): ___\nGÄSTE (Anzahl, Kinder, vegetarisch/vegan, Allergien): ___\nESSENSZEIT (Tag + Uhrzeit): ___\nMEINE KÜCHE (Anzahl Öfen, Kochfelder, Mikrowelle, Platz im Kühlschrank, Helfer): ___\nWAS ICH SCHON AM VORTAG MACHEN KANN (Zeitfenster): ___\n\nLiefere:\n1. VORTAG-LISTE: Was sich sinnvoll vorher erledigen lässt (vorkochen, schneiden, kalt stellen, Tisch decken), mit Dauer.\n2. REGIEPLAN FESTTAG als Tabelle: Uhrzeit | Was | Gerät (Ofen/Herd/Kühlschrank) | Dauer | Hinweis. Rückwärts gerechnet ab der Essenszeit, mit 15 Minuten Puffer vor dem Servieren.\n3. OFEN-CHECK: Zeige, wann Ofen und Kochfelder belegt sind. Wenn zwei Dinge gleichzeitig mit verschiedenen Temperaturen rein müssten, markiere das als KONFLIKT und schlag eine Lösung vor (vorziehen, warmhalten, anderes Gerät).\n4. EINKAUFSLISTE für die Gästezahl, sortiert nach Abteilung (Obst/Gemüse, Fleisch/Fisch, Kühlregal, Vorrat, Getränke). Markiere, was frisch am Festtag oder Vortag gekauft werden sollte.\n5. DREI STOLPERFALLEN in meinem Plan (z. B. etwas muss stundenlang auftauen oder kühlen).\n\nRegeln: Garzeiten und Temperaturen nimm aus meinen Rezepten. Wo ich keine angebe, schätze sie und markiere sie mit „(geschätzt – im Rezept prüfen)“. Wenn dir etwas fehlt, frag zuerst nach, höchstens 3 Fragen.",
@@ -4346,6 +4346,35 @@
   "costUsd": 0.09,
   "sha256": "e0d455259aafc4d1edd57bfae315f59b97914d83b95a7985c36c087fb8149be3",
   "durationSec": 17.9,
-  "durationSecLinkedin": 15.6
+  "durationSecLinkedin": 15.6,
+  "plannedFor": "2026-12-14T18:30:00+01:00",
+  "mediaCommit": "9de2ed76a132416dba4c0c01e58414a019a29f9b",
+  "metricool": {
+   "postId": 468091532,
+   "uuid": "5280415404004232802",
+   "publishAt": "2026-12-14T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 468091532,
+    "scheduledAt": "2026-12-14T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 468091532,
+    "scheduledAt": "2026-12-14T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 468092033,
+    "uuid": "1016378362520685699",
+    "scheduledAt": "2026-12-14T18:30:00+01:00"
+   }
+  }
  }
 ]
