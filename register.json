@@ -4381,7 +4381,7 @@
   "id": "R037",
   "type": "reel",
   "createdAt": "2026-12-15",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 36",
   "topic": "Brückentage-Planer 2027: Bundesland, Urlaubstage und Wünsche eingeben → Tabelle der besten Kombinationen (Urlaubstage → freie Tage), 2 Jahrespläne, Ausweich-Termine, fertiger Urlaubsantrag; Prompt 2 stimmt den Plan mit Team/Partner ab, Prompt 3 Halbjahres-Check für Resturlaub",
@@ -4456,6 +4456,34 @@
   "plannedFor": "2026-12-15T18:30:00+01:00",
   "sha256": "4bc31da39f45f83a3cc87b7920adab53290daffa7646368176911af4b4038a98",
   "durationSec": 19.0,
-  "durationSecLinkedin": 16.8
+  "durationSecLinkedin": 16.8,
+  "mediaCommit": "cd9a79920d211fc1915f3e90caffdcc9fed5bf2b",
+  "metricool": {
+   "postId": 469832134,
+   "uuid": "6839857114626213511",
+   "publishAt": "2026-12-15T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 469832134,
+    "scheduledAt": "2026-12-15T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 469832134,
+    "scheduledAt": "2026-12-15T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 469832160,
+    "uuid": "5255185406401204202",
+    "scheduledAt": "2026-12-15T18:30:00+01:00"
+   }
+  }
  }
 ]
