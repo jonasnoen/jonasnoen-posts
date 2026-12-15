@@ -4376,5 +4376,86 @@
     "scheduledAt": "2026-12-14T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R037",
+  "type": "reel",
+  "createdAt": "2026-12-15",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 36",
+  "topic": "Brückentage-Planer 2027: Bundesland, Urlaubstage und Wünsche eingeben → Tabelle der besten Kombinationen (Urlaubstage → freie Tage), 2 Jahrespläne, Ausweich-Termine, fertiger Urlaubsantrag; Prompt 2 stimmt den Plan mit Team/Partner ab, Prompt 3 Halbjahres-Check für Resturlaub",
+  "angle": "Urlaubstage ums Jahr verteilen (wann freinehmen) inkl. Antrag – Feiertage 2027 stehen fest im Prompt. Abgrenzung zu R017 (eine Reise planen: was vor Ort machen) und K007 (Jahresziele).",
+  "hook": "Nächstes Jahr klaut dir vier Feiertage!",
+  "themaQuelle": "eigenes Thema (offene Radar-Themen passten nicht zum Tag: T28 Karussell, T29 erst ab 26.12.)",
+  "source": "Feiertage 2027 mit Wochentagen und Brückentags-Kombinationen geprüft am 15.12.2026: https://www.adac.de/news/reise-feiertage-brueckentage-2027/ und https://schulferien-deutschland.org/feiertage/2027, Wochentage zusätzlich per Kalender nachgerechnet. 4 bundesweite Feiertage am Wochenende: 01.05., 03.10., 25.12., 26.12. 13 → 29 = 8→16 (Ostern) + 1→4 (Himmelfahrt) + 4→9 (Pfingsten), Mo–Fr-Woche. Name und Antrag im Video sind ausgedacht.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15 (Wort-Zeiten per scribe geprüft, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R037/reel.mp4",
+  "fileLinkedin": "reels/R037/reel_linkedin.mp4",
+  "tiktokTitle": "Brückentage 2027: aus 13 Urlaubstagen 29 freie Tage",
+  "caption": "Nächstes Jahr klaut dir vier Feiertage. 😤\n\n1. Mai = Samstag. 3. Oktober = Sonntag. Weihnachten = Samstag und Sonntag. Umso wichtiger, dass du deine Urlaubstage 2027 clever legst.\n\n👉 Ostern: 8 Urlaubstage → 16 Tage frei (20.03.–04.04.)\n👉 Himmelfahrt: 1 → 4 Tage (06.–09.05.)\n👉 Pfingsten: 4 → 9 Tage (15.–23.05.)\n\nMacht zusammen 13 Urlaubstage → 29 freie Tage (Wochenenden und Feiertage mitgezählt, bei Montag-bis-Freitag-Woche). Claude baut dir das passend zu deinem Bundesland und deinen Wünschen – und schreibt den Antrag gleich mit.\n\nSpeicher dir das und schick es dem Menschen, mit dem du wegfahren willst. ✈️\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Brückentage2027 #Urlaub2027 #PromptTipps #JonasNoen",
+  "captionLinkedin": "2027 ist kein gutes Jahr für Feiertage: Der 1. Mai fällt auf einen Samstag, der 3. Oktober auf einen Sonntag, Weihnachten auf Samstag und Sonntag. Vier bundesweite Feiertage landen also am Wochenende.\n\nMit etwas Planung lässt sich trotzdem viel herausholen (bundesweite Feiertage, Montag-bis-Freitag-Woche):\n• Ostern: 8 Urlaubstage, 16 Tage frei (20.03.–04.04.)\n• Himmelfahrt: 1 Urlaubstag, 4 Tage frei (06.–09.05.)\n• Pfingsten: 4 Urlaubstage, 9 Tage frei (15.–23.05.)\nZusammen 13 Urlaubstage für 29 freie Tage.\n\nIch habe daraus einen Claude-Prompt gebaut: Man gibt Bundesland, Urlaubstage und Wünsche ein. Claude vergleicht die Kombinationen, stellt zwei Jahrespläne zusammen, nennt Ausweich-Termine für beliebte Zeiträume und formuliert den Urlaubsantrag. Die Feiertage 2027 stehen schon im Prompt, damit Claude sie nicht raten muss. Ein zweiter Prompt hilft bei der Abstimmung im Team – denn die besten Wochen wollen meistens mehrere.\n\nWie regelt ihr das im Team: Wer zuerst kommt, oder gemeinsame Planung?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Brückentage-Planer 2027: mehr frei mit weniger Urlaubstagen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Urlaubsplaner für 2027. Ziel: mit möglichst wenigen Urlaubstagen möglichst viele freie Tage am Stück – passend zu meinen Wünschen.\n\nMEIN BUNDESLAND: ___\nURLAUBSTAGE, DIE ICH VERPLANEN WILL: ___\nMEINE ARBEITSTAGE (z. B. Mo–Fr): ___\nWÜNSCHE (z. B. 2 Wochen am Stück im Frühling, Schulferien ja/nein): ___\nGEHT NICHT (Betriebsferien, Urlaubssperre, feste Termine): ___\n\nFEIERTAGE 2027 BUNDESWEIT: Fr 01.01. · Fr 26.03. (Karfreitag) · Mo 29.03. (Ostermontag) · Sa 01.05. · Do 06.05. (Himmelfahrt) · Mo 17.05. (Pfingstmontag) · So 03.10. · Sa 25.12. · So 26.12.\nNUR IN EINIGEN LÄNDERN: Mi 06.01. (BW, BY, ST) · Mo 08.03. (BE, MV) · Do 27.05. Fronleichnam (BW, BY, HE, NW, RP, SL) · So 15.08. (SL, Teile von BY) · Mo 20.09. (TH) · So 31.10. (BB, HB, HH, MV, NI, SN, ST, SH, TH) · Mo 01.11. (BW, BY, NW, RP, SL) · Mi 17.11. (SN)\n\nGeh so vor:\n1. Liste die Feiertage auf, die in meinem Bundesland auf einen meiner Arbeitstage fallen.\n2. Bau eine Tabelle mit allen guten Kombinationen: Zeitraum | Urlaubstage | freie Tage am Stück | Feiertage darin. Sortiere nach „freie Tage pro Urlaubstag“.\n3. Zähl jede Zeile Tag für Tag nach (Wochenenden und Feiertage kosten keinen Urlaub) und korrigiere Fehler, bevor du sie zeigst.\n4. Stell mir daraus 2 Jahrespläne zusammen, die mein Budget einhalten: Plan A „maximal frei“, Plan B „passt am besten zu meinen Wünschen“. Mit Summe der Urlaubstage, Summe der freien Tage und Rest.\n5. Markiere Zeiträume, die vermutlich viele wollen, und nenn mir je einen Ausweich-Termin.\n6. Schreib mir für Plan B einen kurzen, freundlichen Urlaubsantrag als Mail (höchstens 6 Sätze) mit allen Zeiträumen und der Anzahl Urlaubstage.\n\nWenn eine Angabe fehlt, frag zuerst nach. Erfinde keine Feiertage.",
+   "hinweis": "Bundesland, Urlaubstage und Wünsche eintragen – die Feiertage 2027 stehen schon drin. Claude baut dir 2 Jahrespläne und den Antrag."
+  },
+  "guide": {
+   "titel": "Guide: Dein Urlaub 2027 – Brückentage clever nutzen",
+   "ziel": "In ein paar Minuten einen Urlaubsplan für 2027 haben, der die Feiertage in deinem Bundesland ausnutzt, mit deinen Leuten abgestimmt ist und als fertiger Antrag rausgeht.",
+   "schritte": [
+    {
+     "titel": "Angaben sammeln (2 Minuten).",
+     "text": "Urlaubsanspruch laut Vertrag, Bundesland (es zählt in der Regel der Arbeitsort), deine Arbeitstage, Betriebsferien und feste Termine."
+    },
+    {
+     "titel": "Prompt 1: Plan bauen.",
+     "text": "Lücken ausfüllen und abschicken. Du bekommst eine Tabelle aller guten Kombinationen, zwei Jahrespläne, Ausweich-Termine und den Antrag als Mail."
+    },
+    {
+     "titel": "Kurz nachzählen.",
+     "text": "Nimm einen Kalender und zähl deinen Lieblings-Zeitraum einmal selbst nach. KI verrechnet sich bei Datumsangaben manchmal – eine Minute, die sich lohnt."
+    },
+    {
+     "titel": "Prompt 2: Abstimmen.",
+     "text": "Termine von Partner und Team einfügen. Claude zeigt Überschneidungen, schlägt Alternativen vor und schreibt die Nachricht ans Team."
+    },
+    {
+     "titel": "Prompt 3: Im Sommer nachjustieren.",
+     "text": "Speicher dir Prompt 3 mit Erinnerung für Ende Juni. Er zeigt, wie viele Tage noch offen sind und wo sie sich am meisten lohnen."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Brückentage-Planer (Haupt-Prompt)",
+     "text": "Du bist mein Urlaubsplaner für 2027. Ziel: mit möglichst wenigen Urlaubstagen möglichst viele freie Tage am Stück – passend zu meinen Wünschen.\n\nMEIN BUNDESLAND: ___\nURLAUBSTAGE, DIE ICH VERPLANEN WILL: ___\nMEINE ARBEITSTAGE (z. B. Mo–Fr): ___\nWÜNSCHE (z. B. 2 Wochen am Stück im Frühling, Schulferien ja/nein): ___\nGEHT NICHT (Betriebsferien, Urlaubssperre, feste Termine): ___\n\nFEIERTAGE 2027 BUNDESWEIT: Fr 01.01. · Fr 26.03. (Karfreitag) · Mo 29.03. (Ostermontag) · Sa 01.05. · Do 06.05. (Himmelfahrt) · Mo 17.05. (Pfingstmontag) · So 03.10. · Sa 25.12. · So 26.12.\nNUR IN EINIGEN LÄNDERN: Mi 06.01. (BW, BY, ST) · Mo 08.03. (BE, MV) · Do 27.05. Fronleichnam (BW, BY, HE, NW, RP, SL) · So 15.08. (SL, Teile von BY) · Mo 20.09. (TH) · So 31.10. (BB, HB, HH, MV, NI, SN, ST, SH, TH) · Mo 01.11. (BW, BY, NW, RP, SL) · Mi 17.11. (SN)\n\nGeh so vor:\n1. Liste die Feiertage auf, die in meinem Bundesland auf einen meiner Arbeitstage fallen.\n2. Bau eine Tabelle mit allen guten Kombinationen: Zeitraum | Urlaubstage | freie Tage am Stück | Feiertage darin. Sortiere nach „freie Tage pro Urlaubstag“.\n3. Zähl jede Zeile Tag für Tag nach (Wochenenden und Feiertage kosten keinen Urlaub) und korrigiere Fehler, bevor du sie zeigst.\n4. Stell mir daraus 2 Jahrespläne zusammen, die mein Budget einhalten: Plan A „maximal frei“, Plan B „passt am besten zu meinen Wünschen“. Mit Summe der Urlaubstage, Summe der freien Tage und Rest.\n5. Markiere Zeiträume, die vermutlich viele wollen, und nenn mir je einen Ausweich-Termin.\n6. Schreib mir für Plan B einen kurzen, freundlichen Urlaubsantrag als Mail (höchstens 6 Sätze) mit allen Zeiträumen und der Anzahl Urlaubstage.\n\nWenn eine Angabe fehlt, frag zuerst nach. Erfinde keine Feiertage.",
+     "wann": "Jetzt, bevor die guten Wochen vergeben sind."
+    },
+    {
+     "titel": "Abstimmen mit Team und Familie",
+     "text": "Hier ist mein Urlaubsplan für 2027: ___\n\nDiese Leute müssen sich mit mir abstimmen (Partner, Team, Vertretung – Vorname reicht): ___\nDeren feste Termine, Wünsche oder schon genehmigter Urlaub: ___\nSchulferien / Kita-Schließzeiten, falls wichtig (Daten selbst eintragen): ___\n\n1. Zeig mir als Tabelle, wo es sich überschneidet: Zeitraum | wer | Problem | wie schlimm (kein / klein / groß).\n2. Mach für jedes große Problem 2 Ausweich-Vorschläge mit gleicher oder fast gleicher Ausbeute. Rechne Urlaubstage und freie Tage neu aus und zähl Tag für Tag nach.\n3. Schreib mir eine kurze Nachricht an das Team, die eine faire Aufteilung vorschlägt – freundlich, ohne Druck.\n4. Schreib mir 3 Antworten für den Fall, dass mein Antrag abgelehnt wird: nachfragen, Ausweich-Termin anbieten, um eine Entscheidung bis zu einem Datum bitten.",
+     "wann": "Bevor du den Antrag abschickst – oder wenn er abgelehnt wurde."
+    },
+    {
+     "titel": "Halbjahres-Check: Resturlaub",
+     "text": "Wir haben heute den ___. Das ist mein Urlaubsplan 2027: ___\n\nSchon genommen: ___ Tage. Genehmigt, aber noch nicht genommen: ___ Tage. Mein Jahresanspruch laut Vertrag: ___ Tage. Regel zum Resturlaub laut Vertrag oder Betriebsvereinbarung: ___\n\n1. Rechne aus, wie viele Tage noch offen sind.\n2. Zeig mir die besten verbleibenden Kombinationen bis Jahresende als Tabelle: Zeitraum | Urlaubstage | freie Tage. Zähl Tag für Tag nach.\n3. Sag mir, bis wann ich was beantragen sollte, damit nichts liegen bleibt. Wenn die Resturlaub-Regel unklar ist, formulier mir eine kurze Frage an die Personalabteilung statt zu raten.\n4. Mach mir 3 Kalender-Erinnerungen mit Datum und Text zum Kopieren.",
+     "wann": "Ende Juni und noch einmal im Herbst."
+    }
+   ],
+   "beispiel": "Beispiel mit Hessen, Mo–Fr, 13 Urlaubstagen und dem Wunsch „2 Wochen am Stück im Frühling“: Ostern 22.03.–02.04. (8 Urlaubstage, frei vom 20.03. bis 04.04. = 16 Tage), Himmelfahrt 07.05. (1 Urlaubstag, frei 06.–09.05. = 4 Tage), Pfingsten 18.–21.05. (4 Urlaubstage, frei 15.–23.05. = 9 Tage). Zusammen 13 Urlaubstage → 29 freie Tage. In Hessen käme noch Fronleichnam dazu: 1 Urlaubstag am 28.05. → 4 Tage frei.",
+   "check": [
+    "Stimmt das Bundesland? Fronleichnam, Allerheiligen & Co. gelten nicht überall.",
+    "Lieblings-Zeitraum im Kalender einmal selbst nachgezählt?",
+    "Reise erst fest buchen, wenn der Urlaub genehmigt ist.",
+    "Regel zum Resturlaub im Vertrag oder bei der Personalabteilung nachgelesen?"
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3",
+  "costUsd": 0.1,
+  "plannedFor": "2026-12-15T18:30:00+01:00",
+  "sha256": "4bc31da39f45f83a3cc87b7920adab53290daffa7646368176911af4b4038a98",
+  "durationSec": 19.0,
+  "durationSecLinkedin": 16.8
  }
 ]
