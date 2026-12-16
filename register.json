@@ -4485,5 +4485,87 @@
     "scheduledAt": "2026-12-15T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R038",
+  "type": "reel",
+  "createdAt": "2026-12-16",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 57.9,
+  "series": "Claude-Codes Teil 37",
+  "topic": "Paket-Retter: Online-Bestellung nicht angekommen – Bestellung, Datum, Tracking-Stand und Zahlungsart eingeben → Ansprechpartner + Ausnahmen-Check, fertige Nachricht an den Shop mit Frist, Beweis-Liste, Plan B; Prompt 2 ordnet die Antwort des Shops ein, Prompt 3 Rücktritt + Käuferschutz-Text nach Fristablauf",
+  "angle": "Verlorenes Paket: an wen schreiben (Shop statt Paketdienst) und wie. Abgrenzung zu R022 (Kauf-Check vor dem Klick), R024 (Störungsmeldung Internet) und T29 (Umtausch/Gutscheine nach Weihnachten).",
+  "hook": "Paket weg? Dann schreib nicht dem Paketdienst!",
+  "themaQuelle": "eigenes Thema, saisonal (themen/de.md: T28 ist Karussell, T29 erst ab 26.12.)",
+  "source": "Geprüft am 16.12.2026: Versandrisiko beim Händler, Ausnahmen (Privatkauf, Ablageort, selbst beauftragter Versand), Rücktritt nach Fristsetzung: https://www.evz.de/themen/einkaufen-digitales/online-handel/paketversand/lieferverzug-paketverlust/ ; Händler muss erstatten: https://www.vzhh.de/themen/einkauf-reise-freizeit/online-shopping/weihnachten-wo-ist-mein-paket ; kein Anspruch auf Neulieferung, Schlichtung Bundesnetzagentur: https://www.verbraucherzentrale.de/wissen/digitale-welt/onlinehandel/was-tun-wenn-meine-onlinebestellung-nach-dem-versand-nicht-ankommt-28083 . Bestellung und Nachricht im Video sind ausgedacht (als Beispiel markiert).",
+  "voice": "ElevenLabs „Jonas Noen“ (74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15 (Wort-Zeiten per scribe, durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R038/reel.mp4",
+  "fileLinkedin": "reels/R038/reel_linkedin.mp4",
+  "tiktokTitle": "Paket weg? Schreib nicht dem Paketdienst",
+  "caption": "Paket weg? Dann schreib nicht dem Paketdienst. 📦\n\nViele hängen dann in der Warteschleife vom Paketdienst. Dabei hast du beim Shop gekauft – und beim Onlinekauf von einem Händler trägt grundsätzlich er das Versandrisiko, bis das Paket bei dir ist.\n\n👉 Du gibst Claude nur: was, wann bestellt und was im Tracking steht\n👉 Claude schreibt die Nachricht an den Shop – mit konkreter Frist\n👉 Dazu der Plan B: Geld zurück, Käuferschutz, Schlichtung\n\nAusnahmen gibt es, z. B. bei Privatkauf oder wenn du einen Ablageort erlaubt hast. Der Prompt fragt das mit ab. (Keine Rechtsberatung.)\n\nSpeicher dir das, bevor das nächste Geschenk verschwindet. 🎁\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #PaketWeg #Onlineshopping #PromptTipps #JonasNoen",
+  "captionLinkedin": "Wenn eine Online-Bestellung nicht ankommt, rufen viele zuerst beim Paketdienst an. Der richtige Ansprechpartner ist meistens ein anderer: der Shop.\n\nKauft man als Verbraucher bei einem gewerblichen Händler, trägt dieser grundsätzlich das Versandrisiko. Darauf weisen auch die Verbraucherzentralen hin. Ausnahmen gibt es etwa bei Privatkäufen, bei einem vereinbarten Ablageort oder wenn man den Versand selbst beauftragt hat.\n\nIch habe daraus einen Claude-Prompt gebaut:\n1. Eingeben, was wann bestellt wurde und was im Tracking steht.\n2. Claude prüft die Ausnahmen und schreibt eine kurze, höfliche Nachricht an den Shop, mit konkretem Datum als Frist.\n3. Dazu kommen eine Liste der Belege, die man jetzt sichern sollte, und ein Plan B, falls bis zur Frist nichts passiert.\n\nEin zweiter Prompt ordnet die Antwort des Shops ein, zum Beispiel wenn man doch wieder zum Paketdienst geschickt wird. Das ersetzt keine Rechtsberatung, nimmt einem aber das Formulieren ab.\n\nWie sind eure Erfahrungen: Kümmern sich Shops, oder werdet ihr weitergeschickt?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Paket-Retter: Nachricht an den Shop, wenn die Bestellung nicht ankommt (Guide mit 3 Prompts)",
+   "text": "Du bist mein Helfer für verlorene Pakete. Meine Online-Bestellung ist nicht angekommen. Finde heraus, wer zuständig ist, und schreib mir die fertige Nachricht.\n\nWAS ICH BESTELLT HABE (Artikel, Preis, Bestellnummer): ___\nBEI WEM (Shop-Name; gewerblicher Händler, Marktplatz-Verkäufer oder Privatperson): ___\nWANN BESTELLT / ANGEKÜNDIGTER LIEFERTERMIN: ___\nWAS IM TRACKING STEHT (wörtlich, mit Datum): ___\nWIE BEZAHLT (PayPal, Kreditkarte, Rechnung, Lastschrift …): ___\nABLAGEORT ODER NACHBAR ERLAUBT? (ja/nein, wo): ___\nWAS ICH SCHON GEMACHT HABE (Nachbarn gefragt, Shop angerufen …): ___\n\nLiefere:\n1. LAGE IN 2 SÄTZEN: Was ist vermutlich los, und wer ist mein Ansprechpartner?\n2. AUSNAHMEN-CHECK als Tabelle: Punkt | trifft auf mich zu? | was das ändert. Prüfe: privat gekauft, Ablageort vereinbart, Nachbar hat angenommen, Versand selbst beauftragt, Händler außerhalb der EU.\n3. NACHRICHT AN DEN SHOP: höchstens 120 Wörter, höflich und klar. Mit Bestellnummer, Datum, Tracking-Stand, der Bitte um Klärung und Lieferung bis zu einem konkreten Datum und dem Satz, dass ich sonst mein Geld zurück möchte. Schlag mir das Datum vor und begründe es kurz.\n4. BEWEIS-LISTE: Was ich jetzt sichern soll (Screenshots, Mails, Zahlungsbeleg).\n5. PLAN B mit Datum: Was ich tue, wenn bis zur Frist nichts passiert, passend zu meiner Zahlungsart.\n\nRegeln: Erfinde keine Paragrafen, Fristen oder Shop-Regeln. Was du nicht sicher weißt, markierst du mit „(bitte prüfen)“. Behaupte in der Nachricht nur, was ich dir geschrieben habe. Wenn etwas Wichtiges fehlt, frag zuerst nach, höchstens 3 Fragen. Das ist keine Rechtsberatung.",
+   "hinweis": "Bestellung, Datum und Tracking-Stand einfügen – Claude prüft, wer zuständig ist, und schreibt die Nachricht mit Frist und Plan B."
+  },
+  "guide": {
+   "titel": "Guide: Paket-Retter – die richtige Nachricht an den Shop, wenn deine Bestellung nicht ankommt",
+   "ziel": "Aus Bestellung, Datum und Tracking-Stand eine fertige Nachricht an den richtigen Ansprechpartner machen – mit Frist, Beweis-Liste und einem Plan B, falls nichts passiert.",
+   "schritte": [
+    {
+     "titel": "Kurz selbst nachsehen.",
+     "text": "Tracking-Stand als Screenshot sichern, Briefkasten, Nachbarn, Hausflur und einen vereinbarten Ablageort prüfen. Manchmal liegt das Paket schon im Shop um die Ecke."
+    },
+    {
+     "titel": "Prompt 1: richtiger Ansprechpartner + Nachricht.",
+     "text": "Angaben einfügen. Claude prüft die Ausnahmen und schreibt die Nachricht. Beim Kauf von einem gewerblichen Händler trägt er grundsätzlich das Versandrisiko, also geht die Nachricht an den Shop. Bei einem Privatkauf ist das anders."
+    },
+    {
+     "titel": "Abschicken und Frist eintragen.",
+     "text": "Schriftlich schicken (Mail oder Kontaktformular mit Screenshot) und das Frist-Datum in den Kalender setzen."
+    },
+    {
+     "titel": "Prompt 2: Antwort einordnen.",
+     "text": "Die Antwort des Shops in denselben Chat kopieren. Claude erkennt, ob du vertröstet oder weggeschickt wirst, und schreibt die passende Antwort."
+    },
+    {
+     "titel": "Prompt 3: Plan B, wenn die Frist vorbei ist.",
+     "text": "Rücktritt und Geld zurück, Text für den Käuferschutz, Zeitleiste und die Stelle, die dir hilft. Wichtig: Bei einem verlorenen Paket kannst du laut Verbraucherzentrale keine zweite Lieferung verlangen – aber dein Geld zurück."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Paket-Retter (Zuständigkeit + Nachricht)",
+     "text": "Du bist mein Helfer für verlorene Pakete. Meine Online-Bestellung ist nicht angekommen. Finde heraus, wer zuständig ist, und schreib mir die fertige Nachricht.\n\nWAS ICH BESTELLT HABE (Artikel, Preis, Bestellnummer): ___\nBEI WEM (Shop-Name; gewerblicher Händler, Marktplatz-Verkäufer oder Privatperson): ___\nWANN BESTELLT / ANGEKÜNDIGTER LIEFERTERMIN: ___\nWAS IM TRACKING STEHT (wörtlich, mit Datum): ___\nWIE BEZAHLT (PayPal, Kreditkarte, Rechnung, Lastschrift …): ___\nABLAGEORT ODER NACHBAR ERLAUBT? (ja/nein, wo): ___\nWAS ICH SCHON GEMACHT HABE (Nachbarn gefragt, Shop angerufen …): ___\n\nLiefere:\n1. LAGE IN 2 SÄTZEN: Was ist vermutlich los, und wer ist mein Ansprechpartner?\n2. AUSNAHMEN-CHECK als Tabelle: Punkt | trifft auf mich zu? | was das ändert. Prüfe: privat gekauft, Ablageort vereinbart, Nachbar hat angenommen, Versand selbst beauftragt, Händler außerhalb der EU.\n3. NACHRICHT AN DEN SHOP: höchstens 120 Wörter, höflich und klar. Mit Bestellnummer, Datum, Tracking-Stand, der Bitte um Klärung und Lieferung bis zu einem konkreten Datum und dem Satz, dass ich sonst mein Geld zurück möchte. Schlag mir das Datum vor und begründe es kurz.\n4. BEWEIS-LISTE: Was ich jetzt sichern soll (Screenshots, Mails, Zahlungsbeleg).\n5. PLAN B mit Datum: Was ich tue, wenn bis zur Frist nichts passiert, passend zu meiner Zahlungsart.\n\nRegeln: Erfinde keine Paragrafen, Fristen oder Shop-Regeln. Was du nicht sicher weißt, markierst du mit „(bitte prüfen)“. Behaupte in der Nachricht nur, was ich dir geschrieben habe. Wenn etwas Wichtiges fehlt, frag zuerst nach, höchstens 3 Fragen. Das ist keine Rechtsberatung.",
+     "wann": "Sobald der angekündigte Liefertermin vorbei ist."
+    },
+    {
+     "titel": "Antwort vom Shop einordnen",
+     "text": "Der Shop hat geantwortet. Hier ist die Antwort: ___\n\nSortiere sie für mich:\n1. WAS SAGT DER SHOP WIRKLICH? In 2 einfachen Sätzen.\n2. WELCHER FALL IST DAS? a) kümmert sich, b) vertröstet mich, c) schickt mich zum Paketdienst, d) sagt „laut Tracking zugestellt“, e) lehnt ab.\n3. WAS FEHLT in der Antwort (Datum, Zusage, Nachweis der Zustellung)?\n4. MEINE ANTWORT, höchstens 100 Wörter, freundlich und bestimmt:\n- Bei c): Ich habe beim Shop gekauft, er soll das bitte mit seinem Paketdienst klären.\n- Bei d): Ich habe das Paket nicht bekommen und bitte um den Nachweis, wann, wo und an wen es übergeben wurde.\n- Meine Frist vom ___ bleibt bestehen.\n5. NÄCHSTER SCHRITT mit Datum.\n\nRegeln: Nichts behaupten, was nicht in unserem Chat steht. Keine Drohungen. Unsicheres mit „(bitte prüfen)“ markieren.",
+     "wann": "Wenn der Shop geantwortet hat, im selben Chat."
+    },
+    {
+     "titel": "Plan B nach Ablauf der Frist",
+     "text": "Meine Frist bis ___ ist abgelaufen, das Paket ist nicht da und der Shop hat: ___ (nicht reagiert / abgelehnt / weiter vertröstet).\nBezahlt habe ich mit: ___\n\nErstelle:\n1. LETZTE NACHRICHT AN DEN SHOP, höchstens 120 Wörter: Ich trete wegen Nichtlieferung vom Kauf zurück und bitte um Rückzahlung von ___ € bis ___.\n2. KÄUFERSCHUTZ-TEXT: Sachliche Fallbeschreibung für das Formular meines Zahlungsdienstes oder meiner Bank, höchstens 800 Zeichen, mit Zeitleiste.\n3. ZEITLEISTE als Tabelle: Datum | Was passiert ist | Beleg.\n4. WO ICH HILFE BEKOMME: Verbraucherzentrale, bei Händlern im EU-Ausland das Europäische Verbraucherzentrum, beim Streit mit dem Paketdienst die Schlichtungsstelle Post der Bundesnetzagentur. Sag mir, was davon zu meinem Fall passt.\n5. CHECK vor dem Absenden: Was muss ich selbst nachsehen (z. B. Antragsfrist beim Käuferschutz)?\n\nRegeln: Nenne keine Antragsfristen aus dem Kopf, sondern sag mir, wo ich sie finde.",
+     "wann": "Wenn die Frist vorbei ist und nichts angekommen ist."
+    }
+   ],
+   "beispiel": "Kopfhörer für 79 €, bestellt am 2. Dezember bei einem Onlineshop, im Tracking steht seit 9 Tagen „In Zustellung“, bezahlt mit PayPal, kein Ablageort vereinbart. Claude stellt fest: gewerblicher Händler, keine Ausnahme, Ansprechpartner ist der Shop. Die Nachricht bittet um Lieferung bis zum 30. Dezember, sonst Geld zurück. Der Shop antwortet: „Bitte wenden Sie sich an den Paketdienst.“ Prompt 2 macht daraus eine freundliche Absage: gekauft habe ich bei Ihnen, bitte klären Sie das. Passiert bis zum 30. Dezember nichts, schreibt Prompt 3 den Rücktritt und den Text für den Käuferschutz. (Ausgedachtes Beispiel.)",
+   "check": [
+    "Privat gekauft? Dann haftet der Verkäufer in der Regel nur bis zur Übergabe an den Paketdienst – der Shop-Weg passt hier nicht.",
+    "Ablageort vereinbart? Dann gilt das Paket mit dem Ablegen meist als zugestellt, und das Risiko liegt bei dir.",
+    "Käuferschutz hat eigene Fristen – beim Zahlungsdienst nachsehen, nicht bis zuletzt warten.",
+    "Keine Rechtsberatung: Bei teuren Bestellungen oder Streit hilft die Verbraucherzentrale."
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "costUsd": 0.12,
+  "plannedFor": "2026-12-16T18:30:00+01:00",
+  "sha256": "5010d17c2318c7ff4a4fc758370ded14bebf417b6add875be9d016f4c2232093",
+  "durationSec": 18.1,
+  "durationSecLinkedin": 16.0
  }
 ]
