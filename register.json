@@ -4490,7 +4490,7 @@
   "id": "R038",
   "type": "reel",
   "createdAt": "2026-12-16",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 57.9,
   "series": "Claude-Codes Teil 37",
@@ -4566,6 +4566,34 @@
   "plannedFor": "2026-12-16T18:30:00+01:00",
   "sha256": "5010d17c2318c7ff4a4fc758370ded14bebf417b6add875be9d016f4c2232093",
   "durationSec": 18.1,
-  "durationSecLinkedin": 16.0
+  "durationSecLinkedin": 16.0,
+  "mediaCommit": "ee9ae8a3dde45449e2a7bce886a9582990c888a8",
+  "metricool": {
+   "postId": 471511486,
+   "uuid": "-4105588233961912965",
+   "publishAt": "2026-12-16T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 471511486,
+    "scheduledAt": "2026-12-16T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 471511486,
+    "scheduledAt": "2026-12-16T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 471511526,
+    "scheduledAt": "2026-12-16T18:30:00+01:00",
+    "uuid": "453081315229122770"
+   }
+  }
  }
 ]
