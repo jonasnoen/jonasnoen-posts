@@ -4595,5 +4595,100 @@
     "uuid": "453081315229122770"
    }
   }
+ },
+ {
+  "id": "K008",
+  "type": "carousel",
+  "createdAt": "2026-12-17",
+  "status": "sending",
+  "series": "Claude-Prompts Teil 8",
+  "slides": 8,
+  "design": "v2-reel-look",
+  "topic": "Nebenkostenabrechnung prüfen: Abrechnung, Zugangsdatum, Wohnfläche und Vorauszahlungen eingeben → Frist-Check, Posten-Tabelle mit Urteil OK / NACHFRAGEN / GEHÖRT NICHT REIN, Nachrechnen, Vorjahresvergleich, Ampel; Prompt 2 Brief mit Bitte um Belegeinsicht, Prompt 3 ordnet die Antwort des Vermieters ein",
+  "themenRadar": "T28",
+  "angle": "Kurz vor Jahresende: Abrechnungen für 2025 müssen bis 31.12.2026 da sein. Vier Schritte (Frist, Posten, Rechnung, Brief) an einer ausgedachten Beispiel-Abrechnung mit zwei Posten, die nicht hineingehören. Abgrenzung zu R008 (Vertrag vor der Unterschrift), R016 (Amtsbrief) und R021 (Abos im Kontoauszug).",
+  "hook": "Zahl deine Nebenkosten nie ungeprüft.",
+  "source": "Gesetzestexte am 17.12.2026 geprüft: § 556 Abs. 3 und 4 BGB (12-Monats-Frist, Ausschluss von Nachforderungen mit Ausnahme, Einwendungen 12 Monate ab Zugang, Belegeinsicht) https://www.gesetze-im-internet.de/bgb/__556.html · § 1 Abs. 2 BetrKV (Verwaltung und Instandhaltung keine Betriebskosten) https://www.gesetze-im-internet.de/betrkv/__1.html · § 2 Nr. 14 BetrKV (Hauswart) https://www.gesetze-im-internet.de/betrkv/__2.html. Beispielbeträge sind ausgedacht und im Karussell so gekennzeichnet.",
+  "files": {
+   "instagram": [
+    "carousels/K008/ig-01.png",
+    "carousels/K008/ig-02.png",
+    "carousels/K008/ig-03.png",
+    "carousels/K008/ig-04.png",
+    "carousels/K008/ig-05.png",
+    "carousels/K008/ig-06.png",
+    "carousels/K008/ig-07.png",
+    "carousels/K008/ig-08.png"
+   ],
+   "tiktok": [
+    "carousels/K008/tt-01.jpg",
+    "carousels/K008/tt-02.jpg",
+    "carousels/K008/tt-03.jpg",
+    "carousels/K008/tt-04.jpg",
+    "carousels/K008/tt-05.jpg",
+    "carousels/K008/tt-06.jpg",
+    "carousels/K008/tt-07.jpg",
+    "carousels/K008/tt-08.jpg"
+   ]
+  },
+  "tiktokTitle": "Nebenkostenabrechnung prüfen mit Claude",
+  "caption": "Zahl deine Nebenkosten nie ungeprüft. 🏠\n\nDie Abrechnung kommt, unten steht eine Nachzahlung, und man überweist einfach. Dabei stecken manchmal Posten drin, die da gar nicht reingehören: Verwaltung zum Beispiel. Oder Reparaturen.\n\nSo prüfst du sie mit Claude:\n👉 Frist: Die Abrechnung für 2025 muss in der Regel bis 31.12.2026 bei dir sein\n👉 Posten: Was darf rein, was nicht, wo fragst du nach?\n👉 Rechnung: Anteil, Wohnfläche und Vorauszahlungen nachrechnen\n👉 Brief: Claude schreibt die Bitte um Einsicht in die Belege\n\nClaude kann sich irren, und das hier ist keine Rechtsberatung. Bei Streit hilft der Mieterverein.\n\nSpeicher dir das für die nächste Abrechnung. Musstest du dieses Jahr nachzahlen?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Nebenkosten #Mieter #PromptTipps #JonasNoen",
+  "captionLinkedin": "Zum Jahresende kommen viele Nebenkostenabrechnungen. Für das Kalenderjahr 2025 muss die Abrechnung in der Regel bis zum 31.12.2026 beim Mieter sein. Kommt sie später, kann der Vermieter meist nichts mehr nachfordern, es sei denn, er hat die Verspätung nicht zu vertreten (§ 556 BGB).\n\nIch habe daraus einen Prüfablauf mit Claude gebaut:\n\n1. Frist: Zeitraum und Zugangsdatum abgleichen.\n2. Posten: Jede Position bekommt ein Urteil: in Ordnung, nachfragen oder gehört nicht hinein. Verwaltungskosten und Reparaturen zählen laut Betriebskostenverordnung nicht zu den Betriebskosten.\n3. Rechnung: Anteile, Wohnfläche und Vorauszahlungen nachrechnen.\n4. Brief: eine sachliche Bitte um Einsicht in die Belege.\n\nDas ersetzt keine Rechtsberatung, und Claude kann sich verrechnen. Die Summen sollte man selbst kontrollieren. Für die erste Durchsicht ist es trotzdem eine gute Struktur, auch für Vermieter, die ihre Abrechnung vor dem Versand prüfen wollen.\n\nPrüft ihr eure Nebenkostenabrechnung Posten für Posten, oder schaut ihr vor allem auf die Endsumme?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Nebenkostenabrechnung prüfen (Guide mit 3 Prompts)",
+   "text": "Du bist mein gründlicher Prüfer für Nebenkostenabrechnungen (Wohnraum, Deutschland). Prüfe die Abrechnung, die ich unten einfüge oder als Foto/PDF anhänge.\n\nMeine Angaben:\n- Abrechnung bei mir angekommen am: ___\n- Wohnfläche laut Mietvertrag: ___ m²\n- Vorauszahlungen, die ich im Zeitraum überwiesen habe: ___ € pro Monat, ___ Monate\n- Das steht im Mietvertrag zu Nebenkosten und Verteilerschlüssel: ___\n- Vorjahr zum Vergleich (falls vorhanden): ___\n\nArbeite in dieser Reihenfolge:\n1. FRIST: Nenne den Abrechnungszeitraum. Rechne aus, wann die 12 Monate nach Ende des Zeitraums ablaufen, und sag mir, ob die Abrechnung rechtzeitig angekommen ist. Nenne auch das Datum, bis zu dem ich spätestens Einwendungen mitteilen muss (12 Monate nach Zugang).\n2. POSTEN: Erstelle eine Tabelle: Posten | Mein Anteil in € | Verteilerschlüssel | Urteil (OK / NACHFRAGEN / GEHÖRT NICHT REIN) | Grund in einem Satz. Maßstab ist die Betriebskostenverordnung. Verwaltung, Reparaturen und Instandhaltung gehören nicht rein. Bei Hauswart und „Sonstige Kosten“ immer genau hinsehen.\n3. RECHNUNG: Rechne jeden Anteil und die Summe nach. Zeig den Rechenweg. Vergleiche Wohnfläche und Vorauszahlungen mit meinen Angaben.\n4. VORJAHR: Markiere Posten, die auffällig gestiegen sind.\n5. ERGEBNIS: Ampel (GRÜN / GELB / ROT), die 3 wichtigsten Auffälligkeiten und der Betrag, um den es geht.\n\nRegeln: Rate nicht. Wenn etwas fehlt oder unlesbar ist, frag nach oder schreib „nicht prüfbar“. Trenne klar, was sicher ist und was ich mit Belegen klären muss. Das ist keine Rechtsberatung. Sag mir, wann ich besser zum Mieterverein gehe.\n\nAbrechnung: ___",
+   "hinweis": "Lücken ausfüllen, Abrechnung einfügen oder als Foto/PDF anhängen. Danach Prompt 2 für den Brief im selben Chat."
+  },
+  "guide": {
+   "titel": "Guide: Nebenkostenabrechnung prüfen, bevor du zahlst",
+   "ziel": "Deine Abrechnung Posten für Posten prüfen, Auffälligkeiten finden und mit einem sachlichen Brief beim Vermieter klären.",
+   "schritte": [
+    {
+     "titel": "Unterlagen zusammensuchen.",
+     "text": "Abrechnung, Mietvertrag, Kontoauszüge mit den Vorauszahlungen und, wenn vorhanden, die Abrechnung vom Vorjahr. Notier das Datum, an dem die Abrechnung angekommen ist."
+    },
+    {
+     "titel": "Persönliches schwärzen.",
+     "text": "Namen, Adresse und Kontonummern braucht Claude für die Prüfung nicht."
+    },
+    {
+     "titel": "Prüfen lassen.",
+     "text": "Prompt 1 ausfüllen und abschicken. Du bekommst Frist, Posten-Tabelle, Rechenweg und eine Ampel. Vergleich die Zahlen mit dem Original."
+    },
+    {
+     "titel": "Brief schreiben.",
+     "text": "Prompt 2 im selben Chat. Der Brief bittet um Einsicht in die Belege und nennt die unklaren Posten. Vor dem Absenden selbst lesen."
+    },
+    {
+     "titel": "Antwort einordnen.",
+     "text": "Prompt 3, sobald der Vermieter antwortet. Ist etwas strittig, nimm die Übersicht mit zum Mieterverein."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Abrechnung prüfen",
+     "text": "Du bist mein gründlicher Prüfer für Nebenkostenabrechnungen (Wohnraum, Deutschland). Prüfe die Abrechnung, die ich unten einfüge oder als Foto/PDF anhänge.\n\nMeine Angaben:\n- Abrechnung bei mir angekommen am: ___\n- Wohnfläche laut Mietvertrag: ___ m²\n- Vorauszahlungen, die ich im Zeitraum überwiesen habe: ___ € pro Monat, ___ Monate\n- Das steht im Mietvertrag zu Nebenkosten und Verteilerschlüssel: ___\n- Vorjahr zum Vergleich (falls vorhanden): ___\n\nArbeite in dieser Reihenfolge:\n1. FRIST: Nenne den Abrechnungszeitraum. Rechne aus, wann die 12 Monate nach Ende des Zeitraums ablaufen, und sag mir, ob die Abrechnung rechtzeitig angekommen ist. Nenne auch das Datum, bis zu dem ich spätestens Einwendungen mitteilen muss (12 Monate nach Zugang).\n2. POSTEN: Erstelle eine Tabelle: Posten | Mein Anteil in € | Verteilerschlüssel | Urteil (OK / NACHFRAGEN / GEHÖRT NICHT REIN) | Grund in einem Satz. Maßstab ist die Betriebskostenverordnung. Verwaltung, Reparaturen und Instandhaltung gehören nicht rein. Bei Hauswart und „Sonstige Kosten“ immer genau hinsehen.\n3. RECHNUNG: Rechne jeden Anteil und die Summe nach. Zeig den Rechenweg. Vergleiche Wohnfläche und Vorauszahlungen mit meinen Angaben.\n4. VORJAHR: Markiere Posten, die auffällig gestiegen sind.\n5. ERGEBNIS: Ampel (GRÜN / GELB / ROT), die 3 wichtigsten Auffälligkeiten und der Betrag, um den es geht.\n\nRegeln: Rate nicht. Wenn etwas fehlt oder unlesbar ist, frag nach oder schreib „nicht prüfbar“. Trenne klar, was sicher ist und was ich mit Belegen klären muss. Das ist keine Rechtsberatung. Sag mir, wann ich besser zum Mieterverein gehe.\n\nAbrechnung: ___",
+     "wann": "Sobald die Abrechnung da ist."
+    },
+    {
+     "titel": "Brief mit Bitte um Belegeinsicht",
+     "text": "Schreib mir aus deiner Prüfung oben einen Brief an meinen Vermieter / meine Hausverwaltung: ___ (Name).\n\nDer Brief soll:\n- die Abrechnung genau nennen (Zeitraum, Datum, Wohnung: ___)\n- um Einsicht in die Belege zu diesen Posten bitten: alle mit NACHFRAGEN oder GEHÖRT NICHT REIN\n- zu jedem dieser Posten in einem Satz sagen, was unklar ist oder warum er aus meiner Sicht nicht in die Abrechnung gehört\n- um eine korrigierte Abrechnung bitten, falls sich die Punkte bestätigen\n- eine Antwort bis zum ___ (Datum) erbitten\n\nTon: höflich, sachlich, höchstens eine Seite. Keine Drohungen. Behaupte nur, was aus der Abrechnung und meinen Angaben hervorgeht.\n\nDanach: Schreib mir in 3 Stichpunkten, was ich vor dem Absenden prüfen soll und welche Belege ich mir zuerst ansehe.",
+     "wann": "Direkt danach, im selben Chat, wenn etwas auf NACHFRAGEN oder GEHÖRT NICHT REIN steht."
+    },
+    {
+     "titel": "Antwort des Vermieters einordnen",
+     "text": "Der Vermieter hat geantwortet. Hier ist die Antwort (und, falls dabei, die Belege): ___\n\n1. Tabelle: Mein Einwand | Antwort des Vermieters | Geklärt? (JA / TEILWEISE / NEIN) | Was noch fehlt.\n2. Rechne neu: Welcher Betrag wäre nach jetzigem Stand richtig? Zeig den Rechenweg und trenne „sicher“ von „noch offen“.\n3. Gib mir eine Empfehlung: erledigt, noch einmal nachfragen oder beraten lassen. Mit Begründung in 2 Sätzen.\n4. Falls nachfragen: Schreib eine kurze, höfliche Antwort nur zu den offenen Punkten.\n5. Falls beraten lassen: Schreib mir eine Übersicht auf einer halben Seite für den Mieterverein (Zeitraum, Zugang, strittige Posten, Beträge, bisherige Schreiben, Fristen).\n\nErfinde keine Urteile oder Paragrafen. Wenn du dir bei einer Regel nicht sicher bist, sag das.",
+     "wann": "Wenn die Antwort da ist."
+    }
+   ],
+   "beispiel": "Ausgedachtes Beispiel: Abrechnung für 01.01.–31.12.2025, angekommen am 10.12.2026, also rechtzeitig. Nachzahlung: 287 €. Claude markiert „Verwaltung“ (96 €) und „Reparatur Haustür“ (74 €) mit GEHÖRT NICHT REIN und den Hauswart mit NACHFRAGEN, weil unklar ist, ob er auch repariert. Ohne die beiden Posten blieben 117 € übrig. Prompt 2 schreibt die Bitte um Belegeinsicht. Die Hausverwaltung schickt die Belege, und Prompt 3 zeigt, was noch offen ist.",
+   "check": [
+    "Zugangsdatum notiert und Frist geprüft: spätestens 12 Monate nach Ende des Zeitraums. Einwendungen gehen in der Regel bis 12 Monate nach Zugang.",
+    "Alle Summen mit dem Original verglichen und selbst nachgerechnet.",
+    "Zahlungsfrist im Blick: Frag vor dem Ablauf beim Mieterverein nach, wenn du nicht oder nur teilweise zahlen willst.",
+    "Keine Rechtsberatung: Bei größeren Beträgen oder Streit Mieterverein oder Anwalt fragen."
+   ]
+  },
+  "plannedFor": "2026-12-17T18:30:00+01:00"
  }
 ]
