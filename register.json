@@ -4600,7 +4600,7 @@
   "id": "K008",
   "type": "carousel",
   "createdAt": "2026-12-17",
-  "status": "sending",
+  "status": "scheduled",
   "series": "Claude-Prompts Teil 8",
   "slides": 8,
   "design": "v2-reel-look",
@@ -4689,6 +4689,28 @@
     "Keine Rechtsberatung: Bei größeren Beträgen oder Streit Mieterverein oder Anwalt fragen."
    ]
   },
-  "plannedFor": "2026-12-17T18:30:00+01:00"
+  "plannedFor": "2026-12-17T18:30:00+01:00",
+  "mediaCommit": "cf8916606cea181e05385b629baf052f6c434162",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 473196098,
+    "uuid": "8873407851719117332",
+    "scheduledAt": "2026-12-17T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 473196135,
+    "uuid": "5687870313114649354",
+    "scheduledAt": "2026-12-17T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 473196163,
+    "uuid": "2502293705533444024",
+    "scheduledAt": "2026-12-17T18:30:00+01:00",
+    "firstComment": true
+   }
+  }
  }
 ]
