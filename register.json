@@ -4717,7 +4717,7 @@
   "id": "R039",
   "type": "reel",
   "createdAt": "2026-12-18",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 38",
   "topic": "Gruppenchat-Zusammenfassung: exportierten Gruppenchat (Familie, Verein, Klasse) hochladen → Überblick in 5 Zeilen, Entschieden / Offen / Wartet auf mich, Termin-Tabelle, Geld & Aufgaben, Antwortvorschlag; Prompt 2 Antwort im eigenen Ton, Prompt 3 Termine als .ics-Kalenderdatei",
@@ -4792,6 +4792,34 @@
   "costUsd": 0.08,
   "sha256": "0617907fdf2ab281415bd003a4192f9ca50d9f183884cce1a60baf13f76b6829",
   "durationSec": 16.7,
-  "durationSecLinkedin": 14.7
+  "durationSecLinkedin": 14.7,
+  "mediaCommit": "9097ad7fd35d051c1a6df4dd7becc707a1eaf8ee",
+  "metricool": {
+   "postId": 474827362,
+   "uuid": "7687209454019756374",
+   "publishAt": "2026-12-18T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 474827362,
+    "scheduledAt": "2026-12-18T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 474827362,
+    "scheduledAt": "2026-12-18T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 474827550,
+    "uuid": "-2183146064342531305",
+    "scheduledAt": "2026-12-18T18:30:00+01:00"
+   }
+  }
  }
 ]
