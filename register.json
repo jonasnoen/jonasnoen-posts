@@ -4712,5 +4712,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R039",
+  "type": "reel",
+  "createdAt": "2026-12-18",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 38",
+  "topic": "Gruppenchat-Zusammenfassung: exportierten Gruppenchat (Familie, Verein, Klasse) hochladen → Überblick in 5 Zeilen, Entschieden / Offen / Wartet auf mich, Termin-Tabelle, Geld & Aufgaben, Antwortvorschlag; Prompt 2 Antwort im eigenen Ton, Prompt 3 Termine als .ics-Kalenderdatei",
+  "angle": "Aufholen in einem überlaufenden Gruppenchat (Feiertage) – wer wartet auf mich, was ist entschieden. Abgrenzung zu R011 (Mail-Postfach sortieren), R007 (Meeting-Notizen → To-dos) und R010 (eine heikle Nachricht schreiben).",
+  "hook": "Hör auf, 200 Nachrichten im Gruppenchat zu lesen.",
+  "themaQuelle": "eigenes Thema (einziges offenes Radar-Thema T29 erst ab 26.12. und nah an R038)",
+  "source": "Keine Zahlen- oder Produktbehauptungen außer: Chats lassen sich in WhatsApp über „Chat exportieren“ (ohne Medien) als .txt sichern (bekannte Funktion, Menüpfad je nach System unterschiedlich – im Guide bewusst allgemein gehalten); Claude kann Textdateien als Anhang lesen. Die „200 Nachrichten“ im Hook sind ein Beispiel, Chat, Namen und Termine im Video sind ausgedacht.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R039/reel.mp4",
+  "fileLinkedin": "reels/R039/reel_linkedin.mp4",
+  "tiktokTitle": "200 ungelesene im Gruppenchat? Claude fasst zusammen",
+  "caption": "Hör auf, 200 Nachrichten im Gruppenchat zu lesen. 📵\n\nGerade jetzt vor Weihnachten explodiert jeder Familienchat. Statt hochzuscrollen: Chat exportieren (in WhatsApp: „Chat exportieren“, ohne Medien), Datei bei Claude hochladen, Prompt drunter.\n\n👉 Überblick in 5 Zeilen\n👉 Was ist entschieden, was ist noch offen\n👉 Wer wartet auf DEINE Antwort\n👉 Alle Termine als Tabelle – und deine Antwort gleich mit\n\nSpeicher dir das für den nächsten Chat, der über Nacht 200 Nachrichten produziert. 🎄\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Gruppenchat #PromptTipps #Produktivität #JonasNoen",
+  "captionLinkedin": "Jeder kennt es: Man ist einen Tag nicht im Gruppenchat – Familie, Verein, Projekt – und findet danach Hunderte Nachrichten. Irgendwo dazwischen steht die eine Frage, die an einen selbst ging.\n\nIch habe dafür einen Claude-Prompt gebaut. Den Chat exportieren (bei WhatsApp z. B. über „Chat exportieren“, ohne Medien), die Textdatei hochladen, und Claude liefert:\n• einen Überblick in fünf Zeilen\n• was entschieden ist und was noch offen\n• wer auf meine Antwort wartet\n• alle Termine als Tabelle\n• einen Antwortvorschlag, der Entscheidungen bewusst mir überlässt\n\nZwei Dinge sind mir dabei wichtig: Claude soll nur wiedergeben, was wirklich im Chat steht, und Unklares als unklar markieren. Und: In einem Chat stehen auch die Nachrichten anderer – sehr private Unterhaltungen gehören nicht in ein KI-Tool.\n\nWie haltet ihr den Überblick in großen Gruppenchats – Stummschalten oder durchlesen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Gruppenchat-Aufholer: 200 Nachrichten in 5 Zeilen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Gruppenchat-Assistent. Ich hänge dir den Verlauf eines Gruppenchats an (exportierte .txt-Datei oder eingefügter Text). Ich habe den Überblick verloren und will in einer Minute wieder mitreden können.\n\nMEIN NAME IM CHAT: ___\nWORUM GEHT ES IN DER GRUPPE (z. B. Familie, Verein, Klassenchat, Team): ___\nAB WANN SOLL ICH AUFHOLEN (Datum oder „alles“): ___\n\nGeh so vor:\n1. ÜBERBLICK IN 5 ZEILEN: Was ist seit dem Datum passiert? Höchstens 5 Zeilen, jede Zeile ein Thema.\n2. ENTSCHIEDEN: Liste alles, was fest abgemacht ist (wer, was, wann, wo). Nur, was im Chat wirklich bestätigt wurde.\n3. NOCH OFFEN: Fragen und Pläne ohne Entscheidung – jeweils mit dem letzten Stand.\n4. WARTET AUF MICH: Jede Nachricht, die mich direkt anspricht oder auf meine Antwort wartet. Format: Wer | Was will die Person | seit wann.\n5. TERMINE: Tabelle Datum | Uhrzeit | Was | Wo | Status (fest / vorgeschlagen).\n6. GELD & AUFGABEN: Wer schuldet wem was, wer bringt was mit, wer hat welche Aufgabe übernommen.\n7. ANTWORTVORSCHLAG: Schreib mir eine kurze Antwort an die Gruppe (höchstens 4 Sätze), die alle Punkte aus „Wartet auf mich“ beantwortet. Wo ich eine Entscheidung treffen muss, setz ___ ein, statt für mich zu entscheiden.\n\nRegeln: Zitiere nichts, was nicht im Chat steht. Wenn etwas unklar oder widersprüchlich ist, schreib „unklar“ und nenne die Nachrichten, die sich widersprechen. Keine Bewertung der Personen.",
+   "hinweis": "Chat als .txt exportieren, bei Claude hochladen, Prompt drunter, Lücken füllen – du bekommst Überblick, offene Fragen, Termine und einen Antwortvorschlag."
+  },
+  "guide": {
+   "titel": "Guide: Gruppenchat aufholen in einer Minute",
+   "ziel": "Aus einem überlaufenden Gruppenchat in einer Minute herausholen, was entschieden ist, wer auf dich wartet und welche Termine anstehen – und direkt passend antworten.",
+   "schritte": [
+    {
+     "titel": "Chat exportieren.",
+     "text": "In WhatsApp gibt es im Menü des Chats die Funktion „Chat exportieren“ – wähle „ohne Medien“. Bekommst du eine ZIP-Datei, entpacke sie und nimm die .txt. Bei anderen Messengern: den relevanten Teil markieren und kopieren."
+    },
+    {
+     "titel": "Kurz aufräumen.",
+     "text": "Lösch vorher alles, was nicht zu Claude soll (sehr Privates, Gesundheitsdaten, Telefonnummern). Es sind auch die Nachrichten der anderen – sei sparsam."
+    },
+    {
+     "titel": "Prompt 1: Aufholen.",
+     "text": "Datei hochladen, Prompt 1 drunter, Name und Startdatum ausfüllen. Du bekommst Überblick, Entschieden/Offen, „Wartet auf mich“, Termine, Geld & Aufgaben und einen Antwortvorschlag."
+    },
+    {
+     "titel": "Prompt 2: Antworten wie du.",
+     "text": "Entscheidungen zu den offenen Punkten eintragen und 2–3 echte Nachrichten von dir als Stilprobe einfügen. Claude schreibt die Antwort in deinem Ton – du schickst sie selbst ab."
+    },
+    {
+     "titel": "Prompt 3: Termine in den Kalender.",
+     "text": "Claude macht aus den festen Terminen eine .ics-Datei zum Importieren und fragt die unsicheren Termine nach."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Gruppenchat-Aufholer (Haupt-Prompt)",
+     "text": "Du bist mein Gruppenchat-Assistent. Ich hänge dir den Verlauf eines Gruppenchats an (exportierte .txt-Datei oder eingefügter Text). Ich habe den Überblick verloren und will in einer Minute wieder mitreden können.\n\nMEIN NAME IM CHAT: ___\nWORUM GEHT ES IN DER GRUPPE (z. B. Familie, Verein, Klassenchat, Team): ___\nAB WANN SOLL ICH AUFHOLEN (Datum oder „alles“): ___\n\nGeh so vor:\n1. ÜBERBLICK IN 5 ZEILEN: Was ist seit dem Datum passiert? Höchstens 5 Zeilen, jede Zeile ein Thema.\n2. ENTSCHIEDEN: Liste alles, was fest abgemacht ist (wer, was, wann, wo). Nur, was im Chat wirklich bestätigt wurde.\n3. NOCH OFFEN: Fragen und Pläne ohne Entscheidung – jeweils mit dem letzten Stand.\n4. WARTET AUF MICH: Jede Nachricht, die mich direkt anspricht oder auf meine Antwort wartet. Format: Wer | Was will die Person | seit wann.\n5. TERMINE: Tabelle Datum | Uhrzeit | Was | Wo | Status (fest / vorgeschlagen).\n6. GELD & AUFGABEN: Wer schuldet wem was, wer bringt was mit, wer hat welche Aufgabe übernommen.\n7. ANTWORTVORSCHLAG: Schreib mir eine kurze Antwort an die Gruppe (höchstens 4 Sätze), die alle Punkte aus „Wartet auf mich“ beantwortet. Wo ich eine Entscheidung treffen muss, setz ___ ein, statt für mich zu entscheiden.\n\nRegeln: Zitiere nichts, was nicht im Chat steht. Wenn etwas unklar oder widersprüchlich ist, schreib „unklar“ und nenne die Nachrichten, die sich widersprechen. Keine Bewertung der Personen.",
+     "wann": "Immer, wenn du nach einem Tag Pause vor einem Berg ungelesener Nachrichten stehst."
+    },
+    {
+     "titel": "Antwort in deinem Ton",
+     "text": "Hier ist deine Zusammenfassung von eben und meine Entscheidungen zu den offenen Punkten:\n___\n\nSo schreibe ich normalerweise in dieser Gruppe (2–3 echte Nachrichten von mir als Beispiel): ___\n\n1. Schreib mir die Antwort an die Gruppe neu – in meinem Ton, so lang wie meine Beispiele, mit meinen Entscheidungen.\n2. Mach mir zusätzlich je eine kurze Einzelnachricht für jede Person aus „Wartet auf mich“, falls das besser privat geklärt wird.\n3. Wenn ich zu etwas Nein sage: formulier es freundlich, ohne lange Rechtfertigung.\n4. Gib mir am Ende eine Liste: Was muss ich nach dem Abschicken noch tun (überweisen, einkaufen, jemanden anrufen)?",
+     "wann": "Direkt nach Prompt 1, wenn du weißt, was du zu den offenen Punkten sagen willst."
+    },
+    {
+     "titel": "Termine als Kalenderdatei",
+     "text": "Nimm die Termine aus deiner Zusammenfassung (fest und vorgeschlagen):\n___\n\nMeine Zeitzone: Europe/Berlin. Erinnerung jeweils ___ vorher.\n\n1. Erstelle für jeden FESTEN Termin einen Kalendereintrag im iCalendar-Format (.ics) mit Titel, Datum, Uhrzeit, Ort und Erinnerung – alles in einem Codeblock, den ich als Datei speichern und in meinen Kalender importieren kann.\n2. Liste die nur VORGESCHLAGENEN Termine separat auf und schreib mir eine kurze Nachricht an die Gruppe, die nach einer Bestätigung fragt.\n3. Prüfe, ob sich Termine überschneiden oder zu knapp hintereinander liegen, und sag es mir.\n4. Wenn bei einem Termin Uhrzeit oder Ort fehlt, trag nichts ein, sondern sag mir, was fehlt.",
+     "wann": "Wenn im Chat mehrere Termine stecken, die du nicht abtippen willst."
+    }
+   ],
+   "beispiel": "Familienchat über die Feiertage: Prompt 1 liefert „Heiligabend bei Oma, 18 Uhr“ und „Jeder bringt einen Salat“ als entschieden, „Wer holt Opa am Bahnhof ab?“ als offen und unter „Wartet auf mich“: Mama fragt nach dem Nachtisch, Lena nach 15 € für das Geschenk. Prompt 2 schreibt: „Klar, ich bring den Nachtisch mit! Und 15 € fürs Geschenk passen – schick ich dir heute, Lena.“ Prompt 3 macht aus 24.12., 26.12. und 31.12. eine .ics-Datei.",
+   "check": [
+    "Stimmen die „entschieden“-Punkte? Bei wichtigen Dingen kurz die Originalnachricht nachlesen.",
+    "Nichts Privates oder Fremdes hochgeladen, was nicht in ein KI-Tool gehört?",
+    "Antwortvorschlag gelesen und die ___ selbst entschieden, bevor du abschickst?",
+    "Termine nach dem Import im Kalender kontrolliert (Datum, Uhrzeit, Zeitzone)?"
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3",
+  "plannedFor": "2026-12-18T18:30:00+01:00",
+  "costUsd": 0.08,
+  "sha256": "0617907fdf2ab281415bd003a4192f9ca50d9f183884cce1a60baf13f76b6829",
+  "durationSec": 16.7,
+  "durationSecLinkedin": 14.7
  }
 ]
