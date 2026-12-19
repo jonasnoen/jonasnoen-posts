@@ -4826,7 +4826,7 @@
   "id": "R040",
   "type": "reel",
   "createdAt": "2026-12-19",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "faceOffset": 115.9,
   "series": "Claude-Codes Teil 39",
@@ -4902,6 +4902,34 @@
   "plannedFor": "2026-12-19T18:30:00+01:00",
   "sha256": "2425f77a5ae63969718c80dacc377f9c4364addd9758af65d67bc458ec5962c6",
   "durationSec": 17.0,
-  "durationSecLinkedin": 14.9
+  "durationSecLinkedin": 14.9,
+  "mediaCommit": "c25f98cd337303e562517f4ee566ce2ce3397854",
+  "metricool": {
+   "postId": 476091570,
+   "uuid": "-3198747112833531808",
+   "publishAt": "2026-12-19T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 476091570,
+    "scheduledAt": "2026-12-19T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 476091570,
+    "scheduledAt": "2026-12-19T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 476091596,
+    "scheduledAt": "2026-12-19T18:30:00+01:00",
+    "uuid": "-7481509979596372098"
+   }
+  }
  }
 ]
