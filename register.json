@@ -4821,5 +4821,87 @@
     "scheduledAt": "2026-12-18T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R040",
+  "type": "reel",
+  "createdAt": "2026-12-19",
+  "status": "sending",
+  "format": "creme",
+  "faceOffset": 115.9,
+  "series": "Claude-Codes Teil 39",
+  "topic": "Versicherungs-Check: alle Versicherungen mit Beitrag, Leistungen und Laufzeit eingeben → Tabelle mit Jahreskosten, mögliche Doppelungen, mögliche Lücken (als Frage), Fristen-Reihenfolge, Fragen-Liste an Versicherer; Prompt 2 vergleicht zwei verdächtige Verträge, Prompt 3 schreibt Rückfrage oder Kündigung",
+  "angle": "Versicherungsordner zum Jahreswechsel aufräumen: was zahle ich, was ist doppelt, was fehlt vielleicht. Abgrenzung zu R021 (vergessene Abos im Kontoauszug), R008 (Vertrag vor Unterschrift) und K008 (Nebenkosten).",
+  "hook": "Dieser Prompt räumt deine Versicherungen auf.",
+  "themaQuelle": "eigenes Thema (themen/de.md: einziges offenes Thema T29 erst ab 26.12.)",
+  "source": "Geprüft am 19.12.2026: Doppelversicherung – Schaden wird insgesamt nur einmal ersetzt (§ 78 VVG), typisch z. B. zwei Haftpflicht-/Hausratverträge nach Hochzeit/Zusammenziehen, ältere Police bleibt meist bestehen, auf Kündigungsfristen achten: https://www.finanztip.de/sinnvolle-versicherungen/doppelversicherung/ . Tabelle, Beiträge, Fristen und Fragen im Video sind ausgedacht (als Beispiel markiert). Keine Zahlen- oder Produktbehauptungen über Claude.",
+  "voice": "ElevenLabs „Jonas Noen“ (74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R040/reel.mp4",
+  "fileLinkedin": "reels/R040/reel_linkedin.mp4",
+  "tiktokTitle": "Dieser Prompt räumt deine Versicherungen auf",
+  "caption": "Dieser Prompt räumt deine Versicherungen auf. 📂\n\nJahresende ist der perfekte Moment für den Versicherungsordner. Du tippst nur ab: Name, Beitrag, Leistungen, Laufzeit – Claude macht den Rest.\n\n👉 Tabelle: was du pro Jahr wirklich zahlst\n👉 Wo sich zwei Verträge doppeln könnten (z. B. zwei Haftpflichten nach dem Zusammenziehen)\n👉 Wo vielleicht eine Lücke ist – als ehrliche Frage, nicht als Verkauf\n👉 Kündigungsfristen in der richtigen Reihenfolge + Fragen an die Versicherung\n\nWichtig: Claude ersetzt keine Beratung. Erst neuen Schutz klären, dann kündigen. Speicher dir das für deinen nächsten Papierkram-Abend.\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Versicherung #Finanzen #PromptTipps #JonasNoen",
+  "captionLinkedin": "Die meisten Versicherungsordner wachsen über Jahre: ein Vertrag hier, ein Zusatz da, nach dem Zusammenziehen plötzlich zwei Haftpflichtverträge im selben Haushalt. Bei einer Doppelversicherung wird ein Schaden trotzdem nur einmal ersetzt.\n\nIch habe dafür einen Claude-Prompt gebaut. Man tippt pro Vertrag nur Name, Beitrag, Leistungen und Laufzeit ab, und Claude liefert:\n• eine Tabelle mit allen Jahresbeiträgen und der Summe\n• mögliche Doppelungen, mit dem Hinweis, was man in den Bedingungen nachlesen muss\n• mögliche Lücken – bewusst als Frage formuliert\n• die Kündigungsfristen in der richtigen Reihenfolge\n• eine Fragen-Liste für den Versicherer oder eine unabhängige Beratung\n\nClaude ersetzt dabei keine Beratung und kennt die Bedingungen nicht – es bereitet das Gespräch vor. Und: Erst neuen Schutz klären, dann den alten Vertrag beenden.\n\nWann habt ihr euren Versicherungsordner zuletzt durchgesehen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Versicherungs-Check: Kosten, Doppelungen, Lücken, Fristen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Versicherungs-Sortierer. Ich liste dir unten alle meine Versicherungen auf. Ziel: Ich will auf einen Blick sehen, was ich zahle, was sich vielleicht doppelt und wo ich noch nachfragen sollte. Du ersetzt keine Beratung – du bereitest mich darauf vor.\n\nMEINE SITUATION (Single / Paar / Familie, Kinder, Wohnung/Haus, Auto, selbstständig?): ___\nMEINE VERSICHERUNGEN (pro Zeile: Name/Art | Versicherer | Beitrag mit Zahlweise | wichtigste Leistungen/Summen | Laufzeit bzw. Ablauf | Kündigungsfrist, falls bekannt):\n___\n\nGeh so vor:\n1. TABELLE: Versicherung | Beitrag pro Jahr (alles auf Jahresbeitrag umgerechnet) | was sie abdeckt (1 Satz) | Ablauf | Kündigungsfrist. Darunter die Summe pro Jahr und pro Monat.\n2. MÖGLICHE DOPPELUNGEN: Wo könnten sich zwei Verträge überschneiden (z. B. zwei Haftpflichtverträge im selben Haushalt, Leistungen, die in einem anderen Vertrag schon enthalten sein könnten)? Pro Fund: welche Verträge, warum, und was ich in den Bedingungen nachlesen muss. Schreib immer „möglich“ – du kennst die Bedingungen nicht.\n3. MÖGLICHE LÜCKEN: Welche Risiken aus meiner Situation tauchen in der Liste gar nicht auf? Nur als Frage formulieren („Ist es Absicht, dass …?“), nichts verkaufen.\n4. FRISTEN: Sortiere alle Verträge nach dem nächsten Zeitpunkt, zu dem ich kündigen oder wechseln könnte. Fehlt eine Angabe, schreib „nachsehen“.\n5. FRAGEN-LISTE: Pro Versicherung höchstens 3 konkrete Fragen, die ich dem Versicherer oder einer unabhängigen Beratung stellen sollte.\n6. NÄCHSTE SCHRITTE: Die 3 Punkte, mit denen ich anfangen sollte, sortiert nach Wirkung.\n\nRegeln: Erfinde keine Bedingungen, Preise oder Fristen. Was du nicht weißt, markierst du als „unklar“. Empfiehl keine bestimmten Anbieter. Keine Rechts- oder Finanzberatung – bei Kündigung oder Wechsel erst neuen Schutz sichern, dann alten Vertrag beenden.",
+   "hinweis": "Alle Verträge Zeile für Zeile abtippen (Name, Beitrag, Leistungen, Laufzeit), Prompt drunter – du bekommst Tabelle, mögliche Doppelungen und Lücken, Fristen und Fragen."
+  },
+  "guide": {
+   "titel": "Guide: Versicherungsordner in einem Abend aufräumen",
+   "ziel": "Alle Versicherungen auf einen Blick sehen – Kosten pro Jahr, mögliche Doppelungen, mögliche Lücken und Fristen – und mit konkreten Fragen ins Gespräch mit dem Versicherer gehen.",
+   "schritte": [
+    {
+     "titel": "Unterlagen sammeln.",
+     "text": "Versicherungsscheine oder letzte Beitragsrechnungen raussuchen (Ordner, Mail-Postfach, Kundenportal, Kontoauszug nach Abbuchungen durchsehen)."
+    },
+    {
+     "titel": "Abtippen statt hochladen.",
+     "text": "Pro Vertrag eine Zeile: Art, Versicherer, Beitrag mit Zahlweise, wichtigste Leistungen, Ablauf, Kündigungsfrist. Vertragsnummern, Adresse und Geburtsdatum brauchst du dafür nicht – lass sie weg."
+    },
+    {
+     "titel": "Prompt 1: Überblick.",
+     "text": "Situation und Liste einfügen. Du bekommst Tabelle mit Jahreskosten, mögliche Doppelungen, mögliche Lücken (als Frage), Fristen-Reihenfolge und Fragen-Liste."
+    },
+    {
+     "titel": "Prompt 2: Verdacht prüfen.",
+     "text": "Für jede mögliche Doppelung die betreffenden Stellen aus den Bedingungen einfügen. Claude vergleicht Punkt für Punkt, was wirklich doppelt ist."
+    },
+    {
+     "titel": "Prompt 3: Nachricht schreiben.",
+     "text": "Rückfrage, Mitversicherung des Partners oder Kündigung – als kurze Nachricht. Kündige erst, wenn klar ist, dass du den Schutz nicht mehr brauchst oder anderweitig hast."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Versicherungs-Check",
+     "text": "Du bist mein Versicherungs-Sortierer. Ich liste dir unten alle meine Versicherungen auf. Ziel: Ich will auf einen Blick sehen, was ich zahle, was sich vielleicht doppelt und wo ich noch nachfragen sollte. Du ersetzt keine Beratung – du bereitest mich darauf vor.\n\nMEINE SITUATION (Single / Paar / Familie, Kinder, Wohnung/Haus, Auto, selbstständig?): ___\nMEINE VERSICHERUNGEN (pro Zeile: Name/Art | Versicherer | Beitrag mit Zahlweise | wichtigste Leistungen/Summen | Laufzeit bzw. Ablauf | Kündigungsfrist, falls bekannt):\n___\n\nGeh so vor:\n1. TABELLE: Versicherung | Beitrag pro Jahr (alles auf Jahresbeitrag umgerechnet) | was sie abdeckt (1 Satz) | Ablauf | Kündigungsfrist. Darunter die Summe pro Jahr und pro Monat.\n2. MÖGLICHE DOPPELUNGEN: Wo könnten sich zwei Verträge überschneiden (z. B. zwei Haftpflichtverträge im selben Haushalt, Leistungen, die in einem anderen Vertrag schon enthalten sein könnten)? Pro Fund: welche Verträge, warum, und was ich in den Bedingungen nachlesen muss. Schreib immer „möglich“ – du kennst die Bedingungen nicht.\n3. MÖGLICHE LÜCKEN: Welche Risiken aus meiner Situation tauchen in der Liste gar nicht auf? Nur als Frage formulieren („Ist es Absicht, dass …?“), nichts verkaufen.\n4. FRISTEN: Sortiere alle Verträge nach dem nächsten Zeitpunkt, zu dem ich kündigen oder wechseln könnte. Fehlt eine Angabe, schreib „nachsehen“.\n5. FRAGEN-LISTE: Pro Versicherung höchstens 3 konkrete Fragen, die ich dem Versicherer oder einer unabhängigen Beratung stellen sollte.\n6. NÄCHSTE SCHRITTE: Die 3 Punkte, mit denen ich anfangen sollte, sortiert nach Wirkung.\n\nRegeln: Erfinde keine Bedingungen, Preise oder Fristen. Was du nicht weißt, markierst du als „unklar“. Empfiehl keine bestimmten Anbieter. Keine Rechts- oder Finanzberatung – bei Kündigung oder Wechsel erst neuen Schutz sichern, dann alten Vertrag beenden.",
+     "wann": "Einmal im Jahr oder nach Umzug, Hochzeit, Zusammenziehen, Jobwechsel."
+    },
+    {
+     "titel": "Prompt 2 · Doppelung prüfen",
+     "text": "Hier ist der Auszug aus den Versicherungsbedingungen bzw. dem Versicherungsschein von zwei Verträgen, die du als mögliche Doppelung markiert hast:\nVERTRAG A: ___\nVERTRAG B: ___\n\nVergleich sie Punkt für Punkt in einer Tabelle: Was ist versichert | Versicherungssumme | Selbstbeteiligung | wer ist mitversichert | Besonderheiten. Sag mir dann: Überschneiden sie sich wirklich, teilweise oder gar nicht? Was würde mir fehlen, wenn ich einen davon beende? Zitiere nur, was in den Texten steht, und markiere alles Unklare.",
+     "wann": "Wenn Prompt 1 eine mögliche Doppelung markiert hat."
+    },
+    {
+     "titel": "Prompt 3 · Nachricht an den Versicherer",
+     "text": "Schreib mir eine kurze, sachliche Nachricht an meinen Versicherer ___ zum Vertrag ___ (Vertragsnummer: ___).\nAnliegen (eins auswählen): Rückfrage zu den Leistungen / Bitte um Bestätigung, ob mein Partner ___ mitversichert werden kann / Kündigung zum nächstmöglichen Zeitpunkt.\nMeine Fragen bzw. Angaben: ___\nBei einer Kündigung: Bitte um schriftliche Bestätigung mit Datum, zu dem der Vertrag endet. Höchstens 8 Sätze, höflich, ohne Floskeln.",
+     "wann": "Wenn du nachfragen, jemanden mitversichern oder kündigen willst."
+    }
+   ],
+   "beispiel": "Paar, zusammengezogen: Privathaftpflicht 65 €/Jahr, Privathaftpflicht des Partners 58 €/Jahr, Hausrat 89 €/Jahr, Handyversicherung 9 €/Monat. Claude rechnet alles auf 320 €/Jahr hoch, markiert die beiden Haftpflichtverträge als mögliche Doppelung (Frage: Ist der Partner im eigenen Vertrag schon mitversichert? Welcher Vertrag ist älter?), fragt nach, ob es Absicht ist, dass keine Absicherung für Berufsunfähigkeit auftaucht, und sortiert die Fristen: Handyversicherung zuerst prüfen. (Alle Zahlen ausgedacht.)",
+   "check": [
+    "Jeder Vertrag steht mit Jahresbeitrag in der Tabelle, die Summe stimmt (nachrechnen).",
+    "Doppelungen und Lücken sind als „möglich“ bzw. Frage markiert – nichts davon ist schon eine Entscheidung.",
+    "Fristen kommen aus deinen Unterlagen, nicht aus Claudes Vermutung.",
+    "Vor jeder Kündigung: neuer Schutz geklärt, Bestätigung schriftlich angefordert."
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "costUsd": 0.14,
+  "plannedFor": "2026-12-19T18:30:00+01:00",
+  "sha256": "2425f77a5ae63969718c80dacc377f9c4364addd9758af65d67bc458ec5962c6",
+  "durationSec": 17.0,
+  "durationSecLinkedin": 14.9
  }
 ]
