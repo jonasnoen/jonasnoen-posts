@@ -4936,7 +4936,7 @@
   "id": "R041",
   "type": "reel",
   "createdAt": "2026-12-20",
-  "status": "sending",
+  "status": "scheduled",
   "format": "experiment",
   "style": "pixel-quest",
   "series": "Claude-Codes Teil 40",
@@ -5011,6 +5011,36 @@
   "costUsd": 0.09,
   "sha256": "823e72833ca5febd56ef93535641e9e6bf7ad8ddbdfa6c8c9ad44aaf04dcbc84",
   "durationSec": 26.2,
-  "durationSecLinkedin": 23.9
+  "durationSecLinkedin": 23.9,
+  "plannedFor": "2026-12-20T18:30:00+01:00",
+  "mediaCommit": "1e609cddc3348a3fc01a853dd99942aa0665e5c8",
+  "metricool": {
+   "postId": 477244938,
+   "uuid": "1138539288169107454",
+   "publishAt": "2026-12-20T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 477244938,
+    "scheduledAt": "2026-12-20T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 477244938,
+    "scheduledAt": "2026-12-20T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 477245097,
+    "uuid": "-4827745260450725131",
+    "scheduledAt": "2026-12-20T18:30:00+01:00",
+    "file": "reels/R041/reel_linkedin.mp4"
+   }
+  }
  }
 ]
