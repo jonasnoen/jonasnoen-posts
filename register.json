@@ -4931,5 +4931,86 @@
     "uuid": "-7481509979596372098"
    }
   }
+ },
+ {
+  "id": "R041",
+  "type": "reel",
+  "createdAt": "2026-12-20",
+  "status": "sending",
+  "format": "experiment",
+  "style": "pixel-quest",
+  "series": "Claude-Codes Teil 40",
+  "topic": "Geschenke-Fristen-Retter: Geschenke und Gutscheine mit Händler, online/Laden, Datum und Käufer eingeben → Fristen-Tabelle mit Weg (Widerruf / freiwillige Rückgabe / Kulanz / Gewährleistung), wer handeln muss, Frist, Ampel, UNKLAR-Markierung, To-do-Liste; Prompt 2 Nachricht an den Händler (Widerruf, Kulanz-Anfrage, Reklamation), Prompt 3 Gutschein-Wächter mit .ics-Erinnerungen",
+  "angle": "Rückgabe/Umtausch und Gutscheine nach Weihnachten im Überblick (welcher Weg gilt, wer muss handeln). Abgrenzung zu R038 (Paket nicht angekommen), R022 (Kauf-Check vorher), R021 (Abos kündigen). Stil-Experiment pixel-quest: 8-Bit-Videospiel-Look per Code (Pixelraster, Scanlines, Pixel-Schrift Press Start 2P, eigene Pixel-Sprites), jede Phrase ein Level (Quest-Log, Level 1 Online, Level 2 Laden, Bonus, Item freigeschaltet), Wechsel per Pixel-Auflösung, Chiptune-Musik und 8-Bit-Sounds; Memoji groß im Hook als PLAYER 1, winkt im Outro.",
+  "hook": "Speicher das, bevor du ein Geschenk in den Schrank legst.",
+  "themaQuelle": "themen/de.md T29 (Themen-Radar 07.12.2026) – vorgezogen als Sonntags-Experiment, Hook „Speicher das …“ passt schon vor Weihnachten",
+  "source": "Verbraucherzentrale „Geschenke umtauschen: Das sind Ihre Rechte“ (Stand 02.12.2026, geprüft 20.12.2026): https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498 – im Laden kein Recht auf Umtausch (Kulanz); Online-Widerruf 14 Tage, Frist beginnt in der Regel mit der Lieferung, Widerrufsrecht hat die Person, die bestellt hat; Händler verlängern freiwillige Rückgabe oft bis Ende Januar (eigene Bedingungen); Gewährleistung 2 Jahre; Gutscheine ohne Vereinbarung in der Regel 3 Jahre (Fristbeginn Jahresende nach §§ 195, 199 BGB). Beispiel-Tabelle ausgedacht (10.12. + 14 Tage = 24.12., kein Feiertag). Keine Zahlen über Claude.",
+  "voice": "ElevenLabs „Jonas Noen“ (74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "keine (Stil-Experiment ohne Gesicht; Memoji groß im Hook, Mund folgt der Lautstärke; winkt im Outro)",
+  "file": "reels/R041/reel.mp4",
+  "fileLinkedin": "reels/R041/reel_linkedin.mp4",
+  "tiktokTitle": "Geschenk umtauschen: Speicher das vor Weihnachten",
+  "caption": "Speicher das, bevor du ein Geschenk in den Schrank legst. 🎮🎁\n\nNach Weihnachten tickt die Uhr – und kaum jemand weiß, welche Regel für welches Geschenk gilt.\n\n👉 Online bestellt? 14 Tage Widerruf, in der Regel ab Lieferung – aber nur für die Person, die bestellt hat.\n👉 Im Laden gekauft? Kein gesetzliches Recht auf Umtausch, nur Kulanz. Also: nachfragen.\n👉 Gutscheine: Datum drauf? Sonst gilt in der Regel eine Frist von 3 Jahren.\n\nMein Prompt baut dir daraus eine Fristen-Tabelle mit Ampel, schreibt die Nachricht an den Shop und erinnert dich an jeden Gutschein. Heute mal im 8-Bit-Look – sag mir, ob dir das gefällt!\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Weihnachten #Verbrauchertipps #PromptTipps #JonasNoen",
+  "captionLinkedin": "Nach Weihnachten landen viele Geschenke im Schrank – und die Fristen laufen weiter. Dabei gelten je nach Fall ganz unterschiedliche Regeln:\n\n• Online bestellt: 14 Tage Widerrufsrecht, in der Regel ab Lieferung – und zwar für die Person, die bestellt hat, nicht für die Beschenkten.\n• Im Laden gekauft: Es gibt kein gesetzliches Umtauschrecht. Ob umgetauscht wird, ist Kulanz des Händlers.\n• Viele Händler bieten über Weihnachten eine freiwillige Rückgabe mit verlängerter Frist an – zu ihren eigenen Bedingungen.\n• Defekte Ware fällt unter die Gewährleistung, Gutscheine ohne Vereinbarung gelten in der Regel drei Jahre.\n\nIch habe dafür einen Claude-Prompt gebaut: Man listet Geschenke und Gutscheine mit Händler, Datum und Kaufweg auf, Claude ordnet jeden Fall dem richtigen Weg zu, rechnet die Fristen nur aus den eigenen Angaben, markiert Unklares und schreibt die passende Nachricht an den Händler. Keine Rechtsberatung – aber ein sauberer Überblick.\n\nWelche Frist habt ihr schon einmal knapp verpasst?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Geschenke-Fristen-Retter: Umtausch, Rückgabe, Gutscheine (Guide mit 3 Prompts)",
+   "text": "Du bist mein Fristen-Assistent für Geschenke und Gutscheine rund um Weihnachten. Heute ist der ___.\n\nMEINE GESCHENKE / BESTELLUNGEN (pro Zeile: Was? | Händler | online oder im Laden gekauft | Kauf- bzw. Lieferdatum | wer hat bestellt/gekauft (ich oder jemand anderes) | Beleg/Bestellnummer vorhanden? | defekt oder nur unpassend?):\n___\n\nMEINE GUTSCHEINE (pro Zeile: Händler | Wert | Kaufdatum | aufgedrucktes Ablaufdatum, falls vorhanden):\n___\n\nWAS ICH ÜBER DIE HÄNDLER WEISS (Rückgabeseite, verlängerte Weihnachtsfrist, Geschenkbeleg, Umtausch nur gegen Gutschein …):\n___\n\nMach Folgendes:\n1. Fristen-Tabelle mit den Spalten: Geschenk | Weg (gesetzlicher Widerruf / freiwillige Rückgabe des Händlers / nur Kulanz / Gewährleistung bei Defekt) | Wer muss handeln | Frist bis (Datum) | Was brauche ich (Beleg, Bestellnummer, Verpackung) | Dringlichkeit ROT / GELB / GRÜN.\n2. Rechne Fristen nur aus Daten, die ich angegeben habe. Gesetzlicher Widerruf bei Online-Käufen: 14 Tage, in der Regel ab Lieferung, und nur die Person, die bestellt hat, kann widerrufen. Im Laden gibt es kein gesetzliches Umtauschrecht – nur Kulanz oder eine Zusage des Händlers. Fehlt ein Datum oder eine Händlerregel, schreib „UNKLAR – prüfen“, statt zu raten.\n3. Gutschein-Liste: Händler | Wert | gültig bis | Quelle des Datums (aufgedruckt oder Faustregel: ohne Vereinbarung in der Regel 3 Jahre) | Erinnerung 4 Wochen vorher.\n4. Sortiere alles nach Dringlichkeit und gib mir eine To-do-Liste für diese Woche (höchstens 5 Punkte).\n5. Liste am Ende, was ich beim Händler selbst nachlesen oder nachfragen muss.\n\nKeine Rechtsberatung: Bei Streit verweise auf die Verbraucherzentrale.",
+   "hinweis": "Nach der Bescherung Geschenke und Gutscheine auflisten, Prompt einfügen und die Tabelle von oben (ROT) nach unten abarbeiten."
+  },
+  "guide": {
+   "titel": "Guide: Der Geschenke-Fristen-Retter – Umtausch, Rückgabe und Gutscheine im Griff",
+   "ziel": "Nach Weihnachten für jedes Geschenk und jeden Gutschein wissen, welcher Weg gilt, wer handeln muss und bis wann – und die Nachricht an den Händler fertig haben.",
+   "schritte": [
+    {
+     "titel": "Liste machen (5 Minuten).",
+     "text": "Schreib alle Geschenke auf, die vielleicht zurück sollen: was, welcher Händler, online oder Laden, Kauf- oder Lieferdatum, wer gekauft hat, ob es einen Beleg gibt und ob es defekt oder nur unpassend ist. Dazu alle Gutscheine mit Kaufdatum und aufgedrucktem Ablaufdatum."
+    },
+    {
+     "titel": "Händlerregeln selbst nachsehen.",
+     "text": "Viele Händler bieten eine freiwillige Rückgabe für Beschenkte (z. B. mit Geschenkbeleg) und verlängern die Frist im Weihnachtsgeschäft oft bis Ende Januar – das sind aber die Bedingungen des Händlers, kein Gesetz. Schau auf der Rückgabeseite nach und gib Claude das Wichtigste mit."
+    },
+    {
+     "titel": "Prompt 1: Fristen-Tabelle.",
+     "text": "Claude sortiert jedes Geschenk in den richtigen Weg (Widerruf, freiwillige Rückgabe, Kulanz, Gewährleistung), rechnet die Fristen aus deinen Daten, markiert ROT/GELB/GRÜN und schreibt „UNKLAR – prüfen“, wo etwas fehlt."
+    },
+    {
+     "titel": "Prompt 2: Nachricht an den Händler.",
+     "text": "Für jede rote oder gelbe Zeile die passende Nachricht: Widerruf (nur die Person, die bestellt hat), freundliche Kulanz-Anfrage oder Reklamation mit Frist. Plus Kurzfassung fürs Kontaktformular und zwei Sätze für die Kasse."
+    },
+    {
+     "titel": "Prompt 3: Gutschein-Wächter.",
+     "text": "Gutscheine nach Ablaufdatum sortieren, Erinnerungen als Kalenderdatei (.ics) und Nachfragen bei auffällig kurzen Fristen. Danach: Gutscheine fotografieren und an einem Ort sammeln."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Fristen-Tabelle",
+     "text": "Du bist mein Fristen-Assistent für Geschenke und Gutscheine rund um Weihnachten. Heute ist der ___.\n\nMEINE GESCHENKE / BESTELLUNGEN (pro Zeile: Was? | Händler | online oder im Laden gekauft | Kauf- bzw. Lieferdatum | wer hat bestellt/gekauft (ich oder jemand anderes) | Beleg/Bestellnummer vorhanden? | defekt oder nur unpassend?):\n___\n\nMEINE GUTSCHEINE (pro Zeile: Händler | Wert | Kaufdatum | aufgedrucktes Ablaufdatum, falls vorhanden):\n___\n\nWAS ICH ÜBER DIE HÄNDLER WEISS (Rückgabeseite, verlängerte Weihnachtsfrist, Geschenkbeleg, Umtausch nur gegen Gutschein …):\n___\n\nMach Folgendes:\n1. Fristen-Tabelle mit den Spalten: Geschenk | Weg (gesetzlicher Widerruf / freiwillige Rückgabe des Händlers / nur Kulanz / Gewährleistung bei Defekt) | Wer muss handeln | Frist bis (Datum) | Was brauche ich (Beleg, Bestellnummer, Verpackung) | Dringlichkeit ROT / GELB / GRÜN.\n2. Rechne Fristen nur aus Daten, die ich angegeben habe. Gesetzlicher Widerruf bei Online-Käufen: 14 Tage, in der Regel ab Lieferung, und nur die Person, die bestellt hat, kann widerrufen. Im Laden gibt es kein gesetzliches Umtauschrecht – nur Kulanz oder eine Zusage des Händlers. Fehlt ein Datum oder eine Händlerregel, schreib „UNKLAR – prüfen“, statt zu raten.\n3. Gutschein-Liste: Händler | Wert | gültig bis | Quelle des Datums (aufgedruckt oder Faustregel: ohne Vereinbarung in der Regel 3 Jahre) | Erinnerung 4 Wochen vorher.\n4. Sortiere alles nach Dringlichkeit und gib mir eine To-do-Liste für diese Woche (höchstens 5 Punkte).\n5. Liste am Ende, was ich beim Händler selbst nachlesen oder nachfragen muss.\n\nKeine Rechtsberatung: Bei Streit verweise auf die Verbraucherzentrale.",
+     "wann": "Direkt nach der Bescherung, mit deiner Geschenke- und Gutscheinliste."
+    },
+    {
+     "titel": "Prompt 2 · Rückgabe-Nachricht",
+     "text": "Schreib mir für diese Zeile aus der Fristen-Tabelle eine Nachricht an den Händler:\n___ (Zeile einfügen)\n\nArt der Nachricht: ___ (Widerruf durch die Person, die bestellt hat / Bitte um freiwillige Rückgabe oder Umtausch / Reklamation wegen Defekt)\nMeine Angaben: Name ___ | Bestell- oder Belegnummer ___ | Kauf-/Lieferdatum ___ | Mein Wunsch: ___ (Geld zurück / Umtausch / Gutschein / Reparatur oder Ersatz)\n\nRegeln:\n- höflich, klar, höchstens 120 Wörter, mit Betreffzeile\n- alle Nummern und Daten nennen, um Eingangsbestätigung bitten\n- Widerruf: eindeutig schreiben, dass ich den Kaufvertrag widerrufe\n- Kulanz: freundlich fragen, nichts fordern, worauf ich kein Recht habe\n- Defekt: Mangel kurz beschreiben, Reparatur oder Ersatz wählen, eine angemessene Frist mit Datum setzen\n\nGib mir zusätzlich: eine Kurzfassung fürs Kontaktformular und zwei Sätze, die ich im Laden an der Kasse sagen kann.",
+     "wann": "Im selben Chat, für jede rote oder gelbe Zeile der Tabelle."
+    },
+    {
+     "titel": "Prompt 3 · Gutschein-Wächter",
+     "text": "Nimm die Gutschein-Liste aus deiner Fristen-Tabelle und bau mir einen Gutschein-Wächter:\n1. Tabelle sortiert nach Ablaufdatum (nächster zuerst): Händler | Wert | gültig bis | Quelle des Datums (aufgedruckt / Faustregel) | Idee, wofür ich ihn einlöse.\n2. Schreib mir den Inhalt einer Kalenderdatei (.ics) mit je einem Termin 4 Wochen und 1 Woche vor Ablauf, Titel „Gutschein ___ einlösen“, Notiz mit Händler und Wert.\n3. Markiere Gutscheine mit auffällig kurzer Frist oder unklaren Bedingungen und schreib mir dafür eine höfliche Nachfrage an den Händler (Verlängerung möglich? Restguthaben?).\n4. Zum Schluss: 3 einfache Gewohnheiten, damit ich Gutscheine nicht mehr vergesse.",
+     "wann": "Im selben Chat, wenn die Rückgaben erledigt sind."
+    }
+   ],
+   "beispiel": "Kopfhörer, online bestellt von dir, geliefert am 10.12. → gesetzlicher Widerruf, 14 Tage ab Lieferung, also bis 24.12., ROT. Pullover, von Oma im Laden gekauft → kein Recht auf Umtausch, nur Kulanz: Oma fragt mit Kassenbon nach, ob Umtausch geht und ob es Geld oder einen Gutschein gibt, GELB. Gutschein ohne Datum, gekauft 2026 → Faustregel 3 Jahre, gerechnet ab Ende des Kaufjahres, also bis 31.12.2029, Erinnerung Anfang Dezember 2029, GRÜN. (Beispiel ausgedacht.)",
+   "check": [
+    "Jede Frist stammt aus deinen eigenen Daten – „UNKLAR“-Zeilen hast du beim Händler geklärt.",
+    "Beim Online-Widerruf handelt die Person, die bestellt hat – nicht der oder die Beschenkte.",
+    "Händler-Rückgaberegeln (Geschenkbeleg, verlängerte Frist) selbst auf der Händlerseite geprüft.",
+    "Defekte Geschenke laufen über die Gewährleistung (2 Jahre), nicht über Kulanz. Bei Streit: Verbraucherzentrale."
+   ]
+  },
+  "music": "assets/music/special/chiptune-8bit.mp3 (neu, ElevenLabs Music v2.5, Mix 0.08)",
+  "costUsd": 0.09,
+  "sha256": "823e72833ca5febd56ef93535641e9e6bf7ad8ddbdfa6c8c9ad44aaf04dcbc84",
+  "durationSec": 26.2,
+  "durationSecLinkedin": 23.9
  }
 ]

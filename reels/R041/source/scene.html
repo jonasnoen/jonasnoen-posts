@@ -1,0 +1,188 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Manrope;font-weight:800;src:url(node_modules/@fontsource/manrope/files/manrope-latin-800-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:500;src:url(node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff2)}
+@font-face{font-family:Manrope;font-weight:700;src:url(node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2)}
+@font-face{font-family:Anton;src:url(node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}
+@font-face{font-family:'Instrument Serif';font-style:italic;src:url(node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2)}
+@font-face{font-family:Pixel;src:url(node_modules/@fontsource/press-start-2p/files/press-start-2p-latin-400-normal.woff2)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// ===== R041 · Stil-Experiment "pixel-quest" =====
+// 8-Bit-Videospiel-Look, komplett per Code: dunkler Bildschirm mit Pixelraster und Scanlines, Pixel-Schrift (Press Start 2P)
+// für HUD/Labels, gut lesbare Inhalte in Manrope. Jede Phrase ist ein "Level"; Wechsel per Pixel-Auflösung (Blöcke), kein Weiß.
+// Schnittstelle wie engine/reel5: setup(words) -> END, render(t) -> JPEG, CUES.
+const UI={follow1:'Folg mir für mehr',follow2:'Claude-Tipps',handle:'@jonas.noen',comment:'Kommentiere',dm:'→ Guide per DM'};
+const W=1080,H=1920,g=document.getElementById('c').getContext('2d');
+const C={bg:'#15122a',bg2:'#1f1a3a',ink:'#1d1a24',cream:'#f6efe4',v:'#8b6cf0',lav:'#b9a6ff',y:'#ffc65c',r:'#ef5a4c',gr:'#3ccf8e',mut:'#9b93b5',dim:'#2c2650'};
+let WORDS=[],END=30;
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const cl=x=>Math.min(1,Math.max(0,x));
+const Wt=i=>WORDS[Math.min(i,WORDS.length-1)].start;
+const FM=s=>`800 ${s}px Manrope`,FM7=s=>`700 ${s}px Manrope`,FP=s=>`${s}px Pixel`,FA=s=>`${s}px Anton`;
+function scaleAt(cx,cy,s,fn){g.save();g.translate(cx,cy);g.scale(s,s);g.translate(-cx,-cy);fn();g.restore();}
+function rotAt(cx,cy,a,fn){g.save();g.translate(cx,cy);g.rotate(a);g.translate(-cx,-cy);fn();g.restore();}
+// Pixel-Einblenden: in 3 harten Stufen (wirkt wie 8-Bit), kein weiches Faden
+function step(t,t0,d=.18){if(t<t0)return 0;return Math.min(1,Math.floor(((t-t0)/d)*3+1)/3);}
+function show(t,t0,fn,d=.18,dy=24){const s=step(t,t0,d);if(!s)return;g.save();g.globalAlpha*=s;g.translate(0,Math.round(dy*(1-s)/8)*8);fn();g.restore();}
+function bump(t,t0,cx,cy,fn){if(t<t0)return;const x=(t-t0)/.24;const s=x<1?[1.25,1.12,.96,1.04,1][Math.min(4,Math.floor(x*5))]:1;g.save();scaleAt(cx,cy,s,fn);g.restore();}
+// Pixel-Kasten: harte Ecken, abgestufter Rand, Schatten nach rechts unten
+function pbox(x,y,w,h,fill,edge=C.ink,px=8){g.fillStyle='rgba(0,0,0,.35)';g.fillRect(x+px*1.5,y+px*1.5,w,h);
+  g.fillStyle=edge;g.fillRect(x+px,y,w-2*px,h);g.fillRect(x,y+px,w,h-2*px);
+  g.fillStyle=fill;g.fillRect(x+px,y+px,w-2*px,h-2*px);}
+function txt(s,x,y,font,col,align='left'){g.font=font;g.fillStyle=col;g.textAlign=align;g.fillText(s,x,y);g.textAlign='left';}
+// Sprites als Zeichenketten (eigene Entwürfe)
+const PAL={k:'#1d1a24',y:'#ffc65c',o:'#e0a23a',r:'#ef5a4c',d:'#b8392e',w:'#fffdf8',c:'#f6efe4',b:'#c9a46a',n:'#8f6d3c',v:'#8b6cf0',l:'#b9a6ff',g:'#3ccf8e',e:'#249c68',s:'#9b93b5'};
+function sprite(rows,x,y,px){rows.forEach((r,j)=>{for(let i=0;i<r.length;i++){const c=PAL[r[i]];if(c){g.fillStyle=c;g.fillRect(x+i*px,y+j*px,px,px);}}});}
+const GIFT=['...r....r...','....r..r....','.....rr.....','kkkkkkkkkkkk','kyyyyrryyyyk','kyyyyrryyyyk','kkkkkkkkkkkk','.kooorrooook','.kooorrooook','.kooorrooook','.kooorrooook','.kkkkkkkkkkk'];
+const BOX=['..kkkkkkkkkk..','.kbbbbkkbbbbk.','kbbbbbkkbbbbbk','kkkkkkkkkkkkkk','kbbbbbkkbbbbbk','kbbbbbbbbbbbbk','kbbbwwwwwbbbbk','kbbbwkwkwbbbbk','kbbbwwwwwbbbbk','kbbbbbbbbbbbbk','knnnnnnnnnnnnk','kkkkkkkkkkkkkk'];
+const SHOP=['kkkkkkkkkkkkkk','krwrwrwrwrwrwk','krwrwrwrwrwrwk','kkkkkkkkkkkkkk','kcccccccccccck','kclllcccclllck','kclllcckclllck','kclllcckclllck','kccccckkccccck','kccccckyccccck','kccccckkccccck','kkkkkkkkkkkkkk'];
+const COUPON=['kkkkkkkkkkkkkkkk','kvvvvvvkvvvvvvvk','vvwwvvvkvvlllvvk','vvwwvvvkvvvvvvv.','kvvvvvvkvlllllvk','vvwwvvvkvvvvvvv.','vvwwvvvkvvlllvvk','kvvvvvvkvvvvvvvk','kkkkkkkkkkkkkkkk'];
+const HEART=['.kk.kk.','krrkrrk','krrrrrk','.krrrk.','..krk..','...k...'];
+const COIN=['.kkkk.','kyyyyk','kyokyk','kyokyk','kyyyyk','.kkkk.'];
+const CHEST=['.kkkkkkkkkkkk.','knnnnnnnnnnnnk','kbbbbbbbbbbbbk','kkkkkkyykkkkkk','knnnnnkykknnnk','kbbbbbkkkbbbbk','kbbbbbbbbbbbbk','kkkkkkkkkkkkkk'];
+
+// ---------- Memoji ----------
+const IM={};window.IMGS_READY=false;
+Promise.all(['point','point_talk','wave','wave_talk'].filter(n=>(window.AVDATA||{})[n]).map(n=>new Promise(r=>{const i=new Image();i.onload=()=>{IM[n]=i;r();};i.src=window.AVDATA[n];}))).then(()=>window.IMGS_READY=true);
+function talking(t){const E=window.ENV||[];const f=Math.round(t*(window.FPS||25));return (E[f]||0)>.32;}
+
+// ---------- Phrasen (Wortindizes aus words.json) ----------
+const PH=[
+ {a:0,b:9,label:'CLAUDE-CODES TEIL 40',lv:'PRESS START'},
+ {a:10,b:25,label:'QUEST-LOG',lv:'ERGEBNIS'},
+ {a:26,b:39,label:'LEVEL 1 · ONLINE',lv:'LEVEL 1'},
+ {a:40,b:53,label:'LEVEL 2 · LADEN',lv:'LEVEL 2'},
+ {a:54,b:64,label:'BONUS-LEVEL',lv:'BONUS'},
+ {a:65,b:72,label:'ITEM FREIGESCHALTET',lv:'GUIDE'}];
+const T0=k=>k===0?0:WORDS[PH[k].a].start-.12;
+function phraseAt(t){let k=0;for(let i=0;i<PH.length;i++){if(t>=T0(i))k=i;}return k;}
+const TF=()=>Wt(73)-.12; // "Folg" -> Outro
+
+// ---------- Hintergrund ----------
+function bg(t){g.fillStyle=C.bg;g.fillRect(0,0,W,H);
+  g.fillStyle='rgba(185,166,255,.06)';for(let x=0;x<W;x+=40)g.fillRect(x,0,2,H);for(let y=0;y<H;y+=40)g.fillRect(0,y,W,2);
+  // Sterne (Pixel), blinken in Stufen
+  for(let i=0;i<46;i++){const x=(i*397)%W,y=(i*731)%H;const on=((Math.floor(t*4)+i)%7)<5;if(!on)continue;g.fillStyle=i%5===0?C.y:'rgba(246,239,228,.55)';const s=i%3===0?8:4;g.fillRect(x-x%4,y-y%4,s,s);}
+  // Boden-Streifen unten
+  g.fillStyle=C.dim;g.fillRect(0,1760,W,160);g.fillStyle='#3a3266';for(let x=0;x<W;x+=80)g.fillRect(x+((Math.floor(t*8)*8)%80),1760,40,16);}
+function crt(){g.fillStyle='rgba(0,0,0,.16)';for(let y=0;y<H;y+=6)g.fillRect(0,y,W,2);
+  const v=g.createRadialGradient(540,960,600,540,960,1250);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.45)');g.fillStyle=v;g.fillRect(0,0,W,H);}
+// Pixel-Überblendung: Blöcke decken das Bild ab und geben das neue frei (dunkel, kein Blitz)
+function hash(i,j){const s=Math.sin(i*127.1+j*311.7)*43758.5453;return s-Math.floor(s);}
+function dissolve(t){let best=null;for(let k=1;k<PH.length;k++){const d=Math.abs(t-T0(k));if(d<.16)best=d;}{const d=Math.abs(t-TF());if(d<.16)best=d;}
+  if(best===null)return;const c=1-best/.16;const B=72;g.fillStyle=C.bg;for(let i=0;i<W/B;i++)for(let j=0;j<H/B+1;j++){if(hash(i,j)<c)g.fillRect(i*B,j*B,B,B);}}
+
+// ---------- HUD ----------
+function hud(t){const k=phraseAt(t);const lab=t>=TF()?'SPIELSTAND':PH[k].label;
+  g.font=FP(26);const lw=g.measureText(lab).width+48;pbox(56,104,lw,70,C.cream,C.ink,6);txt(lab,80,153,FP(26),C.ink);
+  // Leben oben rechts (Zier, keine Zahlen)
+  for(let i=0;i<3;i++)sprite(HEART,880+i*64,118,7);}
+function levelTitle(k,t){const p=PH[k];const t0=T0(k);show(t,t0+.02,()=>{txt(p.lv,72,330,FP(64),C.y);
+  g.fillStyle=C.y;const w=g.measureText(p.lv).width;for(let x=0;x<w;x+=24)g.fillRect(72+x,356,16,8);},.15,0);}
+
+// ---------- Szenen ----------
+function s0(t){// Hook: ganzer Satz + Memoji groß im Pixel-Rahmen
+  txt('Speicher das,',72,330,FM(96),C.cream);
+  txt('bevor du ein',72,446,FM(96),C.cream);
+  g.font=FM(96);txt('Geschenk',72,562,FM(96),C.y);const w=g.measureText('Geschenk ').width;txt('in den',72+w,562,FM(96),C.cream);
+  txt('Schrank legst.',72,678,FM(96),C.cream);
+  if(t>=Wt(8)-.05){const s=step(t,Wt(8)-.05,.2);g.fillStyle=C.r;g.fillRect(74,700,Math.round(640*s/8)*8,12);}
+  // Spieler-Rahmen
+  pbox(190,800,700,760,C.bg2,C.lav,10);
+  const im=talking(t)&&IM.point_talk?IM.point_talk:IM.point;
+  if(im){const iw=760,ih=iw*im.height/im.width;g.save();g.beginPath();g.rect(200,810,680,740);g.clip();g.drawImage(im,540-iw/2,1560-ih,iw,ih);g.restore();}
+  pbox(190,1530,700,86,C.ink,C.lav,8);txt('PLAYER 1 · JONAS',540,1588,FP(28),C.cream,'center');
+  // Geschenk-Sprite hüpft in Stufen
+  const hop=[0,-16,-24,-16][Math.floor(t*6)%4];sprite(GIFT,830,1380+hop,14);}
+const ROWS=[{it:'Kopfhörer',sub:'online · geliefert 10.12.',b:'WIDERRUF BIS 24.12.',col:C.gr,w:17},
+  {it:'Gutschein',sub:'ohne Datum · gekauft 2026',b:'GILT BIS 31.12.2029',col:C.lav,w:20},
+  {it:'Pullover',sub:'im Laden gekauft',b:'NUR KULANZ: FRAGEN',col:C.y,w:24}];
+function s1(t){levelTitle(1,t);
+  show(t,T0(1)+.08,()=>txt('Deine Fristen-Tabelle · Beispiel',74,430,FM7(36),C.mut));
+  show(t,T0(1)+.12,()=>{pbox(60,480,960,1040,C.cream,C.ink,10);
+    g.fillStyle=C.ink;g.fillRect(70,490,940,90);txt('GESCHENK',100,550,FP(26),C.y);txt('BIS WANN?',690,550,FP(26),C.y);});
+  ROWS.forEach((r,i)=>{const y=610+i*290,ta=i===0?T0(1)+.15:Wt(r.w)-.1;
+    show(t,ta,()=>{txt(r.it,100,y+70,FM(54),C.ink);txt(r.sub,100,y+122,FM7(32),'#6b6380');
+      g.font=FP(22);const bw=g.measureText(r.b).width+40;pbox(980-bw,y+150,bw,70,r.col,C.ink,6);txt(r.b,1000-bw,y+197,FP(22),C.ink);
+      if(i<2){g.fillStyle='rgba(29,26,36,.15)';for(let x=100;x<980;x+=24)g.fillRect(x,y+258,12,6);}},.15,16);});
+  show(t,Wt(24)+.3,()=>{rotAt(820,1600,-.05,()=>{pbox(600,1560,420,90,C.r,C.ink,8);txt('QUEST: LEICHT',810,1619,FP(26),C.cream,'center');});});}
+function s2(t){levelTitle(2,t);
+  show(t,T0(2)+.06,()=>txt('Online bestellt?',74,450,FM(72),C.cream));
+  sprite(BOX,80,520,22);
+  // 14 Tage als Pixel-Leiste
+  show(t,Wt(28)-.1,()=>{txt('14 TAGE',460,610,FP(52),C.gr);txt('Widerruf ab Lieferung',460,680,FM7(40),C.cream);});
+  const t14=Wt(28)-.05;if(t>=t14){const n=Math.min(14,Math.floor((t-t14)/.1)+1);for(let i=0;i<14;i++){g.fillStyle=i<n?C.gr:C.dim;g.fillRect(80+i*66,820,54,54);}
+    txt('TAG 1',80,920,FP(20),C.mut);txt('TAG 14',940,920,FP(20),C.mut,'right');}
+  // Wer darf?
+  show(t,Wt(34)-.1,()=>{pbox(60,1000,460,470,C.cream,C.ink,10);txt('BESTELLT',100,1075,FP(28),C.ink);
+    g.fillStyle=C.gr;g.fillRect(100,1110,90,90);g.strokeStyle=C.ink;g.lineWidth=14;g.beginPath();g.moveTo(118,1155);g.lineTo(140,1180);g.lineTo(175,1130);g.stroke();
+    txt('darf',100,1280,FM(48),C.ink);txt('widerrufen',100,1340,FM(48),C.ink);},.15,16);
+  show(t,Wt(38)-.1,()=>{pbox(560,1000,460,470,C.cream,C.ink,10);txt('BESCHENKT',600,1075,FP(28),C.ink);
+    g.fillStyle=C.r;g.fillRect(600,1110,90,90);g.strokeStyle=C.ink;g.lineWidth=14;g.beginPath();g.moveTo(620,1130);g.lineTo(670,1180);g.moveTo(670,1130);g.lineTo(620,1180);g.stroke();
+    txt('nur, wenn der',600,1280,FM(40),C.ink);txt('Shop es anbietet',600,1336,FM(40),C.ink);},.15,16);
+  show(t,Wt(39)+.1,()=>txt('Quelle: Verbraucherzentrale',74,1560,FM7(30),C.mut));}
+const ASK=['Umtausch auf Kulanz?','Bis wann?','Geld zurück oder Gutschein?'];
+function s3(t){levelTitle(3,t);
+  show(t,T0(3)+.06,()=>txt('Im Laden gekauft?',74,450,FM(72),C.cream));
+  sprite(SHOP,80,510,26);
+  // Stempel
+  if(t>=Wt(43)-.05){const x=cl((t-Wt(43)+.05)/.16);const s=x<1?1.4-.4*Math.floor(x*4)/4:1;g.save();scaleAt(700,690,s,()=>rotAt(700,690,-.08,()=>{
+    g.strokeStyle=C.r;g.lineWidth=10;g.strokeRect(470,600,460,180);g.lineWidth=4;g.strokeRect(486,616,428,148);
+    txt('KEIN RECHT',700,680,FP(36),C.r,'center');txt('AUF UMTAUSCH',700,740,FP(30),C.r,'center');}));g.restore();}
+  show(t,Wt(47)-.1,()=>{pbox(60,900,960,560,C.cream,C.ink,10);
+    g.fillStyle=C.v;g.fillRect(70,910,940,96);txt('Claude: Frag im Laden nach',100,975,FM(44),'#fff');},.15,16);
+  ASK.forEach((a,i)=>{show(t,Wt(52)-.25+i*.22,()=>{const y=1090+i*120;sprite(COIN,100,y-44,9);txt(a,180,y+4,FM(46),C.ink);},.12,10);});
+  show(t,Wt(53)+.2,()=>txt('Defekt? Dann gilt die Gewährleistung.',74,1560,FM7(34),C.mut));}
+function s4(t){levelTitle(4,t);
+  show(t,T0(4)+.06,()=>txt('+ Gutscheine & Nachricht',74,450,FM(64),C.cream));
+  // Gutschein
+  const tc=Wt(55)-.1;if(t>=tc){const hop=[0,-12,0,0][Math.floor((t-tc)*6)%4];pbox(70,540+hop,480,200,C.v,C.ink,10);g.fillStyle=C.ink;for(let y=560;y<720;y+=32)g.fillRect(400,y+hop,8,18);txt('GUTSCHEIN',100,620+hop,FP(30),'#fff');txt('Geschenk',100,690+hop,FM(44),C.cream);sprite(COIN,430,600+hop,14);}
+  show(t,Wt(57)-.05,()=>{pbox(600,540,420,200,C.cream,C.ink,8);txt('ABLAUF',630,600,FP(24),C.v);txt('Datum drauf?',630,660,FM(40),C.ink);txt('Sonst: 3 Jahre',630,712,FM7(34),'#6b6380');},.15,12);
+  // Nachricht
+  show(t,Wt(60)-.15,()=>{pbox(60,860,960,700,C.cream,C.ink,10);g.fillStyle=C.ink;g.fillRect(70,870,940,90);
+    txt('NACHRICHT AN DEN SHOP',100,930,FP(26),C.y);
+    const L=['Hallo, hiermit widerrufe ich','meine Bestellung Nr. ___','vom ___. Bitte bestätigen','Sie den Eingang und …'];
+    const n=Math.min(L.length*24,Math.floor((t-Wt(60)+.15)/.022));let left=n;
+    L.forEach((l,i)=>{const s=l.slice(0,Math.max(0,Math.min(l.length,left)));left-=24;g.save();if(i>=2)g.filter='blur(5px)';txt(s,100,1040+i*84,FM(44),C.ink);g.restore();});
+    if(Math.floor(t*3)%2===0)g.fillStyle=C.v,g.fillRect(100,1360,24,44);
+    g.font=FP(24);const bw=g.measureText('SENDEN ▸').width+50;pbox(980-bw,1440,bw,80,C.gr,C.ink,6);txt('SENDEN ▸',1005-bw,1492,FP(24),C.ink);},.15,16);}
+function s5(t){levelTitle(5,t);
+  show(t,T0(5)+.06,()=>txt('Der komplette Guide',74,450,FM(72),C.cream));
+  sprite(CHEST,240,560,42);
+  // Strahlen aus der Truhe
+  const on=Math.floor(t*6)%2;g.fillStyle=on?C.y:'#ffe2a6';[[530,500],[400,520],[660,520],[300,600],[760,600]].forEach(([x,y],i)=>g.fillRect(x-8,y-(i%2?20:40),16,i%2?24:40));
+  ['PROMPT 1 · FRISTEN-TABELLE','PROMPT 2 · RÜCKGABE-NACHRICHT','PROMPT 3 · GUTSCHEIN-WÄCHTER'].forEach((n,i)=>{show(t,T0(5)+.2+i*.16,()=>{pbox(80,940+i*110,920,92,[C.cream,'#efe6f9','#e3d8fb'][i],C.ink,6);txt(n,120,1000+i*110,FP(24),C.ink);},.12,10);});}
+const SC=[s0,s1,s2,s3,s4,s5];
+
+function promptCta(t){if(window.NO_PROMPT_CTA)return;const ts=Wt(66)-.1;if(t<ts)return;bump(t,ts,540,1420,()=>{
+  pbox(70,1360,940,130,C.cream,C.r,10);
+  g.font=FM(42);txt(UI.comment,110,1440,FM(42),C.ink);const w1=g.measureText(UI.comment+' ').width;
+  g.font=FA(68);txt('PROMPT',110+w1,1448,FA(68),C.r);const w2=g.measureText('PROMPT ').width;
+  txt(UI.dm,110+w1+w2,1438,FM(36),C.ink);});}
+function outro(t,t0){const m=step(t,t0+.4,.3);
+  if(m>0){const im=talking(t)&&IM.wave_talk?IM.wave_talk:IM.wave;if(im){g.save();g.beginPath();g.rect(0,0,W,760);g.clip();const w=560,h=w*im.height/im.width;g.drawImage(im,540-w/2,860-h*m,w,h);g.restore();}}
+  show(t,t0+.15,()=>{pbox(100,740,880,500,C.cream,C.ink,12);txt('SPIELSTAND GESPEICHERT',540,830,FP(26),C.v,'center');
+    txt(UI.follow1,540,950,FM(70),C.ink,'center');txt(UI.follow2,540,1070,FM(96),C.v,'center');txt(UI.handle,540,1170,FM(52),C.ink,'center');},.2,16);}
+
+window.loopNeeded=()=>null;window.setLoop=()=>Promise.resolve();window.avatarPlan=()=>[];
+function frame(t){g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.filter='none';bg(t);
+  const tf=TF();
+  if(t<tf){const k=phraseAt(t);SC[k](t);}
+  else{SC[5](tf-.01);g.fillStyle='rgba(21,18,42,.82)';g.fillRect(0,0,W,H);outro(t,tf);}
+  promptCta(t);hud(t);dissolve(t);crt();}
+function buildCues(){const q=[];const add=(t,n,v)=>{q.push({t:Math.max(0,t),name:n,vol:v||1});};
+  add(0,'impact',.9);add(.05,'levelup',.5);
+  for(let k=1;k<PH.length;k++)add(T0(k)-.12,'whoosh',.3);add(TF()-.12,'whoosh',.3);
+  for(let k=1;k<PH.length;k++)add(T0(k)+.02,'coin',.45);
+  ROWS.forEach((r,i)=>add(i===0?T0(1)+.15:Wt(r.w)-.1,'pop',.4));add(Wt(24)+.3,'stamp',.45);
+  for(let i=0;i<14;i++)add(Wt(28)-.05+i*.1,'click',.22);add(Wt(34)-.1,'ding',.35);add(Wt(38)-.1,'pop',.4);
+  add(Wt(43)-.05,'stamp',.6);add(Wt(47)-.1,'pop',.4);ASK.forEach((_,i)=>add(Wt(52)-.25+i*.22,'coin',.35));
+  add(Wt(55)-.1,'pop',.4);add(Wt(57)-.05,'ding',.3);add(Wt(60)-.15,'typing',.35);
+  add(T0(5)+.05,'levelup',.5);add(Wt(66)-.1,'impact',.55);add(TF()+.1,'outro',.6);
+  q.sort((a,b)=>a.t-b.t);const out=[];for(const c of q){if(!out.some(o=>o.name===c.name&&Math.abs(o.t-c.t)<.09))out.push(c);}return out;}
+window.setup=(words)=>{WORDS=words;END=WORDS[WORDS.length-1].end+1.8;window.CUES=buildCues();return END;};
+window.render=(t)=>{frame(t);return g.canvas.toDataURL('image/jpeg',.9);};
+</script></body></html>
