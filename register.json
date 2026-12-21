@@ -5042,5 +5042,86 @@
     "file": "reels/R041/reel_linkedin.mp4"
    }
   }
+ },
+ {
+  "id": "R042",
+  "type": "reel",
+  "createdAt": "2026-12-21",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 41",
+  "topic": "Excel-Formel-Helfer: Spalten, Beispielzeilen und Ziel in normalen Worten eingeben → fertige Formel zum Reinkopieren, Erklärung pro Formelteil, von Hand nachgerechneter Test, Stolperfallen; Prompt 2 Fehlersuche (#WERT!, #NV …), Prompt 3 kleine Auswertung mit Kontrollzeile",
+  "angle": "Tabellen-Formeln beschreiben statt googeln. Neu im Register (kein Eintrag zu Excel/Tabellen). Abgrenzung zu R021 (Abos im Kontoauszug finden) und K008 (Abrechnung prüfen): hier baut Claude die Formel, gerechnet wird in der eigenen Tabelle.",
+  "hook": "Hör auf, Excel-Formeln zu googeln.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Microsoft Support (abgerufen 21.12.2026): SUMMEWENNS – Summenbereich zuerst, dann Kriterienbereich;Kriterium, Trennzeichen Semikolon (https://support.microsoft.com/de-de/excel/functions/sumifs-function); XVERWEIS laut Microsoft nicht in Excel 2016/2019 (https://support.microsoft.com/de-de/office/xverweis-funktion-b7fd680e-6d10-43e6-84f9-88eae8bf5929) – deshalb fragt der Prompt nach der Version. Ungleich lange Bereiche in SUMMEWENNS → #WERT!. Tabelle im Video ist ausgedacht, Summe nachgerechnet (42,30 + 27,50 + 35,20 = 105,00).",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R042/reel.mp4",
+  "fileLinkedin": "reels/R042/reel_linkedin.mp4",
+  "tiktokTitle": "Nie wieder Excel-Formeln googeln: Claude schreibt sie",
+  "caption": "Hör auf, Excel-Formeln zu googeln. 📊\n\nDu kennst das: drei Foren, zwei Videos, und am Ende steht trotzdem #WERT! in der Zelle. Beschreib Claude lieber deine Tabelle in ganz normalen Worten.\n\n👉 „A = Datum, B = Kategorie, C = Betrag“\n👉 „Ich will wissen, wie viel ich für Essen ausgegeben habe“\n👉 Zurück kommt die fertige Formel – mit Erklärung und einem Test zum Nachrechnen\n\nUnd wenn Excel meckert? Dafür gibt’s im Guide einen eigenen Prompt, der erst die Ursache sucht und dann repariert.\n\nSpeicher dir das für deine nächste Tabelle. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Excel #ExcelTipps #PromptTipps #JonasNoen",
+  "captionLinkedin": "Die meisten Excel-Probleme sind keine Formel-Probleme, sondern Übersetzungs-Probleme: Man weiß genau, was rauskommen soll – nur nicht, wie die Funktion heißt.\n\nIch habe dafür einen Claude-Prompt gebaut. Man beschreibt die Spalten, gibt drei Beispielzeilen und das Ziel in normalen Worten an. Zurück kommen:\n• die fertige Formel, passend zu Excel-Version und Sprache\n• eine Erklärung, ein Satz pro Formelteil\n• ein von Hand nachgerechneter Test mit den Beispielzeilen\n• die typischen Stolperfallen, etwa Zahlen, die als Text gespeichert sind\n\nDer Test ist für mich der wichtigste Teil. Auch eine KI-Formel kann falsch sein, und eine falsche Summe sieht genauso sauber aus wie eine richtige. Deshalb: erst mit wenigen Zeilen prüfen, dann auf die ganze Tabelle anwenden. Und bei vertraulichen Daten reichen veränderte Beispielzeilen völlig aus.\n\nWelche Formel schlagt ihr jedes Mal wieder nach?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Excel-Formel-Helfer: Formel, Erklärung und Test (Guide mit 3 Prompts)",
+   "text": "Du bist mein Excel-Helfer. Ich beschreibe dir meine Tabelle, du schreibst mir die passende Formel – so, dass ich sie nur noch reinkopieren muss.\n\nMEIN PROGRAMM (z. B. Excel für Microsoft 365, Excel 2019, Google Sheets, LibreOffice): ___\nSPRACHE DER FORMELN (Deutsch oder Englisch): ___\nMEINE SPALTEN (z. B. A = Datum, B = Kategorie, C = Betrag in Euro): ___\nDATEN STEHEN IN ZEILE ___ BIS ZEILE ___\n3 BEISPIELZEILEN (Namen und echte Zahlen gern verändern): ___\nDAS SOLL RAUSKOMMEN (in ganz normalen Worten): ___\nIN DIESE ZELLE SOLL DIE FORMEL: ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn dir etwas fehlt oder mein Ziel zwei Bedeutungen haben kann, frag zuerst nach – höchstens 3 Fragen auf einmal. Rate nicht.\n2. FORMEL: Eine fertige Formel in einem Codeblock, mit den richtigen Spalten und Zeilen und den passenden Trennzeichen (Semikolon in deutschem Excel, Komma in englischem). Nimm nur Funktionen, die es in meinem Programm gibt.\n3. ERKLÄRUNG: Zerleg die Formel in ihre Teile, ein Satz pro Teil, ohne Fachwörter.\n4. TEST: Rechne das Ergebnis für meine Beispielzeilen Schritt für Schritt von Hand nach und schreib hin, welche Zahl in Excel erscheinen muss.\n5. STOLPERFALLEN: Nenne höchstens 3 Dinge in meiner Tabelle, die das Ergebnis verfälschen können (z. B. Zahlen als Text, Leerzeichen, leere Zellen), und wie ich sie prüfe.\n6. RUNTERZIEHEN: Sag mir, ob ich die Formel nach unten oder rechts ziehen kann und welche Bereiche ich dafür mit $ festsetzen muss.\n\nRegeln: Die einfachste Formel gewinnt. Wenn es ohne Hilfsspalte zu kompliziert wird, schlag eine Hilfsspalte vor. Erfinde keine Funktionen.",
+   "hinweis": "Spalten, drei Beispielzeilen und dein Ziel eintragen – du bekommst die fertige Formel, eine Erklärung und einen Test zum Nachrechnen."
+  },
+  "guide": {
+   "titel": "Guide: Nie wieder Excel-Formeln googeln",
+   "ziel": "In normalen Worten beschreiben, was deine Tabelle können soll – und eine fertige, geprüfte Formel zurückbekommen, die du auch verstehst.",
+   "schritte": [
+    {
+     "titel": "Tabelle beschreiben.",
+     "text": "Schreib auf, was in welcher Spalte steht und in welchen Zeilen deine Daten liegen. Drei Beispielzeilen reichen. Bei vertraulichen Tabellen änderst du Namen und Zahlen vorher."
+    },
+    {
+     "titel": "Prompt 1: Formel holen.",
+     "text": "Programm, Sprache, Spalten und Ziel eintragen. Die Version ist wichtig: XVERWEIS gibt es laut Microsoft zum Beispiel nicht in Excel 2016 und 2019."
+    },
+    {
+     "titel": "Testen, bevor du vertraust.",
+     "text": "Kopier die Formel in deine Tabelle und vergleich das Ergebnis mit dem Test von Claude. Probier sie erst mit wenigen Zeilen, dann mit allen."
+    },
+    {
+     "titel": "Prompt 2: Fehler finden.",
+     "text": "Zeigt die Zelle #WERT!, #NV oder eine komische Zahl? Kopier Formel und Meldung in Prompt 2. Claude sucht erst die Ursache und repariert dann."
+    },
+    {
+     "titel": "Prompt 3: Auswertung bauen.",
+     "text": "Aus einer Formel wird eine kleine Übersicht, die mit neuen Zeilen mitrechnet – inklusive Kontrollzeile."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Formel-Helfer (Haupt-Prompt)",
+     "text": "Du bist mein Excel-Helfer. Ich beschreibe dir meine Tabelle, du schreibst mir die passende Formel – so, dass ich sie nur noch reinkopieren muss.\n\nMEIN PROGRAMM (z. B. Excel für Microsoft 365, Excel 2019, Google Sheets, LibreOffice): ___\nSPRACHE DER FORMELN (Deutsch oder Englisch): ___\nMEINE SPALTEN (z. B. A = Datum, B = Kategorie, C = Betrag in Euro): ___\nDATEN STEHEN IN ZEILE ___ BIS ZEILE ___\n3 BEISPIELZEILEN (Namen und echte Zahlen gern verändern): ___\nDAS SOLL RAUSKOMMEN (in ganz normalen Worten): ___\nIN DIESE ZELLE SOLL DIE FORMEL: ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn dir etwas fehlt oder mein Ziel zwei Bedeutungen haben kann, frag zuerst nach – höchstens 3 Fragen auf einmal. Rate nicht.\n2. FORMEL: Eine fertige Formel in einem Codeblock, mit den richtigen Spalten und Zeilen und den passenden Trennzeichen (Semikolon in deutschem Excel, Komma in englischem). Nimm nur Funktionen, die es in meinem Programm gibt.\n3. ERKLÄRUNG: Zerleg die Formel in ihre Teile, ein Satz pro Teil, ohne Fachwörter.\n4. TEST: Rechne das Ergebnis für meine Beispielzeilen Schritt für Schritt von Hand nach und schreib hin, welche Zahl in Excel erscheinen muss.\n5. STOLPERFALLEN: Nenne höchstens 3 Dinge in meiner Tabelle, die das Ergebnis verfälschen können (z. B. Zahlen als Text, Leerzeichen, leere Zellen), und wie ich sie prüfe.\n6. RUNTERZIEHEN: Sag mir, ob ich die Formel nach unten oder rechts ziehen kann und welche Bereiche ich dafür mit $ festsetzen muss.\n\nRegeln: Die einfachste Formel gewinnt. Wenn es ohne Hilfsspalte zu kompliziert wird, schlag eine Hilfsspalte vor. Erfinde keine Funktionen.",
+     "wann": "Immer, wenn du weißt, was rauskommen soll, aber nicht, welche Formel das kann."
+    },
+    {
+     "titel": "Der Fehler-Finder",
+     "text": "Meine Formel funktioniert nicht wie erwartet. Finde die Ursache, bevor du etwas umbaust.\n\nDIE FORMEL (genau aus der Zelle kopiert): ___\nDAS ZEIGT DIE ZELLE (z. B. #WERT!, #NV, #NAME?, #BEZUG!, 0 oder eine falsche Zahl): ___\nDAS HÄTTE ICH ERWARTET: ___\nMEINE SPALTEN UND 3 BEISPIELZEILEN: ___\nPROGRAMM UND SPRACHE: ___\n\n1. Erklär mir in einem Satz, was diese Fehlermeldung bzw. dieses Ergebnis bedeutet.\n2. Nenne die wahrscheinlichsten Ursachen, sortiert nach Wahrscheinlichkeit – höchstens 3. Prüfe dabei: gleich lange Bereiche, Trennzeichen, Funktionsname in meiner Sprache, gibt es die Funktion in meiner Version, Zahlen oder Datum als Text, Leerzeichen, verrutschte Bezüge nach dem Runterziehen.\n3. Gib mir zu jeder Ursache einen Mini-Test, den ich in einer leeren Zelle machen kann (z. B. =ISTZAHL(C2)), und sag, welches Ergebnis was bedeutet.\n4. Schreib die korrigierte Formel und markiere, was du geändert hast.\n5. Wenn du dir nicht sicher bist, sag es und frag nach dem Ergebnis der Mini-Tests, statt zu raten.",
+     "wann": "Wenn die Zelle eine Fehlermeldung, eine 0 oder eine unplausible Zahl zeigt."
+    },
+    {
+     "titel": "Von der Formel zur Übersicht",
+     "text": "Die Formel stimmt. Jetzt bau mir daraus eine kleine Auswertung, die sich mit neuen Zeilen mitrechnet.\n\nMEINE SPALTEN: ___\nMEINE FORMEL VON EBEN: ___\nDAS WILL ICH REGELMÄSSIG SEHEN (z. B. Summe pro Kategorie, pro Monat, höchster Posten): ___\nPROGRAMM UND SPRACHE: ___\n\n1. Zeichne mir den Aufbau als Tabelle: Welche Überschrift und welche Formel kommt in welche Zelle?\n2. Schreib jede Formel einzeln in einen Codeblock. Statt fester Wörter in Anführungszeichen soll sie auf eine Zelle verweisen, damit ich die Kategorie einfach austauschen kann.\n3. Erklär mir, wie ich meine Daten so anlege, dass neue Zeilen automatisch mitgerechnet werden.\n4. Bau eine Kontrollzeile ein: Die Summe aller Kategorien muss die Gesamtsumme ergeben. Zeig mir, was dort steht, wenn etwas fehlt.\n5. Falls eine Pivot-Tabelle für mein Ziel einfacher wäre, sag es ehrlich und gib mir die Klick-Schritte.",
+     "wann": "Wenn die erste Formel stimmt und du die Auswertung regelmäßig brauchst."
+    }
+   ],
+   "beispiel": "Haushaltsbuch: A = Datum, B = Kategorie, C = Betrag, Daten in Zeile 2 bis 6. Ziel: „Wie viel hab ich insgesamt für Essen ausgegeben?“ Prompt 1 liefert =SUMMEWENNS(C2:C6;B2:B6;\"Essen\") und rechnet nach: 42,30 + 27,50 + 35,20 = 105,00 €. Später steht #WERT! in der Zelle, weil jemand den zweiten Bereich auf B2:B5 verkürzt hat – Prompt 2 findet die ungleich langen Bereiche. Prompt 3 baut daraus eine Übersicht mit einer Zeile pro Kategorie und einer Kontrollsumme.",
+   "check": [
+    "Stimmt das Ergebnis der Formel mit dem nachgerechneten Test überein?",
+    "Umfasst der Bereich wirklich alle Zeilen – auch die, die du später ergänzt hast?",
+    "Passen Trennzeichen und Funktionsnamen zu deiner Excel-Sprache?",
+    "Bei Tabellen für Steuer, Rechnungen oder Arbeit: eine Stichprobe selbst nachgerechnet und keine vertraulichen Daten eingefügt?"
+   ]
+  },
+  "plannedFor": "2026-12-21T18:30:00+01:00",
+  "costUsd": 0.15,
+  "music": "assets/music/groove-115.mp3",
+  "sha256": "6f8e33a2446940d637bd16828249b6c166364fcff4122b19a8de9d4021fa8480",
+  "durationSec": 18.2,
+  "durationSecLinkedin": 16.1
  }
 ]
