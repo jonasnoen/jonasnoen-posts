@@ -5047,7 +5047,7 @@
   "id": "R042",
   "type": "reel",
   "createdAt": "2026-12-21",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 41",
   "topic": "Excel-Formel-Helfer: Spalten, Beispielzeilen und Ziel in normalen Worten eingeben → fertige Formel zum Reinkopieren, Erklärung pro Formelteil, von Hand nachgerechneter Test, Stolperfallen; Prompt 2 Fehlersuche (#WERT!, #NV …), Prompt 3 kleine Auswertung mit Kontrollzeile",
@@ -5122,6 +5122,34 @@
   "music": "assets/music/groove-115.mp3",
   "sha256": "6f8e33a2446940d637bd16828249b6c166364fcff4122b19a8de9d4021fa8480",
   "durationSec": 18.2,
-  "durationSecLinkedin": 16.1
+  "durationSecLinkedin": 16.1,
+  "mediaCommit": "df538378341c5eaf5ecf7ee3476004a2c0f0cdec",
+  "metricool": {
+   "postId": 478947926,
+   "uuid": "-1274711436502153639",
+   "publishAt": "2026-12-21T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 478947926,
+    "scheduledAt": "2026-12-21T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 478947926,
+    "scheduledAt": "2026-12-21T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 478947970,
+    "uuid": "901086599100320588",
+    "scheduledAt": "2026-12-21T18:30:00+01:00"
+   }
+  }
  }
 ]
