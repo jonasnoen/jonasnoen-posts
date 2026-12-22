@@ -5151,5 +5151,87 @@
     "scheduledAt": "2026-12-21T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "R043",
+  "type": "reel",
+  "createdAt": "2026-12-22",
+  "status": "sending",
+  "format": "creme",
+  "series": "Claude-Codes Teil 42",
+  "topic": "Reste-Retter: Reste aus Kühlschrank und Vorrat abtippen (was ist da, was ist offen/seit wann, Zeit, Personen, Geräte) → 3 Gerichte nur aus den Resten plus Grundzutaten, Reihenfolge „was zuerst weg muss“ nach eigenen Angaben, Einkaufs-Minimum; Prompt 2 Schritt-für-Schritt-Rezept, Prompt 3 Reste-Wochenplan",
+  "angle": "Reste verwerten statt Wochenplan mit Einkauf. Abgrenzung zu K003 (Wochen-Essensplan + Einkaufsliste, Planung vorwärts) und R036 (Festessen-Regieplan): hier wird nur verkocht, was schon da ist, mit Verbrauchs-Reihenfolge.",
+  "hook": "Wirf deine Reste nicht weg. Gib sie Claude.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Verbraucherzentrale, Stand 01.12.2026 (abgerufen 22.12.2026): MHD = Hersteller garantiert Qualität des ungeöffneten Produkts, danach oft noch genießbar – „Sehen, Riechen und Schmecken“; Verbrauchsdatum („zu verbrauchen bis“) = letzter Tag, danach nicht mehr essen; nach dem Öffnen gilt das MHD nicht mehr (https://www.verbraucherzentrale.de/wissen/lebensmittel/auswaehlen-zubereiten-aufbewahren/mindesthaltbarkeitsdatum-mhd-ist-nicht-gleich-verbrauchsdatum-13452). Claude kann Fotos lesen; der Prompt arbeitet aber mit den Angaben des Nutzers und beurteilt keine Haltbarkeit. Reste, Gerichte und Reihenfolge im Video sind ein ausgedachtes Beispiel.",
+  "voice": "Ausweichlösung: ElevenLabs lehnte am 22.12. jede Generierung ab (Fehler 411 „Query rejected by admin query settings“, nichts berechnet). Stattdessen Jonas' eigener HeyGen-Stimmklon „Teil1_RawCut_Claude_4K“ (aus seinem Raw Cut), heygen-voice-1, 1 Generation, Originaltempo (Klon spricht schon zügig, 1,15 hätte < 15 s ergeben); Wort-Zeiten aus den HeyGen-Zeitstempeln",
+  "lipsync": "HeyGen Lipsync (speed) statt veed-lipsync (ElevenLabs gesperrt); HeyGen verlangt eine Tonspur im Video, deshalb Gesichtsspur mit unterlegter Stimme hochgeladen; eingebranntes HeyGen-Wasserzeichen unten rechts mit Pixeln aus facebase.mp4 überdeckt",
+  "file": "reels/R043/reel.mp4",
+  "fileLinkedin": "reels/R043/reel_linkedin.mp4",
+  "tiktokTitle": "Reste nicht wegwerfen: Claude macht 3 Gerichte draus",
+  "caption": "Wirf deine Reste nicht weg. Gib sie Claude. 🥦\n\nHalber Becher Sahne, ein Brokkoli, der schon gelb wird, vier Kartoffeln – und keine Idee. Tipp einfach ab, was noch da ist und was schon offen ist.\n\n👉 Claude sortiert zuerst: Was muss heute weg, was hält noch?\n👉 Dann 3 Gerichte nur aus deinen Resten plus Salz, Öl & Co.\n👉 Und wenn wirklich was fehlt: höchstens 2 Dinge zum Einkaufen\n\nIm Guide gibt's noch zwei Prompts dazu: einen fürs Schritt-für-Schritt-Rezept und einen Reste-Plan für die nächsten Tage. Ehrlich bleibt's trotzdem: Ob etwas noch gut ist, entscheidest du – ansehen, riechen, und „zu verbrauchen bis“ ernst nehmen.\n\nSpeicher dir das für die Tage nach den Feiertagen. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Resteverwertung #Kochen #PromptTipps #JonasNoen",
+  "captionLinkedin": "Rund um die Feiertage landet bei vielen mehr im Kühlschrank, als gegessen wird. Das Problem ist selten der Wille, sondern die Idee: Was mache ich aus einem halben Becher Sahne, einem Brokkoli und vier Kartoffeln?\n\nIch habe dafür einen Claude-Prompt gebaut, der nur mit dem arbeitet, was schon da ist. Man tippt ab (oder fotografiert), was noch da ist, was schon offen ist und wie viel Zeit man hat. Zurück kommen:\n• eine Reihenfolge „zuerst verbrauchen“ – nach den eigenen Angaben, mit kurzer Begründung\n• drei Gerichte, die genau diese Reste aufbrauchen\n• ein Einkaufs-Minimum von höchstens zwei Dingen, oft gar keins\n\nWichtig ist mir die Grenze: Claude sieht und riecht nichts. Ob ein Lebensmittel noch gut ist, entscheidet man selbst. Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum, ein abgelaufenes Verbrauchsdatum („zu verbrauchen bis“) dagegen schon – so steht es auch bei der Verbraucherzentrale. Der Prompt erfindet deshalb keine Haltbarkeiten.\n\nWas ist euer Standard-Gericht, wenn nur noch Reste da sind?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Reste-Retter: 3 Gerichte aus dem, was noch da ist (Guide mit 3 Prompts)",
+   "text": "Du bist mein Reste-Koch. Ich will heute nichts wegwerfen und möglichst nichts einkaufen. Koch nur mit dem, was ich habe.\n\nWAS NOCH DA IST (Kühlschrank, Vorrat, Tiefkühler – mit Menge, gern auch als Foto): ___\nWAS SCHON OFFEN IST ODER BALD WEG MUSS (seit wann offen, was auf der Packung steht, wie es aussieht): ___\nGRUNDZUTATEN, DIE IMMER DA SIND (z. B. Salz, Pfeffer, Öl, Mehl, Zwiebeln): ___\nWIE VIEL ZEIT ICH HABE / FÜR WIE VIELE PERSONEN: ___\nGERÄTE (Herd, Ofen, Heißluftfritteuse, Mikrowelle …): ___\nDAS ESSE ICH NICHT / ALLERGIEN: ___\n\nGeh so vor:\n1. REIHENFOLGE: Sortiere meine Reste nach „zuerst verbrauchen“ – nur nach meinen Angaben (offen seit, Datum, Zustand). Schreib zu jedem Punkt einen kurzen Grund. Bei Lebensmitteln mit „zu verbrauchen bis“, das abgelaufen ist, sag klar: nicht mehr essen. Wenn dir eine Angabe fehlt, frag nach statt zu raten.\n2. DREI GERICHTE: Schlag 3 Gerichte vor, die vor allem die Reste von oben aufbrauchen. Pro Gericht: Name, welche Reste es verbraucht, welche Grundzutaten es braucht, Zeit, und ein Satz, warum es passt.\n3. EINKAUFS-MINIMUM: Wenn einem Gericht nur eine Kleinigkeit fehlt, nenn sie – höchstens 2 Dinge insgesamt. Sonst schreib „nichts einkaufen“.\n4. WAS ÜBRIG BLEIBT: Sag mir, welche Reste danach noch da sind und wie ich sie bis morgen aufbewahre.\n\nAusgabe: zuerst die Reihenfolge als Liste, dann die 3 Gerichte als Tabelle (Gericht | verbraucht | Zeit), dann Einkaufs-Minimum und Rest-Hinweis. Keine Haltbarkeits-Zahlen erfinden – im Zweifel: ansehen, riechen, und lieber wegwerfen.",
+   "hinweis": "Abtippen oder fotografieren, was noch da ist und was offen ist – du bekommst die Verbrauchs-Reihenfolge, 3 Gerichte und höchstens 2 Dinge zum Einkaufen."
+  },
+  "guide": {
+   "titel": "Guide: Reste retten statt wegwerfen",
+   "ziel": "Aus dem, was gerade im Kühlschrank und Vorrat liegt, schnell drei passende Gerichte machen – in der richtigen Reihenfolge und fast ohne Einkauf.",
+   "schritte": [
+    {
+     "titel": "Bestandsaufnahme (2 Minuten).",
+     "text": "Kühlschrank, Vorrat und Tiefkühler durchgehen und aufschreiben, was da ist – mit ungefährer Menge. Ein Foto vom offenen Kühlschrank geht auch, aber Packungen mit Datum lieber abtippen."
+    },
+    {
+     "titel": "Offenes markieren.",
+     "text": "Schreib dazu, was schon offen ist und seit wann, und was auf der Packung steht. Merke: Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum; ein abgelaufenes „zu verbrauchen bis“ schon. Nach dem Öffnen gilt das MHD nicht mehr."
+    },
+    {
+     "titel": "Prompt 1: Reihenfolge + 3 Gerichte.",
+     "text": "Angaben einsetzen. Claude sortiert nach deinen Angaben, was zuerst weg muss, und schlägt 3 Gerichte vor, die genau diese Reste verbrauchen."
+    },
+    {
+     "titel": "Prompt 2: Rezept Schritt für Schritt.",
+     "text": "Ein Gericht auswählen und dir das Rezept mit Mengen, Zeiten und Ersatz-Zutaten schreiben lassen."
+    },
+    {
+     "titel": "Prompt 3: Reste-Plan für die nächsten Tage.",
+     "text": "Was danach noch übrig ist, auf die nächsten Mahlzeiten verteilen – inklusive was du besser einfrierst."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Reste-Retter",
+     "text": "Du bist mein Reste-Koch. Ich will heute nichts wegwerfen und möglichst nichts einkaufen. Koch nur mit dem, was ich habe.\n\nWAS NOCH DA IST (Kühlschrank, Vorrat, Tiefkühler – mit Menge, gern auch als Foto): ___\nWAS SCHON OFFEN IST ODER BALD WEG MUSS (seit wann offen, was auf der Packung steht, wie es aussieht): ___\nGRUNDZUTATEN, DIE IMMER DA SIND (z. B. Salz, Pfeffer, Öl, Mehl, Zwiebeln): ___\nWIE VIEL ZEIT ICH HABE / FÜR WIE VIELE PERSONEN: ___\nGERÄTE (Herd, Ofen, Heißluftfritteuse, Mikrowelle …): ___\nDAS ESSE ICH NICHT / ALLERGIEN: ___\n\nGeh so vor:\n1. REIHENFOLGE: Sortiere meine Reste nach „zuerst verbrauchen“ – nur nach meinen Angaben (offen seit, Datum, Zustand). Schreib zu jedem Punkt einen kurzen Grund. Bei Lebensmitteln mit „zu verbrauchen bis“, das abgelaufen ist, sag klar: nicht mehr essen. Wenn dir eine Angabe fehlt, frag nach statt zu raten.\n2. DREI GERICHTE: Schlag 3 Gerichte vor, die vor allem die Reste von oben aufbrauchen. Pro Gericht: Name, welche Reste es verbraucht, welche Grundzutaten es braucht, Zeit, und ein Satz, warum es passt.\n3. EINKAUFS-MINIMUM: Wenn einem Gericht nur eine Kleinigkeit fehlt, nenn sie – höchstens 2 Dinge insgesamt. Sonst schreib „nichts einkaufen“.\n4. WAS ÜBRIG BLEIBT: Sag mir, welche Reste danach noch da sind und wie ich sie bis morgen aufbewahre.\n\nAusgabe: zuerst die Reihenfolge als Liste, dann die 3 Gerichte als Tabelle (Gericht | verbraucht | Zeit), dann Einkaufs-Minimum und Rest-Hinweis. Keine Haltbarkeits-Zahlen erfinden – im Zweifel: ansehen, riechen, und lieber wegwerfen.",
+     "wann": "Wenn du vor dem Kühlschrank stehst und keine Idee hast."
+    },
+    {
+     "titel": "Prompt 2 · Rezept Schritt für Schritt",
+     "text": "Ich nehme Gericht ___ aus deiner Liste. Schreib mir das Rezept Schritt für Schritt für ___ Personen:\n1. Zutatenliste nur aus meinen Resten und Grundzutaten, mit Mengen.\n2. Schritte, nummeriert, jeder Schritt ein Satz, mit Zeit und Hitze (z. B. „mittlere Hitze, 5 Minuten“).\n3. Was ich parallel machen kann, damit es schneller geht.\n4. Woran ich erkenne, dass es fertig ist.\n5. Ein Ersatz, falls mir eine Zutat doch fehlt.\nWenn eine Rest-Zutat nicht reicht, sag es vor Schritt 1.",
+     "wann": "Direkt danach, für das Gericht, das du kochen willst."
+    },
+    {
+     "titel": "Prompt 3 · Reste-Plan",
+     "text": "Ich habe nach dem Kochen noch diese Reste übrig: ___\nIn den nächsten ___ Tagen esse ich zu Hause: ___ (z. B. Mo Abend, Di Mittag)\nBau mir einen kleinen Reste-Plan:\n1. Tabelle: Tag | Mahlzeit | welche Reste | Gericht (kurz).\n2. Was ich besser einfriere und wie (Portionen, beschriften).\n3. Eine Mini-Einkaufsliste, nur wenn sie Reste rettet (höchstens 5 Dinge).\nHalte dich an meine Angaben zu offen/Datum und erfinde keine Haltbarkeiten. Was nach meinen Angaben schon kritisch ist, kommt an Tag 1.",
+     "wann": "Wenn nach dem Kochen noch etwas übrig ist oder nach Feiertagen viel da ist."
+    }
+   ],
+   "beispiel": "Da sind: 1 Brokkoli (wird schon gelb), ½ Becher Sahne (offen seit Montag), 4 Kartoffeln, 3 Eier, ein Stück Käse; 20 Minuten Zeit, 2 Personen, Herd und Ofen. Claude sortiert: Sahne zuerst, dann Brokkoli, Eier/Käse/Kartoffeln danach – und schlägt Kartoffel-Brokkoli-Auflauf, Frittata und Brokkoli-Cremesuppe vor. Einkauf: nichts. (Ausgedachtes Beispiel.)",
+   "check": [
+    "Riecht oder sieht etwas komisch aus? Weg damit – egal, was Claude vorschlägt.",
+    "„Zu verbrauchen bis“ abgelaufen? Nicht mehr essen.",
+    "Allergien und No-Gos im Prompt angegeben?",
+    "Passen Zeit und Geräte zu deinem Abend?"
+   ]
+  },
+  "faceOffset": 193.4,
+  "plannedFor": null,
+  "costUsd": null,
+  "music": "assets/music/lofi-105.mp3",
+  "sha256": "1200af6ae1a1a9af613ddf40e676f1cc9fd77d8ece9fc31d536f5c24f4348ec7",
+  "durationSec": 16.4,
+  "durationSecLinkedin": 12.9
  }
 ]
