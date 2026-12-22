@@ -5156,7 +5156,7 @@
   "id": "R043",
   "type": "reel",
   "createdAt": "2026-12-22",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "series": "Claude-Codes Teil 42",
   "topic": "Reste-Retter: Reste aus Kühlschrank und Vorrat abtippen (was ist da, was ist offen/seit wann, Zeit, Personen, Geräte) → 3 Gerichte nur aus den Resten plus Grundzutaten, Reihenfolge „was zuerst weg muss“ nach eigenen Angaben, Einkaufs-Minimum; Prompt 2 Schritt-für-Schritt-Rezept, Prompt 3 Reste-Wochenplan",
@@ -5227,11 +5227,40 @@
    ]
   },
   "faceOffset": 193.4,
-  "plannedFor": null,
+  "plannedFor": "2026-12-22T18:40:00+01:00",
   "costUsd": null,
   "music": "assets/music/lofi-105.mp3",
   "sha256": "1200af6ae1a1a9af613ddf40e676f1cc9fd77d8ece9fc31d536f5c24f4348ec7",
   "durationSec": 16.4,
-  "durationSecLinkedin": 12.9
+  "durationSecLinkedin": 12.9,
+  "mediaCommit": "2628f14b24961358de4abbc9b2c1b92d4eb3e70c",
+  "metricool": {
+   "postId": 480908570,
+   "uuid": "9017737902143851681",
+   "publishAt": "2026-12-22T18:40:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 480908570,
+    "scheduledAt": "2026-12-22T18:40:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 480908570,
+    "scheduledAt": "2026-12-22T18:40:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 480908962,
+    "scheduledAt": "2026-12-22T18:40:00+01:00",
+    "uuid": "1111685184614387092"
+   }
+  },
+  "planNote": "18:40 statt 18:30: Reel war erst um 18:27 fertig (ElevenLabs-Ausfall), 18:30 wäre zu knapp gewesen."
  }
 ]
