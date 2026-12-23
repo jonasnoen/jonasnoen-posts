@@ -5262,5 +5262,86 @@
    }
   },
   "planNote": "18:40 statt 18:30: Reel war erst um 18:27 fertig (ElevenLabs-Ausfall), 18:30 wäre zu knapp gewesen."
+ },
+ {
+  "id": "R044",
+  "type": "reel",
+  "createdAt": "2026-12-23",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 43",
+  "topic": "Budget-Planer 2027: Netto-Einkommen, feste Kosten, Jahreskosten, typische Ausgaben und Sparziel eingeben → Monatsplan-Tabelle (Fixkosten, Rücklage, Sparrate, zum Ausgeben, nachrechenbar), Ausgaben-Töpfe, Wochenbudget, ehrlicher Check; Prompt 2 Monats-Check Plan vs. echt mit Ampel und Anpassung, Prompt 3 Alltags-Setup (Daueraufträge, Sonntags-Routine, Jahreskosten-Kalender)",
+  "angle": "Neues Jahr, neues Budget: Plan vorwärts für 2027 plus monatlicher Soll-Ist-Vergleich. Abgrenzung zu R021 (vergessene Abos finden), R040 (Versicherungen aufräumen), R042 (Excel-Formel fürs Haushaltsbuch, nur Formel) und K007 (Jahresziele allgemein): hier entsteht der komplette Geld-Plan mit Wochenbudget.",
+  "hook": "Dieser Prompt baut dein Budget für 2027.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produkt- oder Rechtsaussagen. Beispielzahlen im Video ausgedacht und nachgerechnet: 1.170 + 240 + 90 + 900 = 2.400 €; 900 × 12 ÷ 52 = 207,69 ≈ 208 €; Monats-Check 452 − 400 = +52, 118 − 150 = −32, 121 − 120 = +1; Vorschlag 430 + 120 = 400 + 150.",
+  "voice": "Jonas Noen (ElevenLabs-Klon), eleven_v4, Tempo 1,15, Pausen gekürzt; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt, an Pausenschnitte angepasst)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R044/reel.mp4",
+  "fileLinkedin": "reels/R044/reel_linkedin.mp4",
+  "tiktokTitle": "Dein Budget für 2027 – Claude baut den Plan",
+  "caption": "Dieser Prompt baut dein Budget für 2027. 💶\n\nDas Geld ist am 20. schon weg und du weißt nicht mal, wohin? Dann fehlt dir kein Sparwille, sondern ein Plan, der zu deinen echten Zahlen passt.\n\n👉 Einkommen, feste Kosten und typische Ausgaben eintippen\n👉 Claude rechnet den Monatsplan: Fixkosten, Rücklage, Sparrate, zum Ausgeben – jede Rechnung zum Nachprüfen\n👉 Dazu dein Wochenbudget, damit du mitten im Monat weißt, was noch geht\n\nUnd jeden Monat vergleicht Prompt 2 Plan und echte Ausgaben – mit Ampel und neuem Vorschlag.\n\nSpeicher dir das, bevor der Januar losgeht. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Budget #Finanzen #PromptTipps #JonasNoen",
+  "captionLinkedin": "Die meisten Budgets scheitern nicht am Willen, sondern daran, dass sie nie mit echten Zahlen gerechnet wurden – und dass Jahreskosten wie die Kfz-Versicherung im Plan einfach fehlen.\n\nIch habe dafür einen Claude-Prompt gebaut. Man gibt Netto-Einkommen, feste Kosten, Jahreskosten, typische Ausgaben und ein Sparziel ein. Zurück kommen:\n• ein Monatsplan, bei dem jede Rechnung sichtbar ist und die Summe genau das Einkommen ergibt\n• eine monatliche Rücklage für Jahreskosten\n• Ausgaben-Töpfe plus ein Wochenbudget\n• ein ehrlicher Hinweis, wenn der Plan nicht aufgeht\n\nDer wichtigste Teil kommt danach: Ein zweiter Prompt vergleicht jeden Monat Plan und echte Ausgaben und schlägt neue Beträge vor. Ein Budget ist kein Vorsatz, sondern ein Entwurf, der sich anpassen darf. Wichtig: Namen, IBAN und Kontonummern vorher entfernen – für den Plan reichen die Beträge.\n\nFührt ihr ein festes Budget – oder schaut ihr erst am Monatsende aufs Konto?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Budget-Planer 2027: Monatsplan, Wochenbudget und Monats-Check (Guide mit 3 Prompts)",
+   "text": "Du bist mein Budget-Coach. Bau mir aus meinen Zahlen einen ehrlichen Monatsplan für 2027, den ich wirklich durchhalten kann.\n\nMEIN NETTO-EINKOMMEN PRO MONAT (alle Quellen, auch unregelmäßige): ___\nFESTE KOSTEN PRO MONAT (Miete, Strom, Internet, Handy, Versicherungen, Abos, Kredite, Mobilität – mit Betrag): ___\nKOSTEN, DIE NUR EIN- BIS ZWEIMAL IM JAHR KOMMEN (z. B. Kfz-Versicherung, Jahresabos, Geschenke, Urlaub – mit Betrag und Monat): ___\nTYPISCHE AUSGABEN IM MONAT, SO GUT ICH ES WEISS (Lebensmittel, Tanken, Freizeit, Essen gehen, Kleidung …): ___\nMEIN SPARZIEL (Betrag pro Monat oder wofür ich spare): ___\nWAS MIR WICHTIG IST UND NICHT GESTRICHEN WIRD: ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn eine Zahl fehlt oder unklar ist, frag zuerst nach – höchstens 3 Fragen. Erfinde keine Beträge.\n2. MONATSPLAN als Tabelle: Einkommen, Fixkosten (Summe), Rücklage für Jahreskosten (Summe der Jahreskosten ÷ 12), Sparrate, zum Ausgeben. Zeig jede Rechnung, damit ich sie nachprüfen kann. Die Summe muss genau mein Einkommen ergeben.\n3. AUSGABEN-TÖPFE: Teil den Betrag „zum Ausgeben“ auf meine typischen Ausgaben auf, realistisch nach meinen Angaben, plus ein Puffer-Topf für Unvorhergesehenes.\n4. WOCHENBUDGET: Rechne aus, wie viel ich pro Woche frei ausgeben kann (Monatsbetrag × 12 ÷ 52), gerundet auf ganze Euro.\n5. EHRLICHER CHECK: Wenn mein Plan nicht aufgeht (Ausgaben + Sparziel > Einkommen), sag es klar und mach 2–3 konkrete Vorschläge, wo ich ansetzen könnte – ohne zu streichen, was mir wichtig ist.\n6. DREI REGELN für den Alltag, die zu meinem Plan passen (z. B. Sparrate per Dauerauftrag am Gehaltstag).\n\nRegeln: Rechne sauber und runde erst am Ende. Keine Anlage- oder Steuerberatung, keine Produktempfehlungen. Wenn etwas eine Schätzung ist, schreib „geschätzt“ dazu.",
+   "hinweis": "Einkommen, feste Kosten, Jahreskosten und typische Ausgaben eintragen – du bekommst einen nachrechenbaren Monatsplan mit Wochenbudget."
+  },
+  "guide": {
+   "titel": "Guide: Dein Budget für 2027 in 15 Minuten",
+   "ziel": "Aus deinen echten Zahlen einen Monatsplan mit Sparrate und Wochenbudget bauen – und ihn jeden Monat mit einem kurzen Check nachjustieren.",
+   "schritte": [
+    {
+     "titel": "Zahlen sammeln.",
+     "text": "Netto-Einkommen, feste Kosten mit Betrag und alle Kosten, die nur ein- oder zweimal im Jahr kommen. Die typischen Ausgaben darfst du schätzen – ein Blick in die letzten zwei Kontoauszüge hilft. Namen, IBAN und Kontonummern lässt du weg."
+    },
+    {
+     "titel": "Prompt 1: Monatsplan bauen.",
+     "text": "Claude rechnet Fixkosten, Rücklage für Jahreskosten, Sparrate und den Betrag zum Ausgeben – jede Rechnung sichtbar. Prüf, ob die Summe genau dein Einkommen ergibt."
+    },
+    {
+     "titel": "Wochenbudget festlegen.",
+     "text": "Monatsbetrag zum Ausgeben × 12 ÷ 52. Diese eine Zahl merkst du dir – damit weißt du mitten im Monat, was noch geht."
+    },
+    {
+     "titel": "Prompt 2: Monats-Check.",
+     "text": "Am Monatsende Plan und echte Ausgaben pro Topf eintragen. Claude zeigt Differenzen mit Ampel und schlägt neue Beträge vor, die wieder aufgehen."
+    },
+    {
+     "titel": "Prompt 3: Alltag einrichten.",
+     "text": "Daueraufträge am Gehaltstag, eine 5-Minuten-Routine für sonntags und ein Kalender für Jahreskosten – auf einer Seite zum Speichern."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Der Budget-Planer (Haupt-Prompt)",
+     "text": "Du bist mein Budget-Coach. Bau mir aus meinen Zahlen einen ehrlichen Monatsplan für 2027, den ich wirklich durchhalten kann.\n\nMEIN NETTO-EINKOMMEN PRO MONAT (alle Quellen, auch unregelmäßige): ___\nFESTE KOSTEN PRO MONAT (Miete, Strom, Internet, Handy, Versicherungen, Abos, Kredite, Mobilität – mit Betrag): ___\nKOSTEN, DIE NUR EIN- BIS ZWEIMAL IM JAHR KOMMEN (z. B. Kfz-Versicherung, Jahresabos, Geschenke, Urlaub – mit Betrag und Monat): ___\nTYPISCHE AUSGABEN IM MONAT, SO GUT ICH ES WEISS (Lebensmittel, Tanken, Freizeit, Essen gehen, Kleidung …): ___\nMEIN SPARZIEL (Betrag pro Monat oder wofür ich spare): ___\nWAS MIR WICHTIG IST UND NICHT GESTRICHEN WIRD: ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn eine Zahl fehlt oder unklar ist, frag zuerst nach – höchstens 3 Fragen. Erfinde keine Beträge.\n2. MONATSPLAN als Tabelle: Einkommen, Fixkosten (Summe), Rücklage für Jahreskosten (Summe der Jahreskosten ÷ 12), Sparrate, zum Ausgeben. Zeig jede Rechnung, damit ich sie nachprüfen kann. Die Summe muss genau mein Einkommen ergeben.\n3. AUSGABEN-TÖPFE: Teil den Betrag „zum Ausgeben“ auf meine typischen Ausgaben auf, realistisch nach meinen Angaben, plus ein Puffer-Topf für Unvorhergesehenes.\n4. WOCHENBUDGET: Rechne aus, wie viel ich pro Woche frei ausgeben kann (Monatsbetrag × 12 ÷ 52), gerundet auf ganze Euro.\n5. EHRLICHER CHECK: Wenn mein Plan nicht aufgeht (Ausgaben + Sparziel > Einkommen), sag es klar und mach 2–3 konkrete Vorschläge, wo ich ansetzen könnte – ohne zu streichen, was mir wichtig ist.\n6. DREI REGELN für den Alltag, die zu meinem Plan passen (z. B. Sparrate per Dauerauftrag am Gehaltstag).\n\nRegeln: Rechne sauber und runde erst am Ende. Keine Anlage- oder Steuerberatung, keine Produktempfehlungen. Wenn etwas eine Schätzung ist, schreib „geschätzt“ dazu.",
+     "wann": "Einmal zum Start – und immer, wenn sich Einkommen oder Fixkosten ändern."
+    },
+    {
+     "titel": "Der Monats-Check",
+     "text": "Monats-Check: Vergleich meinen Plan mit dem, was ich wirklich ausgegeben habe.\n\nMEIN PLAN (die Tabelle aus Prompt 1 oder die Töpfe mit Betrag): ___\nECHTE AUSGABEN DIESEN MONAT (pro Topf, abgetippt oder grob zusammengezählt – Namen, IBAN und Kontonummern vorher entfernen): ___\nBESONDERHEITEN DIESEN MONAT (z. B. Reparatur, Geburtstag, Urlaub): ___\n\n1. Tabelle: Topf | Plan | Echt | Differenz | Ampel (grün = im Plan, gelb = bis 10 % drüber, rot = mehr als 10 % drüber). Rechne jede Differenz vor.\n2. Gesamtbilanz: Habe ich mehr oder weniger ausgegeben als geplant, und ist die Sparrate geschafft?\n3. Die 2 größten Abweichungen: Woran lag es vermutlich (nach meinen Angaben, nicht geraten)? War es eine Ausnahme oder ein Muster?\n4. Anpassung für nächsten Monat: Schlag neue Beträge pro Topf vor, die zusammen wieder genau den Betrag „zum Ausgeben“ ergeben. Wenn ein Topf jeden Monat überzogen wird, sag ehrlich, dass der Plan dort unrealistisch ist.\n5. Ein Satz Motivation, ohne Schönfärberei.",
+     "wann": "Am Ende jedes Monats, mit deinen echten Ausgaben."
+    },
+    {
+     "titel": "Das Alltags-Setup",
+     "text": "Mach meinen Budget-Plan alltagstauglich.\n\nMEIN PLAN (Tabelle aus Prompt 1, ggf. angepasst nach Prompt 2): ___\nWIE ICH BEZAHLE (Karte, bar, Handy, mehrere Konten?): ___\nMEIN GEHALTSTAG: ___\n\n1. Geld-Fluss: Schlag mir vor, welche Daueraufträge ich am Gehaltstag einrichte (Sparrate, Rücklage für Jahreskosten), mit Betrag und Zweck als Liste zum Abhaken.\n2. Wochen-Routine: eine 5-Minuten-Checkliste für jeden Sonntag (Was prüfe ich? Was trage ich ein?).\n3. Jahreskosten-Kalender: Tabelle Monat | Kostenpunkt | Betrag | aus der Rücklage bezahlt? – für alle Jahreskosten, die ich genannt habe.\n4. Notfall-Regel: Was mache ich, wenn das Wochenbudget am Mittwoch weg ist? 3 konkrete Schritte.\n5. Fasse alles auf eine Seite zusammen, die ich mir ausdrucken oder als Notiz speichern kann.",
+     "wann": "Direkt nach dem ersten Plan, damit er ohne Willenskraft läuft."
+    }
+   ],
+   "beispiel": "Netto 2.400 € im Monat. Fixkosten 1.170 € (Miete 850, Strom 110, Handy und Internet 60, Versicherungen 90, Mobilität 60), Rücklage für Jahreskosten 90 €, Sparrate 240 €, bleiben 900 € zum Ausgeben – das sind 900 × 12 ÷ 52 ≈ 208 € pro Woche. Im Monats-Check zeigt sich: Lebensmittel 452 statt 400 € (+52), Freizeit 118 statt 150 € (−32). Vorschlag für Februar: Lebensmittel 430 €, Freizeit 120 € – die Summe bleibt bei 900 €. (Alle Zahlen ausgedacht.)",
+   "check": [
+    "Ergibt die Summe aus Fixkosten, Rücklage, Sparrate und „zum Ausgeben“ genau dein Einkommen?",
+    "Sind alle Jahreskosten in der Rücklage drin (Versicherungen, Jahresabos, Geschenke, Urlaub)?",
+    "Rechnungen stichprobenartig selbst nachgerechnet?",
+    "Keine Namen, IBAN oder Kontonummern eingefügt – Beträge reichen?"
+   ]
+  },
+  "costUsd": 0.16,
+  "plannedFor": "2026-12-23T18:30:00+01:00",
+  "music": "assets/music/groove-115.mp3",
+  "sha256": "2247816c7736d25603cec73fa62567694d4f051d82c59b7bae4f21dc0ce03055",
+  "durationSec": 19.4,
+  "durationSecLinkedin": 17.5
  }
 ]
