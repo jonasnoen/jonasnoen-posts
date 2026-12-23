@@ -5267,7 +5267,7 @@
   "id": "R044",
   "type": "reel",
   "createdAt": "2026-12-23",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 43",
   "topic": "Budget-Planer 2027: Netto-Einkommen, feste Kosten, Jahreskosten, typische Ausgaben und Sparziel eingeben → Monatsplan-Tabelle (Fixkosten, Rücklage, Sparrate, zum Ausgeben, nachrechenbar), Ausgaben-Töpfe, Wochenbudget, ehrlicher Check; Prompt 2 Monats-Check Plan vs. echt mit Ampel und Anpassung, Prompt 3 Alltags-Setup (Daueraufträge, Sonntags-Routine, Jahreskosten-Kalender)",
@@ -5342,6 +5342,34 @@
   "music": "assets/music/groove-115.mp3",
   "sha256": "2247816c7736d25603cec73fa62567694d4f051d82c59b7bae4f21dc0ce03055",
   "durationSec": 19.4,
-  "durationSecLinkedin": 17.5
+  "durationSecLinkedin": 17.5,
+  "mediaCommit": "79917dc3a8eee6586cc247e49cd2a044a48e9331",
+  "metricool": {
+   "postId": 482808008,
+   "uuid": "-3181621765268946650",
+   "publishAt": "2026-12-23T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 482808008,
+    "scheduledAt": "2026-12-23T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 482808008,
+    "scheduledAt": "2026-12-23T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 482808376,
+    "uuid": "5321663870919592256",
+    "scheduledAt": "2026-12-23T18:30:00+01:00"
+   }
+  }
  }
 ]
