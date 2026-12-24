@@ -5371,5 +5371,99 @@
     "scheduledAt": "2026-12-23T18:30:00+01:00"
    }
   }
+ },
+ {
+  "id": "K009",
+  "type": "carousel",
+  "createdAt": "2026-12-24",
+  "status": "sending",
+  "series": "Claude-Prompts Teil 9",
+  "slides": 8,
+  "design": "v2-reel-look",
+  "topic": "Notfall-Ordner für die Familie: Claude interviewt dich mit 12 Fragen (Kontakte, Gesundheit, Wohnen, Verträge, Bank/Versicherungen, Digitales, Dokumente) → Ordner-Plan mit Kapiteln und Seiten, Lücken-Tabelle DA / FEHLT / KLÄREN, Nachmittags-Plan; Prompt 2 Notfall-Blatt (Seite 1) + Nachricht an die Vertrauensperson, Prompt 3 Jahres-Update",
+  "angle": "Ruhige Tage zwischen den Jahren: einmal festhalten, wo was liegt und wen man anruft – ohne Passwörter, ohne Rechtsberatung. Abgrenzung zu R040 (Versicherungen nach Kosten aufräumen), R030 (Daten im Netz), K006 (Technik-Anleitung für Eltern) und R034 (Arzttermin-Spickzettel): hier entsteht die Gesamt-Mappe für andere, mit Lücken-Liste.",
+  "hook": "Bau deiner Familie einen Notfall-Ordner.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produkt- oder Rechtsaussagen mit Zahlen. Rechtliche Dokumente (Vollmacht, Patientenverfügung, Testament) werden bewusst nur als ‚vorhanden? wo?‘ erfasst, mit Hinweis auf Fachleute. Beispiel (Lena, blauer Ordner) ist ausgedacht und auf Slide 5 so gekennzeichnet.",
+  "files": {
+   "instagram": [
+    "carousels/K009/ig-01.png",
+    "carousels/K009/ig-02.png",
+    "carousels/K009/ig-03.png",
+    "carousels/K009/ig-04.png",
+    "carousels/K009/ig-05.png",
+    "carousels/K009/ig-06.png",
+    "carousels/K009/ig-07.png",
+    "carousels/K009/ig-08.png"
+   ],
+   "tiktok": [
+    "carousels/K009/tt-01.jpg",
+    "carousels/K009/tt-02.jpg",
+    "carousels/K009/tt-03.jpg",
+    "carousels/K009/tt-04.jpg",
+    "carousels/K009/tt-05.jpg",
+    "carousels/K009/tt-06.jpg",
+    "carousels/K009/tt-07.jpg",
+    "carousels/K009/tt-08.jpg"
+   ]
+  },
+  "tiktokTitle": "Notfall-Ordner mit Claude bauen",
+  "caption": "Bau deiner Familie einen Notfall-Ordner. 📁\n\nWenn dir etwas passiert, steht deine Familie vor lauter Fragen: Wer ist dein Hausarzt? Welche Medikamente nimmst du? Wo liegt der Mietvertrag? Welche Abos laufen noch?\n\nClaude baut die Mappe mit dir:\n👉 Fragen: Claude interviewt dich, eine Frage nach der anderen\n👉 Ordner: Kapitel für Kapitel, mit „wo liegt das Original“\n👉 Lücken: was fehlt, was du klären musst\n👉 Nachricht: ein Mensch muss wissen, wo der Ordner steht\n\nWichtig: Keine Passwörter oder PINs in den Chat. Vollmacht und Testament klärst du mit Fachleuten.\n\nSpeicher dir das für einen ruhigen Nachmittag zwischen den Jahren. Wüsste jemand, wo dein Mietvertrag liegt?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Notfallordner #Organisation #PromptTipps #JonasNoen",
+  "captionLinkedin": "Zwischen den Jahren habe ich etwas erledigt, das ich lange vor mir hergeschoben habe: einen Notfall-Ordner. Eine Mappe, in der eine Vertrauensperson findet, wen sie anrufen soll und wo die wichtigen Unterlagen liegen.\n\nDen Aufbau habe ich mit Claude gemacht:\n\n1. Fragen: Claude stellt 12 Fragen, eine nach der anderen, zu Kontakten, Gesundheit, Wohnen, Verträgen, Bank und Versicherungen, Digitalem und Dokumenten.\n2. Ordner-Plan: Kapitel und Seiten, jeweils mit dem Ort des Originals.\n3. Lücken: eine Tabelle mit DA, FEHLT oder KLÄREN, sortiert nach Wichtigkeit.\n4. Nachricht: ein kurzer Text an die Vertrauensperson, wo der Ordner steht.\n\nZwei Regeln dabei: Passwörter, PINs und Kontonummern gehören nicht in den Chat, nur der Hinweis, wo der Passwort-Manager liegt. Und bei Vollmacht oder Testament notiert Claude nur, ob es so etwas gibt und wo. Beraten lassen muss man sich selbst.\n\nHabt ihr so einen Ordner, oder ist das bei euch auch noch auf der Liste?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Notfall-Ordner für die Familie (Guide mit 3 Prompts)",
+   "text": "Du hilfst mir, einen Notfall-Ordner für meine Familie anzulegen: eine Mappe, in der jemand, dem ich vertraue, im Notfall findet, wen er anrufen soll und wo meine wichtigen Unterlagen liegen.\n\nÜber mich: ___ (z. B. allein / mit Partner, Kinder ja/nein, Mieter/Eigentümer, angestellt/selbstständig)\nMeine Vertrauensperson: ___\n\nAblauf:\n1. INTERVIEW: Stell mir nacheinander 12 Fragen, immer nur eine, zu diesen Bereichen: Notfall-Kontakte, Gesundheit (Ärzte, Medikamente, Allergien), Wohnen, Verträge und Abos, Bank und Versicherungen, Digitales, wo wichtige Dokumente liegen. Wenn ich etwas nicht weiß, notier es als offen und mach weiter.\n2. ORDNER-PLAN: Bau daraus eine Gliederung mit Kapiteln und Seiten. Pro Seite: Überschrift, was draufsteht, wo das Original liegt.\n3. LÜCKEN: Tabelle: Punkt | Status (DA / FEHLT / KLÄREN) | Was ich tun muss | Dauer ungefähr. Sortiere nach Wichtigkeit.\n4. NACHMITTAGS-PLAN: Die Lücken als Reihenfolge für einen Nachmittag.\n\nRegeln:\n- Frag nie nach Passwörtern, PINs, TANs oder vollständigen Kontonummern. Notier bei Digitalem nur, wo der Passwort-Manager oder die Zugangsliste aufbewahrt wird.\n- Bei Vollmacht, Patientenverfügung oder Testament: notier nur, ob es so etwas gibt und wo es liegt. Gib keine Rechtsberatung, sondern sag mir, dass ich das mit Fachleuten kläre.\n- Erfinde nichts. Was ich nicht gesagt habe, bleibt eine Lücke.",
+   "hinweis": "Lücken oben ausfüllen, abschicken und die 12 Fragen beantworten. Danach Prompt 2 im selben Chat für Notfall-Blatt und Nachricht."
+  },
+  "guide": {
+   "titel": "Guide: Dein Notfall-Ordner an einem Nachmittag",
+   "ziel": "Eine Mappe anlegen, in der deine Vertrauensperson im Notfall findet, wen sie anruft und wo deine wichtigen Unterlagen liegen.",
+   "schritte": [
+    {
+     "titel": "Vertrauensperson wählen.",
+     "text": "Wer soll den Ordner im Notfall öffnen? Partner, Geschwister, Freundin. Sprich kurz mit ihr, bevor du loslegst."
+    },
+    {
+     "titel": "Interview starten.",
+     "text": "Prompt 1 ausfüllen und abschicken. Beantworte die 12 Fragen. Was du nicht weißt, bleibt als Lücke stehen."
+    },
+    {
+     "titel": "Ordner anlegen.",
+     "text": "Nimm den Ordner-Plan als Inhaltsverzeichnis. Pro Kapitel eine Seite oder Klarsichthülle, dazu Kopien der wichtigsten Unterlagen."
+    },
+    {
+     "titel": "Lücken abarbeiten.",
+     "text": "Geh die Lücken-Tabelle von oben nach unten durch. Rechtliche Fragen (Vollmacht, Testament) mit Fachleuten klären."
+    },
+    {
+     "titel": "Bescheid sagen.",
+     "text": "Prompt 2 für das Notfall-Blatt und die Nachricht. Einmal im Jahr mit Prompt 3 aktualisieren."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Interview, Ordner-Plan und Lücken",
+     "text": "Du hilfst mir, einen Notfall-Ordner für meine Familie anzulegen: eine Mappe, in der jemand, dem ich vertraue, im Notfall findet, wen er anrufen soll und wo meine wichtigen Unterlagen liegen.\n\nÜber mich: ___ (z. B. allein / mit Partner, Kinder ja/nein, Mieter/Eigentümer, angestellt/selbstständig)\nMeine Vertrauensperson: ___\n\nAblauf:\n1. INTERVIEW: Stell mir nacheinander 12 Fragen, immer nur eine, zu diesen Bereichen: Notfall-Kontakte, Gesundheit (Ärzte, Medikamente, Allergien), Wohnen, Verträge und Abos, Bank und Versicherungen, Digitales, wo wichtige Dokumente liegen. Wenn ich etwas nicht weiß, notier es als offen und mach weiter.\n2. ORDNER-PLAN: Bau daraus eine Gliederung mit Kapiteln und Seiten. Pro Seite: Überschrift, was draufsteht, wo das Original liegt.\n3. LÜCKEN: Tabelle: Punkt | Status (DA / FEHLT / KLÄREN) | Was ich tun muss | Dauer ungefähr. Sortiere nach Wichtigkeit.\n4. NACHMITTAGS-PLAN: Die Lücken als Reihenfolge für einen Nachmittag.\n\nRegeln:\n- Frag nie nach Passwörtern, PINs, TANs oder vollständigen Kontonummern. Notier bei Digitalem nur, wo der Passwort-Manager oder die Zugangsliste aufbewahrt wird.\n- Bei Vollmacht, Patientenverfügung oder Testament: notier nur, ob es so etwas gibt und wo es liegt. Gib keine Rechtsberatung, sondern sag mir, dass ich das mit Fachleuten kläre.\n- Erfinde nichts. Was ich nicht gesagt habe, bleibt eine Lücke.",
+     "wann": "Zum Start, an einem ruhigen Nachmittag."
+    },
+    {
+     "titel": "Notfall-Blatt und Nachricht an die Vertrauensperson",
+     "text": "Mach aus dem Ordner-Plan oben zwei Dinge:\n\n1. NOTFALL-BLATT (Seite 1 des Ordners): eine Seite zum Ausdrucken. Oben: wen zuerst anrufen (Name, Beziehung, Telefon: ___). Darunter: Hausarzt, wichtige Medikamente und Allergien, Vermieter/Hausverwaltung, wo der Ordner steht und wo Ersatzschlüssel liegen. Kurz, groß lesbar, keine Passwörter.\n\n2. NACHRICHT an meine Vertrauensperson ___: Sag ihr, dass es den Ordner gibt, wo er steht (___), was auf Seite 1 steht und wann sie ihn benutzen soll. Ton: ___ (locker / herzlich / sachlich). Höchstens 6 Sätze, kein Drama.\n\nDanach: 3 Stichpunkte, was ich vor dem Ausdrucken und Absenden prüfen soll.",
+     "wann": "Direkt danach, im selben Chat."
+    },
+    {
+     "titel": "Jährliches Update",
+     "text": "Es ist Zeit für das jährliche Update meines Notfall-Ordners. Hier ist der Ordner-Plan vom letzten Mal: ___\nDas hat sich seitdem geändert (Umzug, neuer Job, neue Verträge, neue Ärzte, Medikamente, Kontakte): ___\n\n1. Tabelle: Seite | Was sich ändert | Erledigt? (JA / NEIN)\n2. Neue Lücken, die dadurch entstehen.\n3. Ein neues Notfall-Blatt (Seite 1), falls sich dort etwas ändert.\n4. Eine kurze Nachricht an meine Vertrauensperson, falls sich der Ort des Ordners oder Seite 1 geändert hat.\n\nKeine Passwörter, PINs oder vollständigen Kontonummern. Erfinde nichts.",
+     "wann": "Einmal im Jahr oder nach einem Umzug, Jobwechsel oder neuen Vertrag."
+    }
+   ],
+   "beispiel": "Ausgedachtes Beispiel: Jonas, Mieter, angestellt, Vertrauensperson ist seine Schwester Lena. Nach den 12 Fragen steht ein Ordner-Plan mit 5 Kapiteln. Hausarzt und Medikamente sind DA, die Liste der Versicherungen und die Kundennummern für Strom und Handy FEHLEN, bei der Vollmacht steht KLÄREN. Prompt 2 macht das Notfall-Blatt für Seite 1 und eine Nachricht an Lena: blauer Ordner, Arbeitszimmer, oberstes Regal.",
+   "check": [
+    "Keine Passwörter, PINs, TANs oder vollständigen Kontonummern im Chat oder im Ordner.",
+    "Ordner an einem Ort, den die Vertrauensperson kennt und erreicht.",
+    "Rechtliche Dokumente nur mit Fachleuten erstellen; Claude notiert nur, ob es sie gibt und wo.",
+    "Einmal im Jahr aktualisieren (Prompt 3)."
+   ]
+  }
  }
 ]
