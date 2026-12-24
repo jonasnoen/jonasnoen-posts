@@ -5376,7 +5376,7 @@
   "id": "K009",
   "type": "carousel",
   "createdAt": "2026-12-24",
-  "status": "sending",
+  "status": "scheduled",
   "series": "Claude-Prompts Teil 9",
   "slides": 8,
   "design": "v2-reel-look",
@@ -5409,7 +5409,7 @@
   },
   "tiktokTitle": "Notfall-Ordner mit Claude bauen",
   "caption": "Bau deiner Familie einen Notfall-Ordner. 📁\n\nWenn dir etwas passiert, steht deine Familie vor lauter Fragen: Wer ist dein Hausarzt? Welche Medikamente nimmst du? Wo liegt der Mietvertrag? Welche Abos laufen noch?\n\nClaude baut die Mappe mit dir:\n👉 Fragen: Claude interviewt dich, eine Frage nach der anderen\n👉 Ordner: Kapitel für Kapitel, mit „wo liegt das Original“\n👉 Lücken: was fehlt, was du klären musst\n👉 Nachricht: ein Mensch muss wissen, wo der Ordner steht\n\nWichtig: Keine Passwörter oder PINs in den Chat. Vollmacht und Testament klärst du mit Fachleuten.\n\nSpeicher dir das für einen ruhigen Nachmittag zwischen den Jahren. Wüsste jemand, wo dein Mietvertrag liegt?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Notfallordner #Organisation #PromptTipps #JonasNoen",
-  "captionLinkedin": "Zwischen den Jahren habe ich etwas erledigt, das ich lange vor mir hergeschoben habe: einen Notfall-Ordner. Eine Mappe, in der eine Vertrauensperson findet, wen sie anrufen soll und wo die wichtigen Unterlagen liegen.\n\nDen Aufbau habe ich mit Claude gemacht:\n\n1. Fragen: Claude stellt 12 Fragen, eine nach der anderen, zu Kontakten, Gesundheit, Wohnen, Verträgen, Bank und Versicherungen, Digitalem und Dokumenten.\n2. Ordner-Plan: Kapitel und Seiten, jeweils mit dem Ort des Originals.\n3. Lücken: eine Tabelle mit DA, FEHLT oder KLÄREN, sortiert nach Wichtigkeit.\n4. Nachricht: ein kurzer Text an die Vertrauensperson, wo der Ordner steht.\n\nZwei Regeln dabei: Passwörter, PINs und Kontonummern gehören nicht in den Chat, nur der Hinweis, wo der Passwort-Manager liegt. Und bei Vollmacht oder Testament notiert Claude nur, ob es so etwas gibt und wo. Beraten lassen muss man sich selbst.\n\nHabt ihr so einen Ordner, oder ist das bei euch auch noch auf der Liste?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "captionLinkedin": "Die Tage zwischen den Jahren sind ein guter Moment für etwas, das viele lange vor sich herschieben: einen Notfall-Ordner. Eine Mappe, in der eine Vertrauensperson findet, wen sie anrufen soll und wo die wichtigen Unterlagen liegen.\n\nSo lässt sich der Aufbau mit Claude machen:\n\n1. Fragen: Claude stellt 12 Fragen, eine nach der anderen, zu Kontakten, Gesundheit, Wohnen, Verträgen, Bank und Versicherungen, Digitalem und Dokumenten.\n2. Ordner-Plan: Kapitel und Seiten, jeweils mit dem Ort des Originals.\n3. Lücken: eine Tabelle mit DA, FEHLT oder KLÄREN, sortiert nach Wichtigkeit.\n4. Nachricht: ein kurzer Text an die Vertrauensperson, wo der Ordner steht.\n\nZwei Regeln dabei: Passwörter, PINs und Kontonummern gehören nicht in den Chat, nur der Hinweis, wo der Passwort-Manager liegt. Und bei Vollmacht oder Testament notiert Claude nur, ob es so etwas gibt und wo. Beraten lassen muss man sich selbst.\n\nHabt ihr so einen Ordner, oder steht das bei euch auch noch auf der Liste?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
   "vorlage": {
    "titel": "Notfall-Ordner für die Familie (Guide mit 3 Prompts)",
    "text": "Du hilfst mir, einen Notfall-Ordner für meine Familie anzulegen: eine Mappe, in der jemand, dem ich vertraue, im Notfall findet, wen er anrufen soll und wo meine wichtigen Unterlagen liegen.\n\nÜber mich: ___ (z. B. allein / mit Partner, Kinder ja/nein, Mieter/Eigentümer, angestellt/selbstständig)\nMeine Vertrauensperson: ___\n\nAblauf:\n1. INTERVIEW: Stell mir nacheinander 12 Fragen, immer nur eine, zu diesen Bereichen: Notfall-Kontakte, Gesundheit (Ärzte, Medikamente, Allergien), Wohnen, Verträge und Abos, Bank und Versicherungen, Digitales, wo wichtige Dokumente liegen. Wenn ich etwas nicht weiß, notier es als offen und mach weiter.\n2. ORDNER-PLAN: Bau daraus eine Gliederung mit Kapiteln und Seiten. Pro Seite: Überschrift, was draufsteht, wo das Original liegt.\n3. LÜCKEN: Tabelle: Punkt | Status (DA / FEHLT / KLÄREN) | Was ich tun muss | Dauer ungefähr. Sortiere nach Wichtigkeit.\n4. NACHMITTAGS-PLAN: Die Lücken als Reihenfolge für einen Nachmittag.\n\nRegeln:\n- Frag nie nach Passwörtern, PINs, TANs oder vollständigen Kontonummern. Notier bei Digitalem nur, wo der Passwort-Manager oder die Zugangsliste aufbewahrt wird.\n- Bei Vollmacht, Patientenverfügung oder Testament: notier nur, ob es so etwas gibt und wo es liegt. Gib keine Rechtsberatung, sondern sag mir, dass ich das mit Fachleuten kläre.\n- Erfinde nichts. Was ich nicht gesagt habe, bleibt eine Lücke.",
@@ -5464,6 +5464,29 @@
     "Rechtliche Dokumente nur mit Fachleuten erstellen; Claude notiert nur, ob es sie gibt und wo.",
     "Einmal im Jahr aktualisieren (Prompt 3)."
    ]
+  },
+  "plannedFor": "2026-12-24T18:30:00+01:00",
+  "mediaCommit": "245aafbe687d113495410dbe12c2c844b3c90ced",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 484511166,
+    "uuid": "6317211373503333295",
+    "scheduledAt": "2026-12-24T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 484511197,
+    "uuid": "8825071451728136218",
+    "scheduledAt": "2026-12-24T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 484511553,
+    "uuid": "-88332063567558374",
+    "scheduledAt": "2026-12-24T18:30:00+01:00",
+    "firstComment": true
+   }
   }
  }
 ]
