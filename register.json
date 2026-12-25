@@ -5493,7 +5493,7 @@
   "id": "R045",
   "type": "reel",
   "createdAt": "2026-12-25",
-  "status": "sending",
+  "status": "scheduled",
   "format": "creme",
   "series": "Claude-Codes Teil 44",
   "topic": "Rede-Schreiber: Anlass + Länge, Person und 3 Erinnerungen eingeben → Rückfragen bei dünnen Details → fertige Rede (starker Einstieg, 2 Geschichten, Bogen, Schluss zum Anstoßen) mit Pausen-Markern, Wortzahl und geschätzter Sprechzeit; Prompt 2 Sprechkarten fürs Handy (Pausen, Blickkontakt, Rettungs-Zeile), Prompt 3 Probe-Feinschliff (kürzen, Alternativen, neue Karten)",
@@ -5568,6 +5568,35 @@
   "sha256": "fe090c6a0777decef632859c654469c7f849cf7835b87f4c9613459b61a6d6f8",
   "durationSec": 17.9,
   "durationSecLinkedin": 15.8,
-  "costUsd": 0.15
+  "costUsd": 0.15,
+  "plannedFor": "2026-12-25T18:30:00+01:00",
+  "mediaCommit": "198cbf5476b14cf946ad14a6647c32c46c7a1221",
+  "metricool": {
+   "postId": 485762753,
+   "uuid": "-5829388594311968979",
+   "publishAt": "2026-12-25T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 485762753,
+    "scheduledAt": "2026-12-25T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 485762753,
+    "scheduledAt": "2026-12-25T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 485762950,
+    "scheduledAt": "2026-12-25T18:30:00+01:00",
+    "uuid": "-2948009934442377434"
+   }
+  }
  }
 ]
