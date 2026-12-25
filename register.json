@@ -5488,5 +5488,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R045",
+  "type": "reel",
+  "createdAt": "2026-12-25",
+  "status": "sending",
+  "format": "creme",
+  "series": "Claude-Codes Teil 44",
+  "topic": "Rede-Schreiber: Anlass + Länge, Person und 3 Erinnerungen eingeben → Rückfragen bei dünnen Details → fertige Rede (starker Einstieg, 2 Geschichten, Bogen, Schluss zum Anstoßen) mit Pausen-Markern, Wortzahl und geschätzter Sprechzeit; Prompt 2 Sprechkarten fürs Handy (Pausen, Blickkontakt, Rettungs-Zeile), Prompt 3 Probe-Feinschliff (kürzen, Alternativen, neue Karten)",
+  "angle": "Rede für einen Anlass (Geburtstag, Hochzeit, Abschied, Silvester) aus eigenen Erinnerungen – erfindet nichts, fragt nach. Abgrenzung zu R015 (allgemeines Stil-Profil für Texte), R010 (heikle Nachricht), R014 (Gehaltsgespräch üben) und R025 (Jahresmail an Kunden): hier eine gesprochene Rede samt Sprechkarten.",
+  "hook": "Claude schreibt deine nächste Rede.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produktaussagen mit Zahlen; nutzt nur normale Chat-Funktionen. Sprechtempo im Prompt (110–130 Wörter/Min.) ist eine Faustregel-Vorgabe zur Längenschätzung, keine Tatsachenbehauptung im Video. Rede, Oma Inge und Erinnerungen im Video sind ein ausgedachtes Beispiel (als „Beispiel“ gekennzeichnet).",
+  "voice": "Jonas Noen (ElevenLabs-Klon 74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R045/reel.mp4",
+  "fileLinkedin": "reels/R045/reel_linkedin.mp4",
+  "tiktokTitle": "Claude schreibt deine Rede – in deinen Worten",
+  "caption": "Claude schreibt deine nächste Rede. In deinen Worten. 🥂\n\nGeburtstag, Hochzeit, Abschied im Job – und du sitzt vor einem leeren Blatt. Dabei hast du das Wichtigste schon im Kopf: deine Erinnerungen.\n\nDu gibst Claude nur drei Dinge:\n👉 Anlass (z. B. Omas 80., ca. 3 Minuten)\n👉 Person (wer sie ist, was sie ausmacht)\n👉 3 Erinnerungen in Stichpunkten\n\nZurück kommt eine fertige Rede: starker Einstieg statt „Liebe Gäste, wir sind heute hier …“, zwei echte Geschichten, ein Schluss zum Anstoßen. Fehlt ein Detail, fragt Claude nach, statt etwas zu erfinden.\n\nIm Guide gibt's zwei Prompts dazu: Sprechkarten fürs Handy mit Pausen-Markern und einen Probe-Prompt, der kürzt und schwache Stellen fixt.\n\nSpeicher dir das, bevor die nächste Feier kommt. 💾 Für wen hältst du deine nächste Rede?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Rede #PromptTipps #Geburtstag #JonasNoen",
+  "captionLinkedin": "Abschiedsrede für eine Kollegin, ein paar Worte bei der Jahresfeier, der Toast an Silvester: Viele schieben so etwas bis zum letzten Abend vor sich her. Dabei fehlt selten der Inhalt – die Erinnerungen sind da. Es fehlt die Struktur.\n\nIch habe dafür einen Claude-Prompt gebaut. Man gibt drei Dinge ein: den Anlass mit gewünschter Länge, die Person und drei Erinnerungen in Stichpunkten. Zurück kommen:\n• eine Rede mit Einstieg, zwei konkreten Geschichten und klarem Schluss\n• Rückfragen, wo ein Detail fehlt – statt erfundener Anekdoten\n• Wortzahl und geschätzte Sprechzeit\n\nEin zweiter Prompt macht daraus Sprechkarten fürs Handy mit Pausen-Markern, ein dritter hilft nach der ersten Probe beim Kürzen.\n\nWichtig bleibt: Claude kennt nur, was man eingibt. Ob jede Geschichte stimmt und nach einem selbst klingt, merkt man beim lauten Lesen.\n\nWelche Rede war für euch die schwierigste – und was hat geholfen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Rede-Schreiber: deine Rede aus 3 Erinnerungen (Guide mit 3 Prompts)",
+   "text": "Du bist mein Redenschreiber. Schreib mit mir eine Rede, die nach mir klingt – nicht nach Glückwunschkarte.\n\nANLASS (z. B. 80. Geburtstag, Hochzeit, Abschied im Job, Silvester): ___\nFÜR WEN / ÜBER WEN (Name, Beziehung zu mir, was diese Person ausmacht): ___\n3 ERINNERUNGEN ODER GESCHICHTEN (Stichpunkte reichen, gern mit kleinen Details): ___\nPUBLIKUM (wer hört zu, wie viele, eher Familie oder Kollegen): ___\nGEWÜNSCHTE LÄNGE (z. B. 2–3 Minuten): ___\nTON (gerührt, witzig, beides): ___\nSO REDE ICH (2–3 Sätze, wie ich normalerweise spreche, oder ein Text von mir): ___\nTABU (Themen, Insider, die nicht alle verstehen, Peinliches): ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn eine Geschichte zu dünn ist, stell mir zuerst bis zu 3 kurze Fragen nach Details (Ort, ein Satz, den jemand gesagt hat, wie es sich angefühlt hat). Erst danach schreiben.\n2. AUFBAU: Starker Einstieg (kein „Liebe Gäste, wir sind heute hier …“), 2 Geschichten mit konkreten Details, ein Bogen zurück zum Einstieg, Schluss mit der Aufforderung zum Anstoßen.\n3. SPRACHE: Kurze Sätze zum Sprechen, meine Wörter aus „So rede ich“, keine Floskeln. Erfinde keine Fakten oder Anekdoten – nur, was in meinen Angaben steht. Wo dir ein Detail fehlt, setz [___] ein.\n4. LÄNGE: Rechne mit ruhigem Sprechtempo (etwa 110–130 Wörter pro Minute) und nenn am Ende Wortzahl und geschätzte Sprechzeit.\n5. MARKER: Pausen mit ‖, Stellen, an denen gelacht werden könnte, mit (Pause – Lachen).\n\nAusgabe: die Rede als Fließtext mit Markern, darunter Wortzahl + geschätzte Sprechzeit und 2 alternative Einstiege.",
+   "hinweis": "Anlass, Person und drei Erinnerungen einsetzen – Claude fragt bei dünnen Stellen nach und schreibt eine Rede mit Einstieg, zwei Geschichten und Schluss zum Anstoßen."
+  },
+  "guide": {
+   "titel": "Guide: Deine Rede in 30 Minuten – in deinen Worten",
+   "ziel": "Aus Anlass, Person und drei Erinnerungen eine Rede machen, die nach dir klingt, die richtige Länge hat und mit Sprechkarten sicher gehalten wird.",
+   "schritte": [
+    {
+     "titel": "Rohstoff sammeln (5 Minuten).",
+     "text": "Schreib drei Erinnerungen an die Person auf – mit kleinen Details: wo war das, wer hat was gesagt, was ist schiefgegangen. Details machen eine Rede lebendig, nicht Adjektive."
+    },
+    {
+     "titel": "Prompt 1: Rede schreiben lassen.",
+     "text": "Angaben einsetzen, auch „So rede ich“ und „Tabu“. Beantworte Claudes Rückfragen ehrlich – lieber [___] stehen lassen als etwas erfinden lassen."
+    },
+    {
+     "titel": "Einmal laut lesen.",
+     "text": "Jeder Satz, den du so nie sagen würdest, wird umgeschrieben: „Sag das einfacher, so wie ich rede.“"
+    },
+    {
+     "titel": "Prompt 2: Sprechkarten fürs Handy.",
+     "text": "Aus dem Text werden 5–7 kurze Karten mit Pausen, Blickkontakt und einer Rettungs-Zeile, falls du den Faden verlierst."
+    },
+    {
+     "titel": "Prompt 3: Probe mit Stoppuhr.",
+     "text": "Einmal laut üben, aufschreiben, was hakt (Länge, Versprecher, Witz zündet nicht), und Claude kürzen und nachschärfen lassen."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Rede-Schreiber",
+     "text": "Du bist mein Redenschreiber. Schreib mit mir eine Rede, die nach mir klingt – nicht nach Glückwunschkarte.\n\nANLASS (z. B. 80. Geburtstag, Hochzeit, Abschied im Job, Silvester): ___\nFÜR WEN / ÜBER WEN (Name, Beziehung zu mir, was diese Person ausmacht): ___\n3 ERINNERUNGEN ODER GESCHICHTEN (Stichpunkte reichen, gern mit kleinen Details): ___\nPUBLIKUM (wer hört zu, wie viele, eher Familie oder Kollegen): ___\nGEWÜNSCHTE LÄNGE (z. B. 2–3 Minuten): ___\nTON (gerührt, witzig, beides): ___\nSO REDE ICH (2–3 Sätze, wie ich normalerweise spreche, oder ein Text von mir): ___\nTABU (Themen, Insider, die nicht alle verstehen, Peinliches): ___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn eine Geschichte zu dünn ist, stell mir zuerst bis zu 3 kurze Fragen nach Details (Ort, ein Satz, den jemand gesagt hat, wie es sich angefühlt hat). Erst danach schreiben.\n2. AUFBAU: Starker Einstieg (kein „Liebe Gäste, wir sind heute hier …“), 2 Geschichten mit konkreten Details, ein Bogen zurück zum Einstieg, Schluss mit der Aufforderung zum Anstoßen.\n3. SPRACHE: Kurze Sätze zum Sprechen, meine Wörter aus „So rede ich“, keine Floskeln. Erfinde keine Fakten oder Anekdoten – nur, was in meinen Angaben steht. Wo dir ein Detail fehlt, setz [___] ein.\n4. LÄNGE: Rechne mit ruhigem Sprechtempo (etwa 110–130 Wörter pro Minute) und nenn am Ende Wortzahl und geschätzte Sprechzeit.\n5. MARKER: Pausen mit ‖, Stellen, an denen gelacht werden könnte, mit (Pause – Lachen).\n\nAusgabe: die Rede als Fließtext mit Markern, darunter Wortzahl + geschätzte Sprechzeit und 2 alternative Einstiege.",
+     "wann": "Wenn der Anlass feststeht und du deine Erinnerungen in Stichpunkten hast."
+    },
+    {
+     "titel": "Prompt 2 · Sprechkarten fürs Handy",
+     "text": "Mach aus dieser Rede Sprechkarten fürs Handy:\n___ (Rede einfügen)\n\n1. Höchstens 5–7 Karten, pro Karte ein Gedanke.\n2. Pro Karte nur Stichwörter und Halbsätze, keine Absätze – nur den ersten und den letzten Satz der Rede wörtlich.\n3. Markiere Pausen mit ‖, Blickkontakt mit → (Blick zu ___) und das wichtigste Wort pro Karte in GROSSBUCHSTABEN.\n4. Nummeriere die Karten (1/6, 2/6 …).\n5. Unter jede Karte eine Rettungs-Zeile: der eine Satz, mit dem ich weiterkomme, falls ich den Faden verliere.\nFormat: jede Karte als eigener Block, so kurz, dass sie ohne Scrollen auf einen Handybildschirm passt.",
+     "wann": "Wenn der Text steht – damit du frei sprichst statt abzulesen."
+    },
+    {
+     "titel": "Prompt 3 · Probe & Feinschliff",
+     "text": "Ich habe die Rede einmal laut mit Stoppuhr geübt. Das ist passiert: ___ (z. B. 4:30 statt 3 Minuten, an Stelle X verhaspelt, Witz Y zündet nicht, Satz Z klingt nicht nach mir)\n\n1. Kürze auf ___ Minuten, ohne die beiden Geschichten zu verlieren – und zeig mir, was du gestrichen hast.\n2. Ersetze Zungenbrecher und lange Sätze durch kurze, sprechbare.\n3. Gib mir für die schwache Stelle 2 Alternativen (eine gerührt, eine witzig).\n4. Prüf den Schluss: Endet er klar mit dem Anstoßen?\n5. Schreib die geänderten Sprechkarten neu (gleiches Format wie vorher).",
+     "wann": "Nach der ersten lauten Probe, am besten ein, zwei Tage vorher."
+    }
+   ],
+   "beispiel": "Omas 80. Geburtstag, ca. 3 Minuten, rund 25 Gäste aus der Familie. Erinnerungen: der Kuchen, der beim Zelten im Zelt landete; wie Oma mir Radfahren beigebracht hat; ihr Radio, das immer läuft. Claude fragt nach, was Oma damals gesagt hat, schreibt den Einstieg „Liebe Oma, 80 Jahre – und kein bisschen leise“, baut zwei Geschichten ein und endet mit „Hebt die Gläser: auf dich, Oma!“. Prompt 2 macht daraus 5 Sprechkarten mit Pausen-Markern. (Ausgedachtes Beispiel.)",
+   "check": [
+    "Stimmt jede Geschichte, jeder Name, jedes Detail? Claude kennt nur deine Angaben.",
+    "Einmal laut mit Stoppuhr gelesen – passt die Länge?",
+    "Keine Insider, die die Hälfte nicht versteht, nichts, was die Person bloßstellt?",
+    "Klingt jeder Satz nach dir? Sonst umschreiben lassen."
+   ]
+  },
+  "faceOffset": 3.0,
+  "music": "assets/music/lofi-105.mp3",
+  "sha256": "fe090c6a0777decef632859c654469c7f849cf7835b87f4c9613459b61a6d6f8",
+  "durationSec": 17.9,
+  "durationSecLinkedin": 15.8,
+  "costUsd": 0.15
  }
 ]
