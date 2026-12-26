@@ -5603,7 +5603,7 @@
   "id": "R046",
   "type": "reel",
   "createdAt": "2026-12-26",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 45",
   "topic": "Danke-Schreiber nach Weihnachten: pro Person Name, Beziehung, Geschenk und ein Moment eingeben → Rückfragen bei dünnen Details → eigene Nachricht pro Person mit konkretem Detail, ohne doppelte Einstiege und Floskel-Liste, Länge je Kanal, Übersichtstabelle, [PRÜFEN]-Markierungen; Prompt 2 längerer Karten-Text für die Wichtigsten, Prompt 3 ehrlich danken fürs Flop-Geschenk (+ freundliche Umtausch-Frage)",
@@ -5678,6 +5678,34 @@
   "durationSec": 17.6,
   "durationSecLinkedin": 15.4,
   "costUsd": 0.14,
-  "plannedFor": "2026-12-26T18:30:00+01:00"
+  "plannedFor": "2026-12-26T18:30:00+01:00",
+  "mediaCommit": "96acd1e02455ff9390accbfc8643f27fbba5b72f",
+  "metricool": {
+   "postId": 487032068,
+   "uuid": "-7444987028331412488",
+   "publishAt": "2026-12-26T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 487032068,
+    "scheduledAt": "2026-12-26T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 487032068,
+    "scheduledAt": "2026-12-26T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 487032285,
+    "scheduledAt": "2026-12-26T18:30:00+01:00",
+    "uuid": "3822213247139532500"
+   }
+  }
  }
 ]
