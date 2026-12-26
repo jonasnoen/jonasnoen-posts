@@ -5598,5 +5598,86 @@
     "uuid": "-2948009934442377434"
    }
   }
+ },
+ {
+  "id": "R046",
+  "type": "reel",
+  "createdAt": "2026-12-26",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 45",
+  "topic": "Danke-Schreiber nach Weihnachten: pro Person Name, Beziehung, Geschenk und ein Moment eingeben → Rückfragen bei dünnen Details → eigene Nachricht pro Person mit konkretem Detail, ohne doppelte Einstiege und Floskel-Liste, Länge je Kanal, Übersichtstabelle, [PRÜFEN]-Markierungen; Prompt 2 längerer Karten-Text für die Wichtigsten, Prompt 3 ehrlich danken fürs Flop-Geschenk (+ freundliche Umtausch-Frage)",
+  "angle": "Danke-Nachrichten in Serie aus eigenen Erinnerungen, plus ehrlicher Umgang mit ungeliebten Geschenken. Abgrenzung zu R010 (heikle Nachricht: absagen/Grenzen), R015 (Stil-Profil allgemein), R025 (Jahresmail an Kunden), R045 (Rede) und R041 (Umtausch-Fristen): hier persönliche Danke-Texte an viele Menschen.",
+  "hook": "Dieser Prompt schreibt jedes Danke nach Weihnachten.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produkt-, Rechts- oder Zahlenaussagen; nutzt nur normale Chat-Funktionen. Personen, Geschenke und Nachrichten im Video sind ausgedachte Beispiele.",
+  "voice": "Jonas Noen (ElevenLabs-Klon 74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R046/reel.mp4",
+  "fileLinkedin": "reels/R046/reel_linkedin.mp4",
+  "tiktokTitle": "Danke-Nachrichten nach Weihnachten – Claude schreibt sie persönlich",
+  "caption": "Dieser Prompt schreibt jedes Danke nach Weihnachten. 🎁\n\nZehn Leute, zehn Geschenke – und jede Nachricht klingt gleich: „Vielen Dank, hab mich sehr gefreut!“ Das merkt jeder.\n\n👉 Pro Person eine Zeile: wer, welches Geschenk, ein Moment dazu\n👉 Claude schreibt jedem eine eigene Nachricht – mit genau diesem Detail statt Floskeln\n👉 Kein Einstieg doppelt, Länge passend für WhatsApp, Karte oder Mail\n\nUnd für das Geschenk, das dir nicht gefällt: ehrlich danken, ohne zu lügen – Prompt 3 im Guide.\n\nSpeicher dir das, bevor die Danke-Runde ansteht. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #PromptTipps #Weihnachten #Danke #JonasNoen",
+  "captionLinkedin": "Nach den Feiertagen steht bei vielen die Danke-Runde an – und meistens klingt jede Nachricht gleich: „Vielen Dank für das tolle Geschenk.“ Freundlich, aber austauschbar.\n\nWas eine Danke-Nachricht persönlich macht, ist fast immer ein einziges Detail: der Moment der Übergabe, wofür man das Geschenk nutzt, eine gemeinsame Erinnerung.\n\nIch habe dafür einen Claude-Prompt gebaut. Man gibt pro Person eine Zeile ein – Name, Geschenk, ein Moment – und bekommt:\n• für jede Person eine eigene Nachricht mit genau diesem Detail\n• Rückfragen, wo das Detail fehlt, statt erfundener Erinnerungen\n• Länge passend zum Kanal, keine doppelten Einstiege, eine Liste verbotener Floskeln\n\nDazu zwei weitere Prompts: einer für längere Karten-Texte an die wichtigsten Menschen und einer für die heiklen Fälle – ehrlich danken, ohne über das Geschenk zu lügen.\n\nSchreibt ihr Danke-Nachrichten noch einzeln – oder eine für alle in die Familiengruppe?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Danke-Schreiber: persönliche Danke-Nachrichten nach Weihnachten (Guide mit 3 Prompts)",
+   "text": "Du bist mein Schreibpartner für Danke-Nachrichten nach Weihnachten (oder Geburtstag, Hochzeit, Abschied). Schreib für jede Person eine eigene, persönliche Nachricht, die nach mir klingt – nicht nach Glückwunschkarte.\n\nMEIN TON (z. B. locker, herzlich, mit Humor, eher knapp): ___\nSO SCHREIBE ICH NORMALERWEISE (2–3 echte Nachrichten von mir zum Abgleichen, optional): ___\nWIE ICH SCHICKE (WhatsApp, Karte, E-Mail, Sprachnachricht): ___\n\nMEINE LISTE – pro Person eine Zeile:\nName | Beziehung (z. B. Oma, Kollege, Patentante) | Geschenk | ein Moment oder Detail dazu (wann übergeben, was gesagt, wofür ich es nutze, gemeinsame Erinnerung) | Kanal, falls anders\n___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn bei einer Person das Detail fehlt oder zu dünn ist („war nett“), frag gezielt nach – höchstens 1 Frage pro Person, alle Fragen gesammelt in einer Liste. Erfinde keine Erinnerungen.\n2. NACHRICHTEN: Für jede Person eine Nachricht mit\n   – dem konkreten Detail aus meiner Liste (nicht nur das Geschenk nennen),\n   – einem Satz, was das Geschenk für mich bedeutet oder wofür ich es nutze,\n   – einem Ausblick oder einer Frage, wenn es passt (Treffen, Revanche, Anruf).\n   Länge passend zum Kanal: WhatsApp 2–4 Sätze, Karte 4–6 Sätze, E-Mail mit Anrede und Gruß.\n3. ABWECHSLUNG: Kein Einstieg darf sich wiederholen. Verbotene Floskeln: „Vielen Dank für das tolle Geschenk“, „Ich habe mich sehr gefreut“, „Das wäre doch nicht nötig gewesen“, „Liebe Grüße und einen guten Rutsch“ als einziger Inhalt.\n4. AUSGABE: Erst eine Übersicht als Tabelle (Name | Kanal | Detail, das ich nutze | Länge), dann alle Nachrichten einzeln zum Kopieren, jeweils mit dem Namen als Überschrift.\n5. CHECK am Ende: Markiere jede Nachricht, bei der du unsicher warst, mit [PRÜFEN] und sag kurz warum (z. B. Duzen/Siezen unklar).\n\nRegeln: Keine Emojis, außer mein Ton verlangt es. Nichts übertreiben, nichts erfinden, was nicht in meiner Liste steht.",
+   "hinweis": "Pro Person Name, Geschenk und einen Moment eintragen – du bekommst für jeden eine eigene Nachricht ohne Floskeln, fertig zum Kopieren."
+  },
+  "guide": {
+   "titel": "Guide: Danke-Nachrichten nach Weihnachten – persönlich, schnell, ohne Floskeln",
+   "ziel": "Aus einer kurzen Liste (wer, welches Geschenk, ein Moment) werden persönliche Danke-Nachrichten, Karten-Texte und ehrliche Antworten für die heiklen Fälle.",
+   "schritte": [
+    {
+     "titel": "Liste machen (5 Minuten)",
+     "text": "Pro Person eine Zeile: Name, Beziehung, Geschenk und EIN konkreter Moment (wann übergeben, was gesagt, wofür du es nutzt). Der Moment ist der Unterschied zwischen Floskel und echter Nachricht."
+    },
+    {
+     "titel": "Prompt 1: alle Nachrichten auf einmal",
+     "text": "Liste, Ton und Kanal einfügen. Claude fragt nach, wo ein Detail fehlt, und schreibt dann für jede Person eine eigene Nachricht – ohne doppelte Einstiege und ohne Standard-Sätze."
+    },
+    {
+     "titel": "Prompt 2: die Karte für die Wichtigsten",
+     "text": "Für Oma, Eltern oder beste Freunde: ein längerer Text zum Abschreiben, der über die Person geht, nicht nur übers Geschenk."
+    },
+    {
+     "titel": "Prompt 3: das Flop-Geschenk",
+     "text": "Für Geschenke, die nicht passen: Danke für den Gedanken statt Lüge übers Geschenk, auf Wunsch mit freundlicher Umtausch-Frage."
+    },
+    {
+     "titel": "Vor dem Senden lesen",
+     "text": "Jede Nachricht einmal laut lesen: Klingt das nach dir? Stimmt das Detail? [PRÜFEN]-Markierungen anschauen, dann abschicken."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1: Danke-Nachrichten für alle",
+     "text": "Du bist mein Schreibpartner für Danke-Nachrichten nach Weihnachten (oder Geburtstag, Hochzeit, Abschied). Schreib für jede Person eine eigene, persönliche Nachricht, die nach mir klingt – nicht nach Glückwunschkarte.\n\nMEIN TON (z. B. locker, herzlich, mit Humor, eher knapp): ___\nSO SCHREIBE ICH NORMALERWEISE (2–3 echte Nachrichten von mir zum Abgleichen, optional): ___\nWIE ICH SCHICKE (WhatsApp, Karte, E-Mail, Sprachnachricht): ___\n\nMEINE LISTE – pro Person eine Zeile:\nName | Beziehung (z. B. Oma, Kollege, Patentante) | Geschenk | ein Moment oder Detail dazu (wann übergeben, was gesagt, wofür ich es nutze, gemeinsame Erinnerung) | Kanal, falls anders\n___\n\nGeh so vor:\n1. RÜCKFRAGEN: Wenn bei einer Person das Detail fehlt oder zu dünn ist („war nett“), frag gezielt nach – höchstens 1 Frage pro Person, alle Fragen gesammelt in einer Liste. Erfinde keine Erinnerungen.\n2. NACHRICHTEN: Für jede Person eine Nachricht mit\n   – dem konkreten Detail aus meiner Liste (nicht nur das Geschenk nennen),\n   – einem Satz, was das Geschenk für mich bedeutet oder wofür ich es nutze,\n   – einem Ausblick oder einer Frage, wenn es passt (Treffen, Revanche, Anruf).\n   Länge passend zum Kanal: WhatsApp 2–4 Sätze, Karte 4–6 Sätze, E-Mail mit Anrede und Gruß.\n3. ABWECHSLUNG: Kein Einstieg darf sich wiederholen. Verbotene Floskeln: „Vielen Dank für das tolle Geschenk“, „Ich habe mich sehr gefreut“, „Das wäre doch nicht nötig gewesen“, „Liebe Grüße und einen guten Rutsch“ als einziger Inhalt.\n4. AUSGABE: Erst eine Übersicht als Tabelle (Name | Kanal | Detail, das ich nutze | Länge), dann alle Nachrichten einzeln zum Kopieren, jeweils mit dem Namen als Überschrift.\n5. CHECK am Ende: Markiere jede Nachricht, bei der du unsicher warst, mit [PRÜFEN] und sag kurz warum (z. B. Duzen/Siezen unklar).\n\nRegeln: Keine Emojis, außer mein Ton verlangt es. Nichts übertreiben, nichts erfinden, was nicht in meiner Liste steht.",
+     "wann": "Direkt nach den Feiertagen, mit deiner Liste."
+    },
+    {
+     "titel": "Prompt 2: Die Karte für die Wichtigsten",
+     "text": "Jetzt die Karte für die Menschen, denen ich mehr sagen will als zwei Zeilen: ___ (Name und Beziehung).\n\nWas ich mit dieser Person dieses Jahr erlebt habe (2–4 Stichpunkte): ___\nWas ich ihr schon lange mal sagen wollte: ___\nPlatz: kleine Klappkarte (ca. 60–80 Wörter) oder Brief (ca. 150–200 Wörter): ___\n\nSchreib den Text so, dass ich ihn mit der Hand abschreiben kann: kurze Absätze, keine Schachtelsätze. Beginn mit einer konkreten Erinnerung statt mit „Danke für“. Bau das Geschenk nur in einem Satz ein – der Text soll über die Person gehen. Schluss: ein Satz für das nächste Jahr. Gib mir 2 Varianten (eine ruhig-herzlich, eine mit einem Augenzwinkern) und zähl jeweils die Wörter.",
+     "wann": "Für 1–3 Menschen, denen du mehr sagen willst."
+    },
+    {
+     "titel": "Prompt 3: Ehrlich danken fürs Flop-Geschenk",
+     "text": "Hilf mir bei den heiklen Fällen: Geschenke, die mir nicht gefallen, die ich schon habe oder umtauschen will.\n\nPro Fall:\nPerson + Beziehung: ___\nGeschenk: ___\nDas Problem (gefällt nicht / doppelt / passt nicht / will umtauschen): ___\nWas ich ehrlich gut finde (an der Geste, am Gedanken, an der Person): ___\nZiel (nur danken / Umtausch ansprechen / nächstes Mal sanft lenken): ___\n\nSchreib pro Fall:\n1. Eine Danke-Nachricht, die ehrlich bleibt: Dank für den Gedanken, die Mühe oder den gemeinsamen Moment – keine Lüge über das Geschenk selbst („genau das hab ich mir gewünscht“ ist verboten).\n2. Wenn mein Ziel „Umtausch ansprechen“ ist: eine zweite, freundliche Nachricht, die fragt, ob es einen Beleg gibt – ohne dass sich die Person schlecht fühlt.\n3. Wenn mein Ziel „nächstes Mal lenken“ ist: einen Satz, den ich im Gespräch beiläufig fallen lassen kann (z. B. was ich gerade wirklich gern mache).\nBewerte zum Schluss jede Nachricht: Wie könnte sie bei der Person ankommen? Wenn etwas verletzend klingen könnte, schlag eine weichere Version vor.",
+     "wann": "Wenn ein Geschenk nicht passt, doppelt ist oder umgetauscht werden soll."
+    }
+   ],
+   "beispiel": "Ausgedachtes Beispiel: Oma Gerda | Oma | roter Schal | hat ihn heimlich seit Oktober gestrickt → „Der Schal ist so warm – und dass du ihn selbst gestrickt hast, macht ihn unbezahlbar. Danke, Oma!“ Tante Sabine | Kino-Gutschein | wir haben an Heiligabend über einen Film-Trailer gelacht → „Den Film, über den wir an Heiligabend so gelacht haben, schauen wir jetzt zusammen. Danke!“ Duftkerze, die nicht gefällt → Dank für den Gedanken an gemütliche Abende statt „genau das hab ich mir gewünscht“.",
+   "check": [
+    "Jede Nachricht enthält ein Detail, das nur zu dieser Person passt",
+    "Kein Einstieg wiederholt sich, keine Floskel aus der Verbotsliste",
+    "Nichts erfunden: jede Erinnerung stammt aus deiner Liste",
+    "Einmal laut gelesen – klingt nach dir"
+   ]
+  },
+  "music": "assets/music/groove-115.mp3",
+  "sha256": "daf1d57954bd5c5c28fa145490c52fdf5d4630eeed98c2df52a32f579f0fbdbc",
+  "durationSec": 17.6,
+  "durationSecLinkedin": 15.4,
+  "costUsd": 0.14,
+  "plannedFor": "2026-12-26T18:30:00+01:00"
  }
 ]
