@@ -5707,5 +5707,87 @@
     "uuid": "3822213247139532500"
    }
   }
+ },
+ {
+  "id": "R047",
+  "type": "reel",
+  "createdAt": "2026-12-27",
+  "status": "sending",
+  "format": "experiment",
+  "style": "blaupause",
+  "series": "Claude-Codes Teil 46",
+  "topic": "Steuer-Belege-Bauplan: Claude interviewt dich mit 10 Fragen zu deinem Jahr → Belege-Checkliste mit Kategorie, Fundort und Status ([PRÜFEN] statt raten, keine Beträge/Fristen aus dem Gedächtnis); Prompt 2 sortiert hochgeladene Belege (Foto/PDF) in Kategorien mit Summen und Markierungen; Prompt 3 Lücken-Check, Anforderungs-Texte, Fragen-Liste für ELSTER/Beratung, Übergabe-Zettel und Ablage für 2027",
+  "angle": "Vorbereitung der Steuererklärung: Unterlagen vollständig und sortiert, bevor man ELSTER oder die Beratung öffnet. Abgrenzung zu R016 (Amtsbrief in Klartext), K005 (Angebot/Rechnung prüfen), K008 (Nebenkostenabrechnung), R044 (Budget-Planer). Stil-Experiment blaupause (neu): technische Bauzeichnung per Code – Blaupausen-Blau mit Millimeter-Raster, Linien, die sich zeichnen, Maßlinien, Schriftfeld, Blatt-Wischer statt Schnitt.",
+  "hook": "Dieser Prompt baut dir den Bauplan für deine Steuererklärung.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt); Anlass: Jahreswechsel, Belege fürs Steuerjahr 2026",
+  "source": "Keine Zahlen-, Fristen- oder Pauschbetrags-Aussagen in Video, Caption oder Guide (Prompt verbietet Beträge/Fristen aus dem Gedächtnis und verweist auf offizielle Quellen). Kategorien (Werbungskosten, Sonderausgaben, außergewöhnliche Belastungen, haushaltsnahe Dienstleistungen/Handwerkerleistungen) sind die Begriffe der Einkommensteuererklärung. Datei-Upload (Fotos/PDFs) ist normale Claude-Chat-Funktion. Ausdrücklich keine Steuerberatung. Belege im Video sind ausgedachte Beispiele.",
+  "voice": "Jonas Noen (ElevenLabs-Klon 74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "keine (Stil-Experiment ohne Gesicht; Memoji groß im Hook, Mund folgt der Lautstärke; winkt im Outro)",
+  "file": "reels/R047/reel.mp4",
+  "fileLinkedin": "reels/R047/reel_linkedin.mp4",
+  "tiktokTitle": "Steuererklärung vorbereiten: Claude baut dir den Belege-Plan",
+  "caption": "Dieser Prompt baut dir den Bauplan für deine Steuererklärung. 📐\n\nJedes Jahr dasselbe: ein Schuhkarton voller Zettel und keine Ahnung, was fehlt.\n\n👉 Claude stellt dir 10 Fragen zu deinem Jahr – Job, Umzug, Handwerker, Spenden\n👉 Daraus wird deine Belege-Checkliste: was du brauchst, wo du es findest, welche Kategorie\n👉 Dann Belege rein (Foto oder PDF) – Claude sortiert, rechnet pro Kategorie zusammen und markiert rot, was fehlt\n\nWichtig: Das ist keine Steuerberatung. Alles Unsichere markiert Claude mit [PRÜFEN] statt zu raten.\n\nSpeicher dir das für den Januar. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Steuererklärung #PromptTipps #Ordnung #JonasNoen",
+  "captionLinkedin": "Das Aufwendigste an der Steuererklärung ist für viele nicht das Formular, sondern das Zusammensuchen: Welche Belege brauche ich überhaupt, wo liegen sie, und was fehlt noch?\n\nIch habe dafür einen Ablauf mit Claude gebaut, der vor ELSTER oder dem Termin bei der Beratung ansetzt:\n• Claude stellt 10 Fragen zum eigenen Jahr (Job, Arbeitsweg, Umzug, Handwerker, Spenden …) und macht daraus eine Belege-Checkliste mit Fundort und Kategorie.\n• Hochgeladene Belege (Foto oder PDF) werden sortiert, pro Kategorie summiert und markiert, wenn etwas unleserlich ist oder ein Zahlungsnachweis fehlt.\n• Am Ende stehen eine Lückenliste mit Anforderungs-Texten, eine Fragen-Liste für die Beratung und ein Ordnersystem fürs nächste Jahr.\n\nWichtig: Das ersetzt keine Steuerberatung. Der Prompt ist so gebaut, dass Claude Unsicheres mit [PRÜFEN] markiert und keine Beträge oder Fristen aus dem Gedächtnis nennt.\n\nWie sammelt ihr eure Belege übers Jahr – Ordner, App oder doch der Schuhkarton?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Steuer-Belege-Bauplan: Checkliste, Sortierung, Lücken-Check (Guide mit 3 Prompts)",
+   "text": "Du bist mein Assistent für die Vorbereitung meiner Einkommensteuererklärung für das Jahr ___ (Deutschland). Du ersetzt keine Steuerberatung: Du hilfst mir, nichts zu vergessen und meine Unterlagen zu ordnen.\n\nÜBER MICH (kurz): ___ (z. B. angestellt, Teilzeit, selbstständig nebenbei, Student, Rentner; verheiratet/ledig; Kinder ja/nein)\n\nMach Folgendes:\n1. INTERVIEW: Stell mir genau 10 Fragen zu meinem Jahr, immer EINE Frage pro Nachricht, und warte auf meine Antwort. Decke ab: Job und Arbeitsweg, Homeoffice und Arbeitsmittel, Fortbildung, Umzug, Handwerker und Dienstleistungen im Haushalt, Spenden und Mitgliedsbeiträge, Versicherungen und Vorsorge, Krankheitskosten, Kinder/Betreuung, Nebeneinkünfte. Passe die Folgefragen an meine Antworten an.\n2. BAUPLAN: Erstelle danach eine Belege-Checkliste als Tabelle: Bereich | Welcher Beleg/Nachweis? | Wo finde ich ihn (z. B. Arbeitgeber, Bank, Vermieter, Krankenkasse, E-Mail-Postfach) | Passende Kategorie (z. B. Werbungskosten, Sonderausgaben, außergewöhnliche Belastungen, haushaltsnahe Dienstleistungen/Handwerkerleistungen) | Status (habe ich / suchen / unklar).\n3. Markiere alles, bei dem du dir nicht sicher bist, ob oder wie es absetzbar ist, mit [PRÜFEN] statt zu raten. Nenne keine Beträge, Pauschalen oder Fristen aus dem Gedächtnis – schreib stattdessen, wo ich sie offiziell nachsehe.\n4. Zum Schluss: eine Reihenfolge, in der ich die Belege an einem Nachmittag zusammensuche (die einfachsten zuerst).",
+   "hinweis": "In einen neuen Claude-Chat kopieren, die Lücken ausfüllen, die 10 Fragen beantworten – danach Prompt 2 mit deinen Belegen (Fotos/PDFs) im selben Chat."
+  },
+  "guide": {
+   "titel": "Guide: Der Steuer-Belege-Bauplan – alles beisammen, bevor du ELSTER öffnest",
+   "ziel": "In einem Nachmittag wissen, welche Belege du für deine Steuererklärung brauchst, sie sortiert und summiert haben und eine klare Liste, was noch fehlt oder geprüft werden muss.",
+   "schritte": [
+    {
+     "titel": "Prompt 1: Interview + Bauplan.",
+     "text": "Claude stellt dir 10 Fragen zu deinem Jahr – eine nach der anderen – und baut daraus deine Belege-Checkliste: welcher Nachweis, wo du ihn findest, welche Kategorie, Status."
+    },
+    {
+     "titel": "Belege zusammensuchen.",
+     "text": "Arbeite die Checkliste in der vorgeschlagenen Reihenfolge ab: Lohnsteuerbescheinigung, Kontoauszüge, E-Mail-Postfach (Suchwörter wie „Rechnung“, „Quittung“), Unterlagen von Vermieter, Krankenkasse und Vereinen. Fotos mit dem Handy reichen für den Anfang."
+    },
+    {
+     "titel": "Prompt 2: Sortieren.",
+     "text": "Lade die Belege in denselben Chat. Claude liest Datum, Aussteller und Betrag, ordnet jeden Beleg einer Kategorie zu, rechnet pro Kategorie zusammen und markiert [PRÜFEN], [UNLESERLICH] oder [NACHWEIS FEHLT]."
+    },
+    {
+     "titel": "Prompt 3: Lücken-Check + Übergabe.",
+     "text": "Fehlende Belege mit fertigen Anforderungs-Texten, eine Fragen-Liste für ELSTER-Hilfe, Steuersoftware oder Beratung, ein Übergabe-Zettel auf einer Seite und eine Ablage für das nächste Jahr."
+    },
+    {
+     "titel": "Selbst prüfen, dann eintragen.",
+     "text": "Beträge, Pauschalen und deine Abgabefrist immer offiziell nachsehen (ELSTER, Finanzamt, Steuersoftware) – Claude ordnet, entscheidet aber nicht, was das Finanzamt anerkennt."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Interview + Belege-Bauplan",
+     "text": "Du bist mein Assistent für die Vorbereitung meiner Einkommensteuererklärung für das Jahr ___ (Deutschland). Du ersetzt keine Steuerberatung: Du hilfst mir, nichts zu vergessen und meine Unterlagen zu ordnen.\n\nÜBER MICH (kurz): ___ (z. B. angestellt, Teilzeit, selbstständig nebenbei, Student, Rentner; verheiratet/ledig; Kinder ja/nein)\n\nMach Folgendes:\n1. INTERVIEW: Stell mir genau 10 Fragen zu meinem Jahr, immer EINE Frage pro Nachricht, und warte auf meine Antwort. Decke ab: Job und Arbeitsweg, Homeoffice und Arbeitsmittel, Fortbildung, Umzug, Handwerker und Dienstleistungen im Haushalt, Spenden und Mitgliedsbeiträge, Versicherungen und Vorsorge, Krankheitskosten, Kinder/Betreuung, Nebeneinkünfte. Passe die Folgefragen an meine Antworten an.\n2. BAUPLAN: Erstelle danach eine Belege-Checkliste als Tabelle: Bereich | Welcher Beleg/Nachweis? | Wo finde ich ihn (z. B. Arbeitgeber, Bank, Vermieter, Krankenkasse, E-Mail-Postfach) | Passende Kategorie (z. B. Werbungskosten, Sonderausgaben, außergewöhnliche Belastungen, haushaltsnahe Dienstleistungen/Handwerkerleistungen) | Status (habe ich / suchen / unklar).\n3. Markiere alles, bei dem du dir nicht sicher bist, ob oder wie es absetzbar ist, mit [PRÜFEN] statt zu raten. Nenne keine Beträge, Pauschalen oder Fristen aus dem Gedächtnis – schreib stattdessen, wo ich sie offiziell nachsehe.\n4. Zum Schluss: eine Reihenfolge, in der ich die Belege an einem Nachmittag zusammensuche (die einfachsten zuerst).",
+     "wann": "Zuerst, in einem neuen Chat."
+    },
+    {
+     "titel": "Prompt 2 · Belege sortieren",
+     "text": "Jetzt sortieren wir meine Belege. Nutze die Checkliste von eben.\n\nIch lade dir gleich meine Belege hoch (Fotos, Screenshots oder PDFs) oder tippe sie ab: ___\n\nFür jeden Beleg:\n1. Lies Datum, Aussteller, Betrag und worum es geht. Wenn etwas unleserlich ist, schreib [UNLESERLICH] statt zu raten.\n2. Ordne ihn einer Kategorie aus meiner Checkliste zu und begründe in einem kurzen Satz. Unsichere Fälle bekommen [PRÜFEN].\n3. Prüfe, ob der Beleg aus dem richtigen Jahr ist und ob ein Zahlungsnachweis fehlt (z. B. bei Handwerkerrechnungen die Überweisung statt Barzahlung) – dann [NACHWEIS FEHLT].\n\nAusgabe:\n- Tabelle: Nr. | Datum | Aussteller | Betrag | Kategorie | Begründung | Status\n- Summe pro Kategorie (nur aus den Belegen gerechnet, Rechenweg zeigen)\n- Liste aller Einträge mit [PRÜFEN], [UNLESERLICH] oder [NACHWEIS FEHLT]\n- Abgleich mit der Checkliste: Welche erwarteten Belege fehlen noch komplett?",
+     "wann": "Im selben Chat, sobald du deine Belege (Fotos/PDFs) beisammen hast."
+    },
+    {
+     "titel": "Prompt 3 · Lücken-Check + Übergabe",
+     "text": "Letzter Schritt: Lücken-Check und Übergabe.\n\n1. LÜCKEN: Liste alle fehlenden Belege und offenen [PRÜFEN]-Punkte. Für jeden fehlenden Beleg: wo ich ihn bekomme und ein kurzer Mustertext, mit dem ich ihn anfordere (z. B. an Arbeitgeber, Vermieter, Verein, Krankenkasse).\n2. FRAGEN-LISTE: Formuliere alle [PRÜFEN]-Punkte als konkrete Fragen, die ich in der Steuersoftware/ELSTER-Hilfe nachlese oder einer Steuerberatung bzw. einem Lohnsteuerhilfeverein stelle.\n3. ÜBERGABE-ZETTEL: Eine Seite Zusammenfassung meines Jahres – Lebenssituation, Änderungen gegenüber dem Vorjahr, Belege pro Kategorie mit Summen, offene Punkte. So, dass ich ihn neben ELSTER lege oder meiner Beratung schicke.\n4. ABLAGE FÜR NÄCHSTES JAHR: Schlag mir eine einfache Ordner-Struktur (digital und Papier) mit den Kategorien von oben vor und eine Monats-Erinnerung (1 Satz), damit ich Belege ab Januar direkt richtig ablege.",
+     "wann": "Zum Schluss, bevor du ELSTER öffnest oder zur Beratung gehst."
+    }
+   ],
+   "beispiel": "Lena, angestellt, 2026 innerhalb der Stadt umgezogen, fährt mit der Monatskarte zur Arbeit, hat einen Handwerker für die neue Küche bezahlt und an einen Verein gespendet. Nach dem Interview steht in ihrer Checkliste u. a.: Monatskarte → Werbungskosten, Handwerker-Rechnung + Überweisung → Handwerkerleistung, Spendenquittung → Sonderausgaben, Umzugskosten → [PRÜFEN]. Beim Sortieren fällt auf: Die Laptop-Rechnung fürs Homeoffice fehlt – Prompt 3 schreibt ihr den Text, mit dem sie die Rechnung im Kundenkonto des Shops anfordert.",
+   "check": [
+    "Alle Belege sind aus dem richtigen Steuerjahr.",
+    "Jeder [PRÜFEN]-Punkt steht als Frage auf deiner Liste – nichts wurde einfach übernommen.",
+    "Beträge, Pauschalen und Frist hast du selbst offiziell nachgesehen.",
+    "Die Ordner für nächstes Jahr sind angelegt."
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3 (vorhanden, Mix 0.09)",
+  "costUsd": 0.05,
+  "sha256": "f3c82f3c8c2ce57b2ece9d4e3793d6386ab55f6afa64fe91418c773532ecf0d1",
+  "durationSec": 33.0,
+  "durationSecLinkedin": 30.9,
+  "plannedFor": "2026-12-27T18:30:00+01:00"
  }
 ]
