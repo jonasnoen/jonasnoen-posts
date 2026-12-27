@@ -5712,7 +5712,7 @@
   "id": "R047",
   "type": "reel",
   "createdAt": "2026-12-27",
-  "status": "sending",
+  "status": "scheduled",
   "format": "experiment",
   "style": "blaupause",
   "series": "Claude-Codes Teil 46",
@@ -5788,6 +5788,35 @@
   "sha256": "f3c82f3c8c2ce57b2ece9d4e3793d6386ab55f6afa64fe91418c773532ecf0d1",
   "durationSec": 33.0,
   "durationSecLinkedin": 30.9,
-  "plannedFor": "2026-12-27T18:30:00+01:00"
+  "plannedFor": "2026-12-27T18:30:00+01:00",
+  "mediaCommit": "905f30e5d90a400b1a9a0fa1e9681473924eaf07",
+  "metricool": {
+   "postId": 488484544,
+   "uuid": "-6173437753381335536",
+   "publishAt": "2026-12-27T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 488484544,
+    "scheduledAt": "2026-12-27T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 488484544,
+    "scheduledAt": "2026-12-27T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 488484565,
+    "uuid": "7797444716197268069",
+    "scheduledAt": "2026-12-27T18:30:00+01:00",
+    "firstComment": true
+   }
+  }
  }
 ]
