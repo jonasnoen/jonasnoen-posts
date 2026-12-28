@@ -5818,5 +5818,87 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R048",
+  "type": "reel",
+  "createdAt": "2026-12-28",
+  "status": "sending",
+  "format": "creme",
+  "series": "Claude-Codes Teil 47",
+  "topic": "Wohnungs-Bewerber: Wohnungsanzeige + ein paar Sätze über dich eingeben → Tabelle, was der Vermieter laut Anzeige sucht (PASST / FEHLT / KLÄREN), Rückfragen statt Erfinden, fertige Bewerbungs-Nachricht (max. 120 Wörter, ohne sensible Daten), Unterlagen-Checkliste, Fragen für die Besichtigung; Prompt 2 Besichtigungs-Spickzettel mit Prüf-Liste, Prompt 3 Nachricht nach der Besichtigung + Nachfrage",
+  "angle": "Wohnungssuche aus Mieter-Sicht: aus der Masse der Anfragen herausstechen, bevor man die Wohnung hat. Abgrenzung zu R008 (Vertrag vor der Unterschrift prüfen), K008 (Nebenkostenabrechnung, wenn man schon wohnt), K002 (Job-Bewerbung gegen Stellenanzeige) und R013 (DSGVO-Brief): hier die Anfrage an den Vermieter samt Besichtigung.",
+  "hook": "Dieser Prompt schreibt deine Wohnungs-Bewerbung.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produkt- oder Rechtsaussagen mit Zahlen; nutzt nur normale Chat-Funktionen. Unterlagen im Video sind als allgemeine Beispiele gezeigt, der Prompt unterscheidet „aus der Anzeige“ vs. „häufig, vorher nachfragen“. Lena, Frau Berger und die Wohnung sind ein ausgedachtes Beispiel (als „Beispiel“ gekennzeichnet).",
+  "voice": "Jonas Noen (ElevenLabs-Klon 74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R048/reel.mp4",
+  "fileLinkedin": "reels/R048/reel_linkedin.mp4",
+  "tiktokTitle": "Claude schreibt deine Wohnungs-Bewerbung",
+  "caption": "Dieser Prompt schreibt deine Wohnungs-Bewerbung. 🏠\n\nTraumwohnung gefunden – und du bist eine von vielen Anfragen. „Hallo, ist die Wohnung noch frei?“ geht da sofort unter.\n\nDu gibst Claude nur zwei Dinge:\n👉 die Anzeige\n👉 ein paar Sätze über dich (Beruf, wer einzieht, warum genau diese Wohnung)\n\nZurück kommt eine fertige Nachricht an den Vermieter: kurz, persönlich, mit allem, was er laut Anzeige wissen will. Dazu eine Unterlagen-Checkliste und Fragen für die Besichtigung. Fehlt etwas, fragt Claude nach, statt etwas über dich zu erfinden.\n\nIm Guide gibt's zwei Prompts dazu: einen Besichtigungs-Spickzettel mit Prüf-Liste und die Nachricht für danach (inkl. freundlicher Nachfrage).\n\nSpeicher dir das für die nächste Wohnungssuche. 💾 Wie viele Anfragen hast du bei deiner letzten Suche verschickt?\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #Wohnungssuche #PromptTipps #Mietwohnung #JonasNoen",
+  "captionLinkedin": "Wer gerade eine Wohnung sucht, kennt das: Auf eine gute Anzeige kommen viele Anfragen, und die meisten sehen gleich aus. Was hilft, ist eine Nachricht, die auf die Anzeige eingeht und in zwei Sätzen sagt, wer man ist.\n\nIch habe dafür einen Claude-Prompt gebaut. Man gibt die Anzeige und ein paar Sätze über sich ein. Zurück kommen:\n• eine Tabelle, was der Vermieter laut Anzeige sucht – und was davon noch fehlt\n• eine Bewerbungs-Nachricht mit höchstens 120 Wörtern, ohne sensible Daten wie Kontonummer oder Ausweisnummer\n• eine Unterlagen-Checkliste und Fragen für die Besichtigung\n\nZwei weitere Prompts helfen bei der Besichtigung selbst und bei der Nachricht danach.\n\nWichtig bleibt: Claude kennt nur, was man eingibt, und erfindet im besten Fall nichts dazu – deshalb fragt der Prompt nach, statt Lücken zu füllen.\n\nWas hat euch bei der letzten Wohnungssuche am meisten geholfen?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Wohnungs-Bewerber: Anfrage, Checkliste, Besichtigung (Guide mit 3 Prompts)",
+   "text": "Du bist mein Coach für die Wohnungssuche. Schreib mit mir eine Bewerbung auf diese Wohnung, die heraussticht – kurz, persönlich, ohne Floskeln.\n\nDIE ANZEIGE (kompletter Text oder die wichtigsten Punkte): ___\nÜBER MICH (Name, Alter, Beruf/Ausbildung, seit wann, befristet oder unbefristet): ___\nWER ZIEHT EIN (allein, Paar, Kinder, Haustiere, Raucher ja/nein): ___\nWARUM DIESE WOHNUNG (Lage, Arbeitsweg, Schule, was mir gefällt): ___\nWAS ICH ANBIETEN KANN (z. B. ruhig, handwerklich geschickt, langfristig, Einzug flexibel ab ___): ___\nSO SCHREIBE ICH (2–3 Sätze von mir oder „locker“/„förmlich“): ___\nKANAL (Portal-Nachricht, E-Mail oder Telefon-Spickzettel): ___\n\nGeh so vor:\n1. ANZEIGE LESEN: Liste in einer Tabelle, was der Vermieter laut Anzeige sucht oder verlangt (z. B. Unterlagen, Einzugstermin, Nichtraucher, Kontaktweg) und ob meine Angaben dazu passen: PASST / FEHLT / KLÄREN.\n2. RÜCKFRAGEN: Fehlt etwas Wichtiges, stell mir zuerst bis zu 3 kurze Fragen. Erfinde nichts über mich.\n3. NACHRICHT: Schreib die Bewerbung im passenden Kanal: Betreff (bei E-Mail), persönliche Anrede, wenn ein Name in der Anzeige steht, in den ersten 2 Sätzen wer ich bin und warum genau diese Wohnung, dann die Punkte, die der Vermieter laut Anzeige wissen will, zum Schluss ein konkreter Besichtigungs-Vorschlag. Höchstens 120 Wörter.\n4. DATENSCHUTZ: Keine Ausweisnummer, Kontodaten oder Gehaltszahlen in die erste Nachricht – nur sagen, dass die Unterlagen bereitliegen.\n5. UNTERLAGEN-CHECKLISTE: Was ich laut Anzeige mitbringen soll, plus was Vermieter häufig zusätzlich anfragen – jeweils mit Status „aus der Anzeige“ oder „häufig, vorher nachfragen“.\n6. BESICHTIGUNG: 6 Fragen, die ich bei der Besichtigung stellen sollte (Kosten, Einzug, Zustand, Hausregeln), passend zu dieser Anzeige.\n\nAusgabe: Tabelle aus Schritt 1, dann die Nachricht, dann 2 alternative Einstiegssätze, die Checkliste und die Fragen.",
+   "hinweis": "Anzeige und ein paar Sätze über dich einsetzen – Claude prüft, was der Vermieter sucht, fragt bei Lücken nach und schreibt eine kurze, persönliche Anfrage samt Checkliste und Besichtigungsfragen."
+  },
+  "guide": {
+   "titel": "Guide: Deine Wohnungs-Bewerbung in 15 Minuten",
+   "ziel": "Aus einer Anzeige und ein paar Sätzen über dich eine Anfrage machen, die heraussticht, gut vorbereitet zur Besichtigung gehen und danach richtig nachhaken.",
+   "schritte": [
+    {
+     "titel": "Anzeige komplett kopieren.",
+     "text": "Den ganzen Anzeigentext nehmen, nicht nur Preis und Zimmer – darin steht oft, was der Vermieter sucht (Einzugstermin, Unterlagen, Kontaktweg)."
+    },
+    {
+     "titel": "Prompt 1: Anfrage schreiben lassen.",
+     "text": "Deine Angaben einsetzen und Claudes Rückfragen beantworten. Die Tabelle zeigt dir, was noch FEHLT – das klärst du, bevor du sendest."
+    },
+    {
+     "titel": "Einmal laut lesen und abschicken.",
+     "text": "Klingt ein Satz nicht nach dir: „Sag das einfacher, so wie ich rede.“ Unterlagen nach Checkliste in einem Ordner bereitlegen, aber sensible Daten erst schicken, wenn der Vermieter sie wirklich anfragt."
+    },
+    {
+     "titel": "Prompt 2: Besichtigung vorbereiten.",
+     "text": "Spickzettel mit 20-Sekunden-Vorstellung, Prüf-Liste für die Wohnung und die wichtigsten Fragen – aufs Handy."
+    },
+    {
+     "titel": "Prompt 3: Nach der Besichtigung nachhaken.",
+     "text": "Am selben Tag kurz danken und Interesse zeigen, nach ein paar Tagen ohne Antwort freundlich nachfragen."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Wohnungs-Bewerber",
+     "text": "Du bist mein Coach für die Wohnungssuche. Schreib mit mir eine Bewerbung auf diese Wohnung, die heraussticht – kurz, persönlich, ohne Floskeln.\n\nDIE ANZEIGE (kompletter Text oder die wichtigsten Punkte): ___\nÜBER MICH (Name, Alter, Beruf/Ausbildung, seit wann, befristet oder unbefristet): ___\nWER ZIEHT EIN (allein, Paar, Kinder, Haustiere, Raucher ja/nein): ___\nWARUM DIESE WOHNUNG (Lage, Arbeitsweg, Schule, was mir gefällt): ___\nWAS ICH ANBIETEN KANN (z. B. ruhig, handwerklich geschickt, langfristig, Einzug flexibel ab ___): ___\nSO SCHREIBE ICH (2–3 Sätze von mir oder „locker“/„förmlich“): ___\nKANAL (Portal-Nachricht, E-Mail oder Telefon-Spickzettel): ___\n\nGeh so vor:\n1. ANZEIGE LESEN: Liste in einer Tabelle, was der Vermieter laut Anzeige sucht oder verlangt (z. B. Unterlagen, Einzugstermin, Nichtraucher, Kontaktweg) und ob meine Angaben dazu passen: PASST / FEHLT / KLÄREN.\n2. RÜCKFRAGEN: Fehlt etwas Wichtiges, stell mir zuerst bis zu 3 kurze Fragen. Erfinde nichts über mich.\n3. NACHRICHT: Schreib die Bewerbung im passenden Kanal: Betreff (bei E-Mail), persönliche Anrede, wenn ein Name in der Anzeige steht, in den ersten 2 Sätzen wer ich bin und warum genau diese Wohnung, dann die Punkte, die der Vermieter laut Anzeige wissen will, zum Schluss ein konkreter Besichtigungs-Vorschlag. Höchstens 120 Wörter.\n4. DATENSCHUTZ: Keine Ausweisnummer, Kontodaten oder Gehaltszahlen in die erste Nachricht – nur sagen, dass die Unterlagen bereitliegen.\n5. UNTERLAGEN-CHECKLISTE: Was ich laut Anzeige mitbringen soll, plus was Vermieter häufig zusätzlich anfragen – jeweils mit Status „aus der Anzeige“ oder „häufig, vorher nachfragen“.\n6. BESICHTIGUNG: 6 Fragen, die ich bei der Besichtigung stellen sollte (Kosten, Einzug, Zustand, Hausregeln), passend zu dieser Anzeige.\n\nAusgabe: Tabelle aus Schritt 1, dann die Nachricht, dann 2 alternative Einstiegssätze, die Checkliste und die Fragen.",
+     "wann": "Sobald du eine passende Anzeige gefunden hast – vor der ersten Nachricht."
+    },
+    {
+     "titel": "Prompt 2 · Besichtigungs-Spickzettel",
+     "text": "Ich habe morgen die Besichtigung für diese Wohnung: ___ (Anzeige oder deine Notizen einfügen)\n\n1. Mach mir einen Besichtigungs-Spickzettel fürs Handy: 3 Sätze, mit denen ich mich in 20 Sekunden vorstelle (aus meinen Angaben: ___).\n2. Eine Prüf-Liste zum Abhaken in der Wohnung: Fenster, Feuchtigkeit/Schimmel-Spuren, Heizung, Wasserdruck, Handyempfang, Keller/Stellplatz, Geräusche – jeweils mit „worauf achten“.\n3. Die 6 wichtigsten Fragen an den Vermieter, sortiert nach Wichtigkeit, mit Platz für die Antwort.\n4. Eine Tabelle für danach: Was hat gefallen / was stört / offene Punkte / Bauchgefühl 1–5.\nHalte alles so kurz, dass es ohne Scrollen auf einen Bildschirm passt.",
+     "wann": "Am Abend vor der Besichtigung."
+    },
+    {
+     "titel": "Prompt 3 · Nach der Besichtigung",
+     "text": "Ich war bei der Besichtigung. Meine Notizen: ___ (Eindruck, Antworten des Vermieters, offene Punkte)\nWohnung und Ansprechpartner: ___\nIch will die Wohnung: ja / unsicher\n\n1. Wenn ja: Schreib eine kurze Nachricht für heute (Dank, ein konkretes Detail aus dem Gespräch, mein klares Interesse, welche Unterlagen ich sende oder bereitliegen habe, wann ich erreichbar bin). Höchstens 80 Wörter.\n2. Wenn ich nach 5 Werktagen nichts gehört habe: eine freundliche Nachfrage (höchstens 50 Wörter), nicht drängelig.\n3. Wenn unsicher: Stell mir 4 Fragen, die mir bei der Entscheidung helfen, und vergleiche mit diesen anderen Wohnungen: ___ (falls vorhanden) in einer Tabelle.\n4. Markiere alles, was ich vor einer Zusage noch klären sollte, mit [KLÄREN].",
+     "wann": "Direkt nach der Besichtigung und noch einmal, wenn keine Antwort kommt."
+    }
+   ],
+   "beispiel": "Lena, 29, Pflegefachkraft, unbefristet angestellt, sucht eine 2-Zimmer-Wohnung nahe ihrer Klinik (ausgedachtes Beispiel). Sie kopiert die Anzeige und schreibt drei Sätze über sich. Claude zeigt: Einzugstermin PASST, Nichtraucherin PASST, „Unterlagen per E-Mail“ KLÄREN. Nach einer Rückfrage (ab wann kann sie einziehen?) kommt eine 100-Wörter-Nachricht an Frau Berger mit Besichtigungs-Vorschlag. Am Vorabend macht Prompt 2 den Spickzettel, nach dem Termin schreibt Prompt 3 die Dankes-Nachricht.",
+   "check": [
+    "Steht in den ersten zwei Sätzen, wer du bist und warum genau diese Wohnung?",
+    "Geht die Nachricht auf das ein, was in der Anzeige verlangt wird?",
+    "Keine Ausweis-, Konto- oder Gehaltszahlen in der ersten Nachricht?",
+    "Ist alles, was Claude geschrieben hat, wahr – nichts dazuerfunden?"
+   ]
+  },
+  "faceOffset": 86.5,
+  "music": "assets/music/groove-115.mp3",
+  "sha256": "16c11c07092f005928c84092858cdd9e38b870a9497eebc7e44c577e015b1843",
+  "durationSec": 17.1,
+  "durationSecLinkedin": 14.9,
+  "costUsd": 0.14,
+  "plannedFor": "2026-12-28T18:30:00+01:00"
  }
 ]
