@@ -5929,5 +5929,86 @@
     "firstComment": true
    }
   }
+ },
+ {
+  "id": "R049",
+  "type": "reel",
+  "createdAt": "2026-12-29",
+  "status": "sending",
+  "format": "memoji",
+  "series": "Claude-Codes Teil 48",
+  "topic": "Angebote-Vergleicher: 2–3 Handwerker-Angebote (Text, Foto oder PDF) + Projekt und Prioritäten eingeben → Vergleichs-Tabelle (Preis, Leistungen, Material, Anfahrt, Termin, Gewährleistung, Zahlung; FEHLT/KLÄREN), jede Position nachgerechnet, ungleicher Umfang und Kosten-Risiken markiert, fertige Rückfragen pro Firma, Fazit nach Prioritäten; Prompt 2 Antworten einarbeiten + Ampel, Prompt 3 Auftrags-Mail, Absagen, Checkliste für Umsetzung und Abnahme",
+  "angle": "Auftraggeber-Sicht: mehrere Angebote fair vergleichen, bevor man unterschreibt. Abgrenzung zu K005 (eigenes Angebot schreiben/Rechnung prüfen als Selbstständiger), R008 (Vertrag prüfen), R022 (Kauf-Check im Online-Shop) und K008 (Nebenkosten).",
+  "hook": "Dieser Prompt vergleicht jedes Handwerker-Angebot für dich.",
+  "themaQuelle": "eigenes Thema (alle Radar-Themen in themen/de.md genutzt)",
+  "source": "Keine Produkt-, Rechts- oder Marktpreis-Aussagen; nutzt nur normale Chat-Funktionen (Text/Foto/PDF einfügen). Firmen, Preise und Positionen im Video sind ein ausgedachtes Beispiel (im Bild als „Beispiel“ gekennzeichnet); der Rechenfehler im Beispiel ist gewollt (22 × 11 = 242).",
+  "voice": "Jonas Noen (ElevenLabs-Klon 74F3tCXf85gKkgYnJulQ), eleven_v4, 1 Generation, Tempo 1,15; Wort-Zeiten aus dem Alignment der Sprachgenerierung (durch 1,15 geteilt)",
+  "lipsync": "veed-lipsync",
+  "file": "reels/R049/reel.mp4",
+  "fileLinkedin": "reels/R049/reel_linkedin.mp4",
+  "tiktokTitle": "Claude vergleicht deine Handwerker-Angebote",
+  "caption": "Dieser Prompt vergleicht jedes Handwerker-Angebot für dich. 🔨\n\nDrei Angebote, drei Formate, drei Preise – und keiner weiß, ob da überhaupt dasselbe drinsteht. Einer mit Material, einer ohne, einer „nach Aufwand“.\n\n👉 Angebote reinkopieren oder als Foto/PDF hochladen\n👉 Claude baut eine Tabelle: Preis, Leistung, Termin – und schreibt FEHLT, wo etwas nicht drinsteht\n👉 Jede Position wird nachgerechnet, schwammige Stellen werden markiert\n👉 Dazu fertige Rückfragen an jede Firma\n\nErst fragen, dann unterschreiben. Speicher dir das für das nächste Projekt. 💾\n\nKommentiere PROMPT und ich schick dir den Guide.\n\n#Claude #KI #PromptTipps #Handwerker #Renovieren #JonasNoen",
+  "captionLinkedin": "Wer schon mal drei Handwerker-Angebote nebeneinander gelegt hat, kennt das Problem: unterschiedliche Formate, unterschiedliche Positionen – und am Ende vergleicht man einen Preis mit Material gegen einen ohne.\n\nIch habe dafür einen Claude-Prompt gebaut. Man gibt Projekt, Prioritäten und die Angebote (Text, Foto oder PDF) ein und bekommt:\n• eine Vergleichs-Tabelle mit Preis, Leistungen, Material, Termin, Gewährleistung und Zahlungsbedingungen – Lücken als FEHLT markiert\n• jede Position nachgerechnet (Menge × Einzelpreis, Summen)\n• Hinweise, wo die Angebote nicht denselben Umfang abdecken, und welche Positionen ein Kostenrisiko sind\n• fertige Rückfragen an jede Firma\n\nWichtig dabei: Der Prompt erfindet keine Marktpreise und ersetzt keine Beratung – er sorgt dafür, dass man die richtigen Fragen stellt, bevor man unterschreibt. Zwei weitere Prompts arbeiten die Antworten ein und schreiben Auftrags-Mail und Absagen.\n\nWie vergleicht ihr Angebote – Bauchgefühl, Tabelle oder einfach das günstigste?\n\nDen kompletten Guide mit allen Prompts findest du im ersten Kommentar 👇",
+  "vorlage": {
+   "titel": "Angebote-Vergleicher: Handwerker-Angebote fair vergleichen (Guide mit 3 Prompts)",
+   "text": "Du bist mein neutraler Berater für Handwerker-Angebote (z. B. Maler, Elektriker, Sanitär, Dach, Garten). Vergleiche die Angebote unten so, dass ich fair entscheiden kann – ohne zu raten.\n\nDAS PROJEKT (was gemacht werden soll, Größe/Fläche, Wunschtermin): ___\nWAS MIR WICHTIG IST (z. B. Preis, Termin, Qualität, Garantie, alles aus einer Hand): ___\nANGEBOT 1 (Firma + kompletter Text oder Foto/PDF): ___\nANGEBOT 2: ___\nANGEBOT 3 (optional): ___\n\nGeh so vor:\n1. VERGLEICHS-TABELLE: Eine Zeile pro Punkt, eine Spalte pro Angebot: Gesamtpreis (netto/brutto, wie angegeben), enthaltene Leistungen, Material, Anfahrt/Entsorgung/Gerüst, Stundensatz bei Arbeiten nach Aufwand, Termin und Dauer, Gewährleistung/Garantie, Zahlungsbedingungen, Gültigkeit des Angebots. Steht etwas nicht drin, schreib FEHLT. Ist es unklar formuliert, schreib KLÄREN.\n2. NACHRECHNEN: Prüfe bei jeder Position Menge × Einzelpreis und die Summen. Abweichungen zeige als „steht da / richtig wäre“. Rechne nur mit Zahlen, die im Angebot stehen.\n3. GLEICHER UMFANG? Markiere, wo die Angebote nicht dasselbe abdecken (z. B. einer mit Material, einer ohne), und zeig, was das für den Preisvergleich bedeutet. Schätze keine fehlenden Preise.\n4. KOSTEN-RISIKEN: Liste Positionen „nach Aufwand“, pauschale Zuschläge, Eventualpositionen und schwammige Formulierungen – jeweils mit kurzer Begründung.\n5. RÜCKFRAGEN: Schreib pro Firma 3–5 konkrete, höfliche Fragen, die die Lücken schließen – fertig zum Kopieren.\n6. FAZIT: Welches Angebot passt nach meinen Prioritäten am besten und warum – mit dem Hinweis, was vor der Entscheidung noch geklärt sein muss.\n\nRegeln: Nichts erfinden, keine Marktpreise aus dem Gedächtnis, keine Rechtsberatung. Wenn ein Angebot schlecht lesbar ist, sag mir, welche Stellen du nicht lesen konntest.",
+   "hinweis": "Projekt, Prioritäten und 2–3 Angebote einfügen – du bekommst eine Vergleichs-Tabelle mit Lücken, nachgerechneten Positionen und fertigen Rückfragen."
+  },
+  "guide": {
+   "titel": "Guide: Handwerker-Angebote vergleichen, bevor du unterschreibst",
+   "ziel": "Aus zwei oder drei unübersichtlichen Angeboten eine faire Entscheidung machen: gleicher Umfang, nachgerechnete Preise, Lücken geklärt, Auftrag schriftlich festgehalten.",
+   "schritte": [
+    {
+     "titel": "Angebote sammeln",
+     "text": "Mindestens zwei, besser drei Angebote zum gleichen Projekt holen. Komplett einfügen oder als Foto/PDF hochladen – inklusive Kleingedrucktem wie Zahlungsbedingungen und Gültigkeit."
+    },
+    {
+     "titel": "Prompt 1: Vergleichs-Tabelle",
+     "text": "Projekt und deine Prioritäten dazuschreiben. Claude baut die Tabelle, rechnet jede Position nach, markiert FEHLT/KLÄREN und schreibt Rückfragen pro Firma."
+    },
+    {
+     "titel": "Rückfragen verschicken",
+     "text": "Die fertigen Fragen per Mail an die Firmen schicken. Antworten schriftlich sammeln – mündliche Zusagen sind später schwer nachzuweisen."
+    },
+    {
+     "titel": "Prompt 2: Antworten einarbeiten",
+     "text": "Antworten einfügen: Claude aktualisiert die Tabelle, rechnet einen vergleichbaren Preis für den gleichen Umfang und gibt eine Ampel pro Angebot."
+    },
+    {
+     "titel": "Prompt 3: Auftrag festhalten",
+     "text": "Auftrags-Mail mit allen geklärten Punkten, höfliche Absagen und eine Checkliste für Umsetzung, Abnahme und Schlussrechnung."
+    }
+   ],
+   "prompts": [
+    {
+     "titel": "Prompt 1 · Angebote-Vergleicher",
+     "text": "Du bist mein neutraler Berater für Handwerker-Angebote (z. B. Maler, Elektriker, Sanitär, Dach, Garten). Vergleiche die Angebote unten so, dass ich fair entscheiden kann – ohne zu raten.\n\nDAS PROJEKT (was gemacht werden soll, Größe/Fläche, Wunschtermin): ___\nWAS MIR WICHTIG IST (z. B. Preis, Termin, Qualität, Garantie, alles aus einer Hand): ___\nANGEBOT 1 (Firma + kompletter Text oder Foto/PDF): ___\nANGEBOT 2: ___\nANGEBOT 3 (optional): ___\n\nGeh so vor:\n1. VERGLEICHS-TABELLE: Eine Zeile pro Punkt, eine Spalte pro Angebot: Gesamtpreis (netto/brutto, wie angegeben), enthaltene Leistungen, Material, Anfahrt/Entsorgung/Gerüst, Stundensatz bei Arbeiten nach Aufwand, Termin und Dauer, Gewährleistung/Garantie, Zahlungsbedingungen, Gültigkeit des Angebots. Steht etwas nicht drin, schreib FEHLT. Ist es unklar formuliert, schreib KLÄREN.\n2. NACHRECHNEN: Prüfe bei jeder Position Menge × Einzelpreis und die Summen. Abweichungen zeige als „steht da / richtig wäre“. Rechne nur mit Zahlen, die im Angebot stehen.\n3. GLEICHER UMFANG? Markiere, wo die Angebote nicht dasselbe abdecken (z. B. einer mit Material, einer ohne), und zeig, was das für den Preisvergleich bedeutet. Schätze keine fehlenden Preise.\n4. KOSTEN-RISIKEN: Liste Positionen „nach Aufwand“, pauschale Zuschläge, Eventualpositionen und schwammige Formulierungen – jeweils mit kurzer Begründung.\n5. RÜCKFRAGEN: Schreib pro Firma 3–5 konkrete, höfliche Fragen, die die Lücken schließen – fertig zum Kopieren.\n6. FAZIT: Welches Angebot passt nach meinen Prioritäten am besten und warum – mit dem Hinweis, was vor der Entscheidung noch geklärt sein muss.\n\nRegeln: Nichts erfinden, keine Marktpreise aus dem Gedächtnis, keine Rechtsberatung. Wenn ein Angebot schlecht lesbar ist, sag mir, welche Stellen du nicht lesen konntest.",
+     "wann": "Sobald du zwei oder mehr Angebote hast."
+    },
+    {
+     "titel": "Prompt 2 · Antworten einarbeiten + Ampel",
+     "text": "Hier sind die Antworten der Handwerker auf meine Rückfragen: ___\n\nAktualisiere die Vergleichs-Tabelle von vorhin:\n1. Markiere jede Zeile, die sich geändert hat, mit NEU und schreib den alten Stand daneben.\n2. Rechne – wo jetzt möglich – einen vergleichbaren Gesamtpreis für den gleichen Leistungsumfang aus (nur mit Zahlen aus Angeboten und Antworten, Rechenweg zeigen).\n3. Liste, was immer noch offen ist (KLÄREN), und schreib dafür eine kurze Nachfass-Nachricht.\n4. Gib eine neue Empfehlung nach meinen Prioritäten mit einer Ampel pro Angebot (grün = passt, gelb = mit Vorbehalt, rot = nein) und je einem Satz Begründung.",
+     "wann": "Wenn die Firmen auf deine Rückfragen geantwortet haben (im selben Chat)."
+    },
+    {
+     "titel": "Prompt 3 · Auftrag, Absagen, Abnahme-Check",
+     "text": "Ich habe mich für das Angebot von ___ entschieden. Hilf mir beim Abschluss:\n1. AUFTRAGS-MAIL: Schreib eine kurze, freundliche Auftragsbestätigung, die alles Wichtige schriftlich festhält: Angebotsnummer und Datum, Leistungsumfang inkl. der geklärten Punkte aus unseren Rückfragen, Gesamtpreis, Termin, Zahlungsbedingungen. Lücken markiere mit [PRÜFEN].\n2. ABSAGEN: Schreib für jede andere Firma eine kurze, höfliche Absage (2–3 Sätze, ohne Details zu Preisen der Konkurrenz).\n3. CHECKLISTE FÜR DIE UMSETZUNG: Was ich vor Beginn klären sollte (Zugang, Möbel, Strom/Wasser), was ich während der Arbeit festhalte (Fotos, Absprachen schriftlich) und worauf ich bei der Abnahme und der Schlussrechnung achte (Abgleich mit Angebot, Nachträge nur mit Zustimmung).",
+     "wann": "Wenn du dich entschieden hast."
+    }
+   ],
+   "beispiel": "Wohnzimmer streichen, drei Maler: Müller 2.380 €, Schulz 1.950 €, Krause 2.610 €. Die Tabelle zeigt: Bei Schulz FEHLT das Material, die Anfahrt ist unklar und der Termin offen. Beim Nachrechnen fällt auf: „Decke 22 m² × 11,00 € = 282,00 €“ – richtig wären 242,00 €. Krause hat „Kleinmaterial nach Aufwand“ ohne Obergrenze. Claude schreibt drei Rückfragen-Mails; nach den Antworten liegt das günstigste Angebot mit Material plötzlich nicht mehr vorn. (Ausgedachtes Beispiel.)",
+   "check": [
+    "Decken alle Angebote denselben Umfang ab (Material, Anfahrt, Entsorgung)?",
+    "Sind alle Rechenfehler und FEHLT/KLÄREN-Punkte schriftlich geklärt?",
+    "Stehen Preis, Termin und Zahlungsbedingungen in der Auftrags-Mail?",
+    "Bei größeren Summen oder Streit: Fachberatung (z. B. Verbraucherzentrale) statt nur KI."
+   ]
+  },
+  "music": "assets/music/lofi-105.mp3",
+  "sha256": "7ab58773da00e965ad4e3dfbd351a3f4d34959d922f99db670b8cfd3683f66e8",
+  "durationSec": 18.8,
+  "durationSecLinkedin": 16.7,
+  "costUsd": 0.14,
+  "plannedFor": "2026-12-29T18:45:00+01:00"
  }
 ]
