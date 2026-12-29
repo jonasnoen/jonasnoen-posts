@@ -5934,7 +5934,7 @@
   "id": "R049",
   "type": "reel",
   "createdAt": "2026-12-29",
-  "status": "sending",
+  "status": "scheduled",
   "format": "memoji",
   "series": "Claude-Codes Teil 48",
   "topic": "Angebote-Vergleicher: 2–3 Handwerker-Angebote (Text, Foto oder PDF) + Projekt und Prioritäten eingeben → Vergleichs-Tabelle (Preis, Leistungen, Material, Anfahrt, Termin, Gewährleistung, Zahlung; FEHLT/KLÄREN), jede Position nachgerechnet, ungleicher Umfang und Kosten-Risiken markiert, fertige Rückfragen pro Firma, Fazit nach Prioritäten; Prompt 2 Antworten einarbeiten + Ampel, Prompt 3 Auftrags-Mail, Absagen, Checkliste für Umsetzung und Abnahme",
@@ -6009,6 +6009,35 @@
   "durationSec": 18.8,
   "durationSecLinkedin": 16.7,
   "costUsd": 0.14,
-  "plannedFor": "2026-12-29T18:45:00+01:00"
+  "plannedFor": "2026-12-29T18:30:00+01:00",
+  "mediaCommit": "27d47ea63968c56579e9a91d19731afed3d74056",
+  "metricool": {
+   "postId": 492507683,
+   "uuid": "-5625659367626683622",
+   "publishAt": "2026-12-29T18:30:00+01:00",
+   "providers": [
+    "instagram",
+    "tiktok"
+   ]
+  },
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 492507683,
+    "scheduledAt": "2026-12-29T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 492507683,
+    "scheduledAt": "2026-12-29T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 492508002,
+    "uuid": "-7969247775555238776",
+    "scheduledAt": "2026-12-29T18:30:00+01:00",
+    "firstComment": true
+   }
+  }
  }
 ]
