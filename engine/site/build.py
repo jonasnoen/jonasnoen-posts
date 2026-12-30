@@ -32,6 +32,13 @@ def num(e):
 
 
 items = [e for e in entries if e.get('vorlage')][::-1]  # Reihenfolge in register.json = zeitlich; neueste zuerst
+# Vorgeplante Posts: erst am Sendetag ganz oben, vorher direkt unter dem aktuellen Guide (täglich neu bauen!)
+import datetime
+from zoneinfo import ZoneInfo
+_heute = datetime.datetime.now(ZoneInfo('Europe/Berlin')).date().isoformat()
+_vor = [e for e in items if (e.get('plannedFor') or '')[:10] > _heute]
+_da = [e for e in items if e not in _vor]
+items = _da[:1] + _vor[::-1] + _da[1:]
 TYP = {'reel': 'Reel', 'carousel': 'Carousel' if EN else 'Karussell', 'clip': 'Video', 'guide': 'Guide'}
 
 cards = []

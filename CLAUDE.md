@@ -7,16 +7,54 @@ auch eine geplante Aufgabe, liest zuerst diese Datei und `register.json`.
 **Alles ist öffentlich.** Keine Zugangsdaten, Tokens, Passwörter, Entwürfe oder privaten Daten
 hier ablegen. Nur fertige, freigegebene Medien, die Post-Liste und Quellcode der Animationen.
 
-## Wochenplan (tägliche Aufgabe, ein Post pro Tag, Zeitzone Europe/Berlin)
+## Neue Stile (seit 30.12.2026, vom Nutzer: „Verschiedenes testen und hochwertiger“, „wieder jeden Tag posten“)
 
-| Mo | Di | Mi | Do | Fr | Sa | So |
-|---|---|---|---|---|---|---|
-| Tipp-Reel | Tipp-Reel | Tipp-Reel | Karussell | Tipp-Reel | Tipp-Reel | **Stil-Experiment** |
+**Creme (reel5), Memoji (reel2) und Karussells sind abgelöst.** Der Nutzer findet sie zu schwach. Jeden Tag ein Reel in einem
+der neuen Stile, `format: "neu"` + Feld `style`. Dieser Abschnitt geht allen älteren Abschnitten vor (Format-Test, 15–20-Sekunden-Regel,
+Fließtext-Label, Lipsync); Themen-, Guide-, Fakten-, Caption- und Metricool-Regeln unten gelten weiter.
 
-**YouTube-Shorts nicht automatisch posten** (vom Nutzer entschieden: sind meist nur Auszüge aus
-Long-Form-Videos und zu langsam fürs Kurzformat). Ausnahme: Jonas legt einen Short ausdrücklich
-als Eintrag mit `type: "clip"` und Status `ready` in `register.json` an – dann ersetzt er das
-nächste Tipp-Reel (Ablauf siehe „Clips“ unten).
+| Stil | Vorlage | Machart |
+|---|---|---|
+| `fliessband` | `engine/neu/fliessband` | Dunkel, EINE durchgehende Kamerafahrt, ein Gegenstand fährt durch 3–5 Stationen und füllt sich |
+| `tutorial` | `engine/neu/tutorial` | Hell, fester Kopfbereich mit Memoji als Sprecher, Schritte 1–4, Karten stapeln sich, dazwischen Großschrift |
+| `buehne` | `engine/neu/buehne` | Dunkel, ein großer Gegenstand im Strahlenkranz, Memoji groß unten rechts, Kernwörter links, Farbe der ganzen Szene kippt einmal |
+
+**Plan:** täglich 18:30 Uhr, reihum fliessband → tutorial → buehne (nächster = der, der am längsten nicht dran war).
+**Sonntags ein ganz neuer vierter Stil** in derselben Qualität (Feld `style` = neuer Name, danach als Vorlage in `engine/neu/<name>` ablegen).
+Auswertung am **14.01.2027**: Aufrufe, Zuschauzeit und Wegwisch-Rate je `style` vergleichen, schwächsten Stil ersetzen.
+Ist für heute schon ein Post geplant (Metricool): nichts Neues posten, aber `python3 engine/site/build.py` ausführen und `docs/` pushen –
+die Guide-Seite setzt den Guide des Tages erst an seinem Sendetag nach oben.
+
+**Qualitätsmaßstab (Pflicht, sonst nicht posten):**
+1. **Neue Szene pro Thema.** Von der Vorlage bleiben Rahmen, Untertitel, Kamera und CTA. Alle Bilder dazwischen werden für das Thema neu
+   gezeichnet. Nie nur Texte austauschen. Zwei Reels mit demselben Stil dürfen nicht gleich aussehen.
+2. **Metapher statt Textkarte:** Jeder Punkt wird ein Gegenstand (Radar, Schredder, Farbeimer). Pro Reel **ein neues 3D-Objektblatt**
+   (4 Objekte, 2×2, `gemini-3-pro-image`, ca. 20 Cent, reines Schwarz als Grund bei dunklen, reines Weiß bei hellen Stilen, kein Text, keine Logos),
+   freistellen und nach `engine/neu/img/`. Vorhandene Objekte dürfen mitbenutzt werden.
+3. **Roter Faden:** ein Gegenstand läuft von Bild 1 bis zum Ende mit und verändert sich.
+4. **Tempo:** mindestens jede Sekunde etwas Neues, genau auf dem Wort, das es erklärt (`S(i)` = Start von Wort i).
+5. **Bild 1** hat schon Titel, Gegenstand und Bewegung. Keine leeren Karten, kein Einblenden aus dem Nichts.
+6. Problem rot, Lösung grün. 25–40 Sekunden, 80–110 Wörter, Schluss gesprochen: „…, folg mir und kommentiere Prompt. Dann schick ich ihn dir.“
+7. Prüfen: Kontaktbogen mit 2 Bildern pro Sekunde ansehen (`fps=2,tile`) und jeden Übergang; doppelte Objekte, abgeschnittener Text,
+   verdeckte Texte, leere Flächen beheben und neu rendern.
+8. Keine fremden Logos, Figuren oder Marken-Oberflächen. Beispiele als „Beispiel“ kennzeichnen. Fremde Reels sind nur Maßstab, nie Vorlage zum Abzeichnen.
+
+**Bauen:** Arbeitsordner neben `lib.js` anlegen (`engine/neu/<arbeit>/` mit `scene.js`, `scene.html`, `words.json`, `voice.mp3`), Schriften einmal
+`mkdir engine/neu/nm && cp engine/neu/package.json engine/neu/nm/ && (cd engine/neu/nm && npm i)`. Stimme wie unten (Klon, eleven_v4, 1 Generation, `atempo=1.15`);
+Wortzeiten stehen direkt im Ergebnis der Sprach-Generierung (`words`), durch 1,15 teilen. Dann
+`NODE_PATH=/opt/npm-tools/node_modules ASSETS=<repo>/assets TS=0.03,1,2 node ../render.cjs stills st` und
+`… MUSIC=<repo>/assets/music/<datei> MUSIC_VOL=0.1 node ../render.cjs full reel.mp4` (Lautheit −14 LUFS macht das Skript).
+**LinkedIn-Fassung:** derselbe Aufruf mit `NO_CTA=1` (`full reel_linkedin.mp4`): schneidet den PROMPT-Teil ab und zeigt „Guide im ersten Kommentar“;
+`G.cta` muss dafür kurz vor dem ersten Wort des Schlusses liegen. `cut_cta.py` wird hier nicht gebraucht.
+Fertig ablegen in `reels/R###/` (reel.mp4, reel_linkedin.mp4, `source/`). Kosten ca. 25 Cent pro Reel, mehr als 60 Cent nie.
+Klappt ein Stil nicht sauber: lieber einen einfacheren Aufbau im selben Stil, nicht zurück zu creme/memoji.
+
+## Wochenplan
+
+Jeden Tag ein Reel (siehe „Neue Stile“). Karussells nur, wenn der Nutzer ausdrücklich eins will.
+
+**YouTube-Shorts nicht automatisch posten** (vom Nutzer entschieden). Ausnahme: Eintrag `type: "clip"` mit Status `ready`,
+den Jonas selbst angelegt hat – dann ersetzt er das nächste Reel (Ablauf siehe „Clips“ unten).
 
 - Veröffentlichungszeit: **18:30 Uhr** (über Metricool planen, autoPublish).
 - **LinkedIn (seit 06.11.2026, vom Nutzer gewünscht):** jedes Reel zusätzlich auf LinkedIn (Marke 7001759, Provider `linkedin`,
@@ -30,11 +68,10 @@ nächste Tipp-Reel (Ablauf siehe „Clips“ unten).
   in Metricool geplant/veröffentlicht ist. Wenn ja: nichts tun.
 - **Niemals Duplikate:** Kein Short, dessen `sourceVideoId` schon in `register.json` steht.
   Kein Reel/Karussell mit gleichem Thema UND Blickwinkel wie ein bestehender Eintrag.
-- **Fallback:** Klappt an einem Karussell-Tag etwas nicht, stattdessen ein Tipp-Reel posten.
 - Ein fertiges, noch nicht gepostetes Element mit Status `ready` in `register.json`
   (z. B. K001) wird bevorzugt verwendet, wenn sein Typ an dem Tag dran ist.
 
-## Format-Test (bis Auswertung am 19.11.2026)
+## ARCHIV: Format-Test Creme/Memoji (beendet 30.12.2026, nicht mehr verwenden)
 
 Tipp-Reels wechseln der Reihe nach zwischen zwei Formaten – **Creme → Memoji → Creme …**
 (nächstes Format = das auf das Format des letzten Tipp-Reels in `register.json` folgt; erstes Reel: Creme):
@@ -60,7 +97,7 @@ Stimme → `face.mp4`. Rendern mit `FPS=30`. Neues Rohmaterial von Jonas: stumm,
 
 Memoji (reel2) bleibt wie unten beschrieben (25 fps). Nach dem Test: Gewinner wird Standard.
 
-## Die ersten 3 Sekunden (seit 12.11.2026, vom Nutzer gewünscht – gilt für DE und EN)
+## ARCHIV: Die ersten 3 Sekunden (alte Stile, seit 12.11.2026)
 
 Auswertung bis 11.11.: Jedes Reel blieb bei ca. 110 Aufrufen hängen, **63–77 % wischten in den ersten 3 s weg**,
 Ø Zuschauzeit 4–5 s von ~25 s. Nur das Märchen (R003) lief besser. Deshalb ab sofort:
@@ -75,7 +112,7 @@ Auswertung bis 11.11.: Jedes Reel blieb bei ca. 110 Aufrufen hängen, **63–77 
 4. **Kürzer:** 15–20 Sekunden, ca. 45–55 Wörter inkl. CTA. Lieber ein Schritt weniger zeigen – der Rest steht im Guide.
 5. Vor dem Posten Kontrollbilder bei 0,1 s, 1,5 s und 3 s ansehen: großes Gesicht/Memoji + Hook gut lesbar? Ab ~2,5 s Ergebnis-Grafik?
 
-## Stil-Experimente (sonntags, seit 03.11.2026, vom Nutzer gewünscht)
+## Stil-Ideen für den Sonntag (ergänzt „Neue Stile“)
 
 Jeden **Sonntag** ersetzt ein Stil-Experiment das Tipp-Reel. Ziel: testen, ob ein ganz anderer Look/Erzählform besser
 läuft (Anlass: R003, Ukiyo-e-Märchen). Die Creme/Memoji-Rotation zählt an Sonntagen nicht weiter.

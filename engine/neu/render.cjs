@@ -1,0 +1,22 @@
+const {chromium}=require('playwright');const fs=require('fs');const path=require('path');const {spawn,execFileSync}=require('child_process');
+const A=process.env.ASSETS,R=__dirname,FPS=30;
+const run=a=>new Promise((s,j)=>{const p=spawn('ffmpeg',a,{stdio:['ignore','inherit','inherit']});p.on('close',c=>c?j(new Error('ffmpeg '+c)):s())});
+(async()=>{const [mode,out]=process.argv.slice(2),dir=process.cwd();const words=JSON.parse(fs.readFileSync('words.json'));
+const im={};for(const [d,re] of [[R+'/img',/\.png$/],[A+'/avatar',/^(point|think|surprised|thumbs|wave)(_talk)?\.png$/]])for(const f of fs.readdirSync(d))if(re.test(f))im[f.replace('.png','')]='data:image/png;base64,'+fs.readFileSync(d+'/'+f).toString('base64');
+const pcm=execFileSync('ffmpeg',['-v','error','-i','voice.mp3','-ac','1','-ar','15000','-f','s16le','-'],{maxBuffer:1<<28});const s=new Int16Array(pcm.buffer,pcm.byteOffset,pcm.length>>1),hop=500,e=[];
+for(let i=0;i*hop<s.length;i++){let q=0;for(let j=i*hop;j<Math.min(s.length,(i+1)*hop);j++)q+=s[j]*s[j];e.push(Math.sqrt(q/hop))}const ref=[...e].sort((x,y)=>x-y)[Math.floor(e.length*.95)];const ENV=e.map(v=>+Math.min(1,v/ref).toFixed(3));
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('pageerror',x=>console.log('ERR',x.message));
+await p.addInitScript(([i,e,n])=>{window.IMGD=i;window.ENV=e;window.NOCTA=n},[im,ENV,!!process.env.NO_CTA]);await p.goto('file://'+dir+'/scene.html');
+const END=await p.evaluate(async w=>{for(const f of document.fonts)await f.load();WD=w;for(const k in IMGD){const i=new Image();i.src=IMGD[k];await i.decode();IM[k]=i}return setup()},words);const CUT=process.env.NO_CTA?await p.evaluate(()=>G.cta-.02):null;
+const dec=d=>Buffer.from(d.split(',')[1],'base64');const fr=t=>p.evaluate(t=>{render(t);return cv.toDataURL('image/jpeg',.93)},t);
+if(mode==='stills'){fs.mkdirSync(out,{recursive:true});for(const t of process.env.TS.split(',').map(Number))fs.writeFileSync(`${out}/s_${t.toFixed(2).padStart(5,'0')}.jpg`,dec(await fr(t)));await b.close();return}
+if(process.env.AO)var skip=1;const cues=await p.evaluate(()=>CUES),n=Math.round(END*30),dur=n/30;if(!process.env.AO){const ff=spawn('ffmpeg',['-y','-v','error','-f','image2pipe','-c:v','mjpeg','-framerate','30','-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv,format=yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-c:v','libx264','-preset','medium','-crf','18','_v.mp4'],{stdio:['pipe','inherit','inherit']});
+for(let i=0;i<n;i++){if(!ff.stdin.write(dec(await fr(i/30))))await new Promise(r=>ff.stdin.once('drain',r))}ff.stdin.end();await new Promise(r=>ff.on('close',r));}await b.close();
+const mus=process.env.MUSIC,mv=process.env.MUSIC_VOL||'.1';const inp=['-i','_v.mp4','-i','voice.mp3','-stream_loop','-1','-i',mus];const cnt={};cues.forEach(q=>{if(q.name==='whoosh'){const k=(cnt.w=(cnt.w||0)+1)%3;q.name=['whoosh_3','whoosh','whoosh_2'][k]}});
+const used=[...new Set(cues.map(q=>q.name))];used.forEach(u=>inp.push('-i',`${A}/sfx/${u}.mp3`));
+let fc=`[1:a]aresample=48000${CUT?`,atrim=0:${CUT.toFixed(3)},afade=t=out:st=${(CUT-.06).toFixed(3)}:d=0.06`:''},apad,asplit=2[v][k];[2:a]aresample=48000,volume=${mv},afade=t=in:d=0.4,afade=t=out:st=${(dur-1.3).toFixed(2)}:d=1.3[m0];[m0][k]sidechaincompress=threshold=.05:ratio=3:attack=15:release=250[m];`;const L=['[v]','[m]'];
+used.forEach((u,i)=>{const l=cues.filter(q=>q.name===u);fc+=`[${3+i}:a]aresample=48000,asplit=${l.length}${l.map((_,j)=>`[s${i}_${j}]`).join('')};`;l.forEach((q,j)=>{const d=Math.round(q.t*1000);fc+=`[s${i}_${j}]volume=${(.5*q.vol).toFixed(2)},adelay=${d}|${d}[c${i}_${j}];`;L.push(`[c${i}_${j}]`)})});
+fc+=`${L.join('')}amix=inputs=${L.length}:normalize=0:duration=first,acompressor=threshold=-18dB:ratio=2.5:attack=8:release=120:makeup=2[a]`;
+await run(['-y','-v','error',...inp,'-filter_complex',fc,'-map','[a]','-t',''+dur,'-ar','48000','_a.wav']);
+const m=JSON.parse(('{'+require('child_process').spawnSync('ffmpeg',['-i','_a.wav','-af','loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json','-f','null','-']).stderr.toString().split('{').pop()));
+await run(['-y','-v','error','-i','_v.mp4','-i','_a.wav','-af',`volume=${(-14-m.input_i+.3).toFixed(2)}dB,alimiter=limit=.82:level=false`,'-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-ar','48000','-t',''+dur,'-movflags','+faststart',out]);console.log('fertig',out,dur,'Cues',cues.length)})();
