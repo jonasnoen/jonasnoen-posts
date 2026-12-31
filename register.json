@@ -6155,7 +6155,7 @@
   "id": "R051",
   "type": "reel",
   "createdAt": "2026-12-30",
-  "status": "sending",
+  "status": "scheduled",
   "format": "neu",
   "style": "buehne",
   "series": "Claude-Codes Teil 50",
@@ -6230,13 +6230,35 @@
     "Auf dem Handy ausprobiert, nicht nur am Laptop?",
     "Keine sensiblen Daten eingetragen, bevor du die App mit jemandem teilst?"
    ]
+  },
+  "mediaCommit": "9a091253063adf63628ea3b419363600f5b6d3ee",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 494803345,
+    "uuid": "2532721334406824980",
+    "scheduledAt": "2026-12-31T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 494803345,
+    "uuid": "2532721334406824980",
+    "scheduledAt": "2026-12-31T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 494803406,
+    "uuid": "7229876448626098302",
+    "scheduledAt": "2026-12-31T18:30:00+01:00",
+    "firstComment": true
+   }
   }
  },
  {
   "id": "R052",
   "type": "reel",
   "createdAt": "2026-12-30",
-  "status": "sending",
+  "status": "scheduled",
   "format": "neu",
   "style": "tutorial",
   "series": "Claude-Codes Teil 51",
@@ -6312,13 +6334,35 @@
     "Skill in einem neuen Chat getestet, nicht im selben?",
     "Fakten im Text geprüft? Der Skill ändert den Ton, nicht den Inhalt."
    ]
+  },
+  "mediaCommit": "9a091253063adf63628ea3b419363600f5b6d3ee",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 494803461,
+    "uuid": "6537744124703427097",
+    "scheduledAt": "2027-01-01T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 494803461,
+    "uuid": "6537744124703427097",
+    "scheduledAt": "2027-01-01T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 494803502,
+    "uuid": "8233406228554402724",
+    "scheduledAt": "2027-01-01T18:30:00+01:00",
+    "firstComment": true
+   }
   }
  },
  {
   "id": "R053",
   "type": "reel",
   "createdAt": "2026-12-30",
-  "status": "sending",
+  "status": "scheduled",
   "format": "neu",
   "style": "fliessband",
   "series": "Claude-Codes Teil 52",
@@ -6394,6 +6438,28 @@
     "KI-Inhalte auf den Plattformen gekennzeichnet?",
     "Die ersten Posts selbst freigegeben, bevor die Automatik übernimmt?"
    ]
+  },
+  "mediaCommit": "9a091253063adf63628ea3b419363600f5b6d3ee",
+  "platforms": {
+   "instagram": {
+    "status": "scheduled",
+    "metricoolPostId": 494803562,
+    "uuid": "-9113677527999756099",
+    "scheduledAt": "2027-01-02T18:30:00+01:00"
+   },
+   "tiktok": {
+    "status": "scheduled",
+    "metricoolPostId": 494803562,
+    "uuid": "-9113677527999756099",
+    "scheduledAt": "2027-01-02T18:30:00+01:00"
+   },
+   "linkedin": {
+    "status": "scheduled",
+    "metricoolPostId": 494803605,
+    "uuid": "7471587502360903805",
+    "scheduledAt": "2027-01-02T18:30:00+01:00",
+    "firstComment": true
+   }
   }
  }
 ]
