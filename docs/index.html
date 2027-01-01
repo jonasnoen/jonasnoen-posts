@@ -32,14 +32,132 @@ footer a{color:var(--violet)}
 <div class="kick">// Claude-Vorlagen</div>
 <h1>Kopieren, <em>einfügen</em>, fertig.</h1>
 <p class="lead">Alle Guides und Prompts aus meinen Reels und Karussells. Das Neueste steht oben.</p>
-<article class="card new" id="R051">
-  <div class="meta"><span class="tag">Neu · Guide</span><span>Reel R051</span></div>
+<article class="card new" id="R052">
+  <div class="meta"><span class="tag">Neu · Guide</span><span>Reel R052</span></div>
+  <h2>Guide: Bau dir den Skill, mit dem Claude schreibt wie du</h2>
+  <p class="goal">Aus drei eigenen Texten ein Stil-Profil und eine Verbotsliste machen und beides als Skill speichern, damit neue Texte nach dir klingen.</p>
+  <h3>So gehst du vor</h3>
+  <ol class="steps"><li><b>Drei eigene Texte sammeln.</b> Mails, Posts, Nachrichten. Hauptsache, du hast sie selbst geschrieben. Namen, Zahlen und Vertrauliches vorher rausnehmen.</li><li><b>Stil lesen lassen.</b> Prompt 1 schicken. Claude beschreibt Satzlänge, Lieblingswörter und Macken und belegt jede Regel mit einem Zitat. Stimmt etwas nicht, sag es direkt.</li><li><b>Verbotsliste schärfen.</b> Prompt 2 auf zwei, drei Texte anwenden, die nach KI klingen. Jede Floskel, die auffällt, kommt auf die Liste.</li><li><b>Skill speichern.</b> Prompt 3 macht daraus einen Skill. Dafür müssen Codeausführung und Skills in den Einstellungen an sein. Geht das bei dir nicht, legst du denselben Text in die Anweisungen eines Projekts.</li><li><b>Neuen Chat testen.</b> Neuer Chat, normale Aufgabe: „Schreib eine Mail an Tom, Freitag passt.“ Klingt es nach dir? Wenn nicht: Regel ergänzen, Skill neu speichern.</li></ol>
+  <h3>Prompt 1: Stil-Profil + Text in deinem Ton</h3>
+  <pre id="v1">Du bist mein Ghostwriter. Ziel: Texte, die klingen, als hätte ich sie selbst geschrieben – nicht nach KI.
+
+Hier sind 2–3 Texte, die ich selbst geschrieben habe (Mails, Posts, Nachrichten):
+&lt;probe1&gt;___&lt;/probe1&gt;
+&lt;probe2&gt;___&lt;/probe2&gt;
+&lt;probe3&gt;___ (optional)&lt;/probe3&gt;
+
+Text, den du in meinem Stil schreiben oder umschreiben sollst: ___
+Zweck und Leser: ___ (z. B. Mail an Kunden, LinkedIn-Post, Nachricht ans Team)
+
+So gehst du vor:
+1. Leite aus meinen Proben ein Stil-Profil mit höchstens 8 Regeln ab: typische Satzlänge, Satzanfänge, Lieblingswörter und Wendungen, Anrede (du/Sie), Ton (z. B. direkt, locker, trocken), Satzzeichen und Emojis, und was ich nie mache. Belege jede Regel mit einem kurzen Zitat aus meinen Proben.
+2. Verbotsliste: Verwende keine typischen KI-Floskeln wie „In der heutigen schnelllebigen Welt“, „Es ist wichtig zu beachten“, „eine spannende Reise“, „Tauchen wir ein“, „nahtlos“, „ganzheitlich“, „Zusammenfassend lässt sich sagen“ – und keine Wörter, die in meinen Proben nie vorkommen würden. Keine Dreier-Aufzählungen nur für den Klang, keine rhetorische Frage als Einstieg.
+3. Schreib den Text in meinem Stil. Inhalt und Fakten bleiben gleich – erfinde nichts dazu.
+4. Gegencheck: Markiere danach jeden Satz, der noch generisch oder nach KI klingt, mit [GENERISCH] und schlag eine Version in meinem Ton vor.
+
+Ausgabe: 1) Stil-Profil als Liste, 2) fertiger Text, 3) markierte Sätze mit Alternative.</pre>
+  <button type="button" data-copy="v1">Kopieren</button>
+  <p class="hint">Zum Start, mit deinen drei Texten.</p>
+  <h3>Prompt 2: Floskel-Gegencheck für jeden Entwurf</h3>
+  <pre id="v2">Prüf diesen Entwurf gegen mein Stil-Profil und die Verbotsliste von oben:
+___ (Entwurf einfügen – von dir, von Claude oder von einem anderen Tool)
+
+1. Markiere jeden Satz, der gegen eine Regel verstößt oder eine Floskel von der Verbotsliste enthält, und nenn die Regel.
+2. Gib zu jedem markierten Satz eine Alternative in meinem Ton.
+3. Sag mir zum Schluss in einem Satz, was an diesem Entwurf am meisten nach KI klingt.
+
+Ändere nichts am Inhalt. Ausgabe als Tabelle: Satz | Problem | Besser.</pre>
+  <button type="button" data-copy="v2">Kopieren</button>
+  <p class="hint">Für jeden Text, der noch nach KI klingt.</p>
+  <h3>Prompt 3: Daraus einen Skill machen</h3>
+  <pre id="v3">Mach aus meinem Stil-Profil und meiner Verbotsliste einen Skill, den ich speichern kann.
+
+Name: mein-stil
+Wann er greifen soll: immer, wenn ich dich bitte, einen Text zu schreiben oder umzuschreiben, der von mir kommt (Mail, Nachricht, Post, Kommentar). Nicht bei Code, Tabellen oder Übersetzungen.
+
+Inhalt des Skills:
+1. Mein Stil in höchstens 8 Regeln, jede mit einem kurzen echten Beispiel aus meinen Texten.
+2. Meine Verbotsliste: Wörter, Satzanfänge und Muster, die ich nie benutze. Zu jedem Eintrag, was ich stattdessen schreibe.
+3. Unterschiede je nach Kanal: Mail ___, Nachricht ___, Post ___
+4. Prüfschritt am Ende: Lies den Text noch einmal, ersetze jeden Satz, der auch von jemand anderem stammen könnte, und erfinde dabei keine Fakten.
+5. Fehlt eine Information, frag nach, statt sie auszudenken.
+
+Halte den Skill unter 300 Wörtern. Schreib die Beschreibung so, dass du ihn von selbst erkennst, wenn er passt. Zeig ihn mir zuerst zum Prüfen. Danach teste ihn mit dieser Aufgabe: ___ (z. B. Absage an einen Kunden, freundlich, drei Sätze).
+
+Kannst du hier keinen Skill anlegen, gib mir denselben Inhalt als Text für die Projekt-Anweisungen.</pre>
+  <button type="button" data-copy="v3">Kopieren</button>
+  <p class="hint">Wenn Profil und Verbotsliste stimmen.</p>
+  <h3>Beispiel</h3>
+  <p class="ex">Drei Texte: eine Mail an Tom, ein Post, eine Notiz. Claude erkennt kurze Sätze, „kurz gesagt“ und „passt“. Aus „Sehr geehrter Tom, in der heutigen Zeit freue ich mich …“ wird „Moin Tom, kurz gesagt: Der Termin passt.“</p>
+  <h3>Check vor dem Abschicken</h3>
+  <ul class="check"><li>Jede Stilregel hat ein echtes Zitat von dir?</li><li>Vertrauliches aus den Proben entfernt?</li><li>Skill in einem neuen Chat getestet, nicht im selben?</li><li>Fakten im Text geprüft? Der Skill ändert den Ton, nicht den Inhalt.</li></ul>
+  <p class="hint">Drei eigene Texte einfügen. Prompt 1 liefert dein Stil-Profil, Prompt 3 macht daraus den Skill.</p>
+</article><article class="card" id="R053">
+  <div class="meta"><span class="tag">Guide</span><span>Reel R053</span></div>
+  <h2>Guide: Der Bauplan für deine Reel-Fabrik mit Claude</h2>
+  <p class="goal">Einen festen Ablauf aufbauen, in dem Claude Themen findet, Doppeltes vermeidet, Skript und Video baut und den Post einplant.</p>
+  <h3>So gehst du vor</h3>
+  <ol class="steps"><li><b>Gedächtnis anlegen.</b> Ein GitHub-Repo mit zwei Dateien: CLAUDE.md (Regeln, Look, Ablauf) und register.json (jeder Post mit Thema, Hook und Datum). Keine Passwörter und Zugangsschlüssel hineinschreiben.</li><li><b>Werkzeuge verbinden.</b> In Claude als Konnektoren: vidIQ für Themen, ElevenLabs für die Stimme, Metricool fürs Einplanen. Du brauchst dafür jeweils ein eigenes Konto; einige Funktionen kosten extra.</li><li><b>Ein Reel von Hand durchgehen.</b> Mit Prompt 2 ein einziges Reel bauen und alles korrigieren, was dich stört. Jede Korrektur kommt als Regel in die CLAUDE.md.</li><li><b>Erst dann automatisieren.</b> Mit Prompt 3 eine geplante Aufgabe anlegen, die das täglich macht. Lass die ersten Posts als Entwurf laufen und gib sie selbst frei.</li><li><b>Jede Woche auswerten.</b> Schau, wo Leute wegwischen, und ändere immer nur eine Sache. Automatisch posten heißt nicht automatisch wachsen.</li></ol>
+  <h3>Prompt 1: Regelbuch und Register aufsetzen</h3>
+  <pre id="v4">Du richtest mit mir eine kleine Reel-Fabrik ein. Stell mir zuerst nacheinander diese Fragen und warte jeweils auf meine Antwort: Thema und Zielgruppe? Kanäle? Wie oft posten? Mein Look (Farben, Schriften, mit oder ohne Gesicht)? Was soll nie vorkommen? Welche Werkzeuge habe ich schon? Budget pro Monat?
+
+Schreib danach zwei Dateien:
+
+1. CLAUDE.md, das Regelbuch:
+- Ziel und Zielgruppe in 2 Sätzen
+- Wochenplan
+- Ablauf eines Reels in nummerierten Schritten: Thema, Skript, Stimme, Bild, Prüfung, Einplanen, Eintragen
+- Look mit Farbcodes, Schriftgrößen und Abständen
+- Hook-Regeln: höchstens 10 Wörter, Ergebnis zuerst
+- Prüfliste vor dem Posten
+- Verbote: keine erfundenen Zahlen, keine fremden Logos, keine Zugangsdaten in Dateien
+- Notfall-Regel: Ist unklar, ob ein Post gesendet wurde, nie noch einmal senden, sondern mich fragen
+
+2. register.json mit einem Beispiel-Eintrag: id, Datum, Thema, Blickwinkel, Hook, Status (entwurf, geplant, online), Plattformen, Kosten.
+
+Meine Antworten: ___</pre>
+  <button type="button" data-copy="v4">Kopieren</button>
+  <p class="hint">Einmal am Anfang.</p>
+  <h3>Prompt 2: Ein Reel bauen</h3>
+  <pre id="v5">Lies zuerst CLAUDE.md und register.json. Bau dann genau ein Reel.
+
+1. Thema: Schlag mir 3 Themen vor, die zu meiner Zielgruppe (___) passen und nicht im Register stehen. Nenn pro Thema den Hook und warum es jetzt interessant ist. Warte auf meine Wahl.
+2. Skript: 60–100 gesprochene Wörter. Satz 1 ist der Hook. Danach sofort das Ergebnis, dann höchstens 4 Schritte, am Ende eine klare Aufforderung.
+3. Bildplan als Tabelle: Zeit | Satz | Was man sieht | Text im Bild | Ton. Mindestens jede Sekunde etwas Neues, jedes Bild auf dem Wort, das es erklärt. Ein Gegenstand zieht sich durch das ganze Video.
+4. Stimme und Video erst erzeugen, wenn ich den Bildplan freigegeben habe. Nenn mir vorher die Kosten.
+5. Prüfen: Einzelbilder ansehen. Abgeschnittener Text? Überlappungen? Untertitel synchron?
+6. Trag das Reel mit Status entwurf ins Register ein. Nichts veröffentlichen.</pre>
+  <button type="button" data-copy="v5">Kopieren</button>
+  <p class="hint">Für die ersten Reels, noch ohne Automatik.</p>
+  <h3>Prompt 3: Tägliche Aufgabe einrichten</h3>
+  <pre id="v6">Leg eine geplante Aufgabe an, die jeden Tag um ___ Uhr läuft und ohne Rückfragen auskommt. Sie soll:
+
+1. CLAUDE.md und register.json lesen.
+2. Im Planungswerkzeug (___) prüfen, ob für heute schon etwas geplant ist. Wenn ja: nichts tun und kurz melden.
+3. Ein neues Thema wählen, das weder im Thema noch im Blickwinkel im Register steht.
+4. Das Reel nach dem Regelbuch bauen und die Prüfliste abarbeiten.
+5. Den Eintrag ins Register schreiben, BEVOR eingeplant wird.
+6. Den Post für ___ Uhr einplanen, in den ersten zwei Wochen nur als Entwurf zur Freigabe.
+7. Bei einer unklaren Antwort nicht erneut senden, sondern mir Bescheid geben.
+8. Höchstens ein Post pro Tag, Kosten höchstens ___ pro Reel.
+9. Zum Schluss in 3 Sätzen melden: Thema, Uhrzeit, Kosten.
+
+Zeig mir den fertigen Aufgabentext, bevor du ihn speicherst.</pre>
+  <button type="button" data-copy="v6">Kopieren</button>
+  <p class="hint">Wenn drei Reels in Folge ohne große Korrektur gut waren.</p>
+  <h3>Beispiel</h3>
+  <p class="ex">So läuft es bei mir: vidIQ liefert Themen, GitHub merkt sich jeden Post, ElevenLabs spricht mit meinem Stimmklon, Metricool plant für 18:30 Uhr auf Instagram, TikTok und LinkedIn ein. Ein Reel kostet mich im Schnitt unter 20 Cent, die Abos der Werkzeuge kommen dazu.</p>
+  <h3>Check vor dem Abschicken</h3>
+  <ul class="check"><li>Keine Zugangsdaten im Repo?</li><li>Eigene Stimme geklont oder die Erlaubnis der Person?</li><li>KI-Inhalte auf den Plattformen gekennzeichnet?</li><li>Die ersten Posts selbst freigegeben, bevor die Automatik übernimmt?</li></ul>
+  <p class="hint">Fragen beantworten, Claude schreibt dir Regelbuch und Register. Danach mit Prompt 2 das erste Reel bauen.</p>
+</article><article class="card" id="R051">
+  <div class="meta"><span class="tag">Guide</span><span>Reel R051</span></div>
   <h2>Guide: Deine eigene App mit einem Prompt</h2>
   <p class="goal">Aus einer Idee in normalen Worten eine kleine App machen, die direkt in Claude läuft, und sie danach per Satz umbauen.</p>
   <h3>So gehst du vor</h3>
   <ol class="steps"><li><b>Idee in drei Sätzen.</b> Was soll die App können, wer nutzt sie, was soll man auf einen Blick sehen? Mehr brauchst du für den Start nicht.</li><li><b>Prompt 1 schicken.</b> Lücken ausfüllen, absenden. Claude schreibt den Code und zeigt dir die App als Artefakt. Dafür muss in den Einstellungen unter Funktionen die Codeausführung und Dateierstellung an sein.</li><li><b>Fünf Minuten benutzen.</b> Haken setzen, schließen, wieder öffnen. Notier dir, was stört. Prüf dabei auch, ob deine Haken noch da sind.</li><li><b>Per Satz umbauen.</b> Prompt 2 mit deinen Wünschen schicken: andere Farbe, größere Knöpfe, Konfetti bei sieben Tagen. Immer höchstens drei Änderungen auf einmal.</li><li><b>Nächste App.</b> Mit Prompt 3 findest du heraus, welche kleine App dir sonst noch helfen würde.</li></ol>
   <h3>Prompt 1: Tracker-App bauen</h3>
-  <pre id="v1">Bau mir eine kleine Web-App als Artefakt, die ich direkt hier benutzen kann.
+  <pre id="v7">Bau mir eine kleine Web-App als Artefakt, die ich direkt hier benutzen kann.
 
 Zweck: ein Tracker für meine Vorsätze 2027.
 Meine Gewohnheiten (2–5): ___, ___, ___
@@ -59,10 +177,10 @@ So gehst du vor:
 - Die Haken sollen nach dem Schließen noch da sein. Geht das in dieser Umgebung nicht zuverlässig, sag es mir klar und bau zusätzlich einen Knopf zum Sichern und Laden als Text.
 - Keine Anmeldung, keine Werbung, keine Daten nach außen.
 - Teste die App am Ende selbst: Haken setzen, Serie prüfen, Tag wechseln. Schreib mir in 3 Zeilen, was du geprüft hast und was nicht.</pre>
-  <button type="button" data-copy="v1">Kopieren</button>
+  <button type="button" data-copy="v7">Kopieren</button>
   <p class="hint">Zum Start.</p>
   <h3>Prompt 2: Aussehen und Funktionen ändern</h3>
-  <pre id="v2">Ändere die App, aber behalte alles, was ich nicht nenne.
+  <pre id="v8">Ändere die App, aber behalte alles, was ich nicht nenne.
 
 Meine Wünsche (höchstens 3):
 1. ___ (z. B. Mach sie violett.)
@@ -74,10 +192,10 @@ Regeln:
 - Achte darauf, dass Text und Hintergrund gut lesbar bleiben.
 - Passt ein Wunsch nicht gut zusammen mit dem Rest, schlag eine bessere Lösung in einem Satz vor.
 - Nenn mir danach in höchstens 3 Zeilen, was sich geändert hat.</pre>
-  <button type="button" data-copy="v2">Kopieren</button>
+  <button type="button" data-copy="v8">Kopieren</button>
   <p class="hint">Wenn die App läuft und dich etwas stört.</p>
   <h3>Prompt 3: Deine nächste App finden</h3>
-  <pre id="v3">Hilf mir, eine kleine App zu finden, die mir wirklich etwas abnimmt.
+  <pre id="v9">Hilf mir, eine kleine App zu finden, die mir wirklich etwas abnimmt.
 
 Stell mir nacheinander 6 kurze Fragen: Was mache ich jede Woche von Hand? Was rechne ich immer wieder aus? Was vergesse ich? Wo suche ich ständig etwas? Was mache ich mit anderen zusammen? Was nervt mich gerade am meisten?
 
@@ -86,131 +204,13 @@ Danach:
 2. Sag bei jeder Idee ehrlich, ob eine einfache Liste oder ein Kalender genauso gut wäre.
 3. Empfiehl mir eine Idee mit einem Satz Begründung.
 4. Schreib mir für diese Idee einen fertigen Bau-Prompt im selben Aufbau wie mein Tracker-Prompt.</pre>
-  <button type="button" data-copy="v3">Kopieren</button>
+  <button type="button" data-copy="v9">Kopieren</button>
   <p class="hint">Wenn du auf den Geschmack gekommen bist.</p>
   <h3>Beispiel</h3>
   <p class="ex">Gewohnheiten: Lesen (10 Minuten), Bewegung (jeden Tag), Handy weg ab 22 Uhr. Claude baut drei große Karten, eine Serie und sieben Wochenpunkte. Danach zwei Wünsche: „Mach sie violett“ und „Konfetti bei sieben Tagen“.</p>
   <h3>Check vor dem Abschicken</h3>
   <ul class="check"><li>Haken gesetzt, App geschlossen, wieder geöffnet: noch alles da?</li><li>Auf dem Handy ausprobiert, nicht nur am Laptop?</li><li>Keine sensiblen Daten eingetragen, bevor du die App mit jemandem teilst?</li></ul>
   <p class="hint">Gewohnheiten und Farbe eintragen, absenden, danach mit Prompt 2 per Satz umbauen.</p>
-</article><article class="card" id="R052">
-  <div class="meta"><span class="tag">Guide</span><span>Reel R052</span></div>
-  <h2>Guide: Bau dir den Skill, mit dem Claude schreibt wie du</h2>
-  <p class="goal">Aus drei eigenen Texten ein Stil-Profil und eine Verbotsliste machen und beides als Skill speichern, damit neue Texte nach dir klingen.</p>
-  <h3>So gehst du vor</h3>
-  <ol class="steps"><li><b>Drei eigene Texte sammeln.</b> Mails, Posts, Nachrichten. Hauptsache, du hast sie selbst geschrieben. Namen, Zahlen und Vertrauliches vorher rausnehmen.</li><li><b>Stil lesen lassen.</b> Prompt 1 schicken. Claude beschreibt Satzlänge, Lieblingswörter und Macken und belegt jede Regel mit einem Zitat. Stimmt etwas nicht, sag es direkt.</li><li><b>Verbotsliste schärfen.</b> Prompt 2 auf zwei, drei Texte anwenden, die nach KI klingen. Jede Floskel, die auffällt, kommt auf die Liste.</li><li><b>Skill speichern.</b> Prompt 3 macht daraus einen Skill. Dafür müssen Codeausführung und Skills in den Einstellungen an sein. Geht das bei dir nicht, legst du denselben Text in die Anweisungen eines Projekts.</li><li><b>Neuen Chat testen.</b> Neuer Chat, normale Aufgabe: „Schreib eine Mail an Tom, Freitag passt.“ Klingt es nach dir? Wenn nicht: Regel ergänzen, Skill neu speichern.</li></ol>
-  <h3>Prompt 1: Stil-Profil + Text in deinem Ton</h3>
-  <pre id="v4">Du bist mein Ghostwriter. Ziel: Texte, die klingen, als hätte ich sie selbst geschrieben – nicht nach KI.
-
-Hier sind 2–3 Texte, die ich selbst geschrieben habe (Mails, Posts, Nachrichten):
-&lt;probe1&gt;___&lt;/probe1&gt;
-&lt;probe2&gt;___&lt;/probe2&gt;
-&lt;probe3&gt;___ (optional)&lt;/probe3&gt;
-
-Text, den du in meinem Stil schreiben oder umschreiben sollst: ___
-Zweck und Leser: ___ (z. B. Mail an Kunden, LinkedIn-Post, Nachricht ans Team)
-
-So gehst du vor:
-1. Leite aus meinen Proben ein Stil-Profil mit höchstens 8 Regeln ab: typische Satzlänge, Satzanfänge, Lieblingswörter und Wendungen, Anrede (du/Sie), Ton (z. B. direkt, locker, trocken), Satzzeichen und Emojis, und was ich nie mache. Belege jede Regel mit einem kurzen Zitat aus meinen Proben.
-2. Verbotsliste: Verwende keine typischen KI-Floskeln wie „In der heutigen schnelllebigen Welt“, „Es ist wichtig zu beachten“, „eine spannende Reise“, „Tauchen wir ein“, „nahtlos“, „ganzheitlich“, „Zusammenfassend lässt sich sagen“ – und keine Wörter, die in meinen Proben nie vorkommen würden. Keine Dreier-Aufzählungen nur für den Klang, keine rhetorische Frage als Einstieg.
-3. Schreib den Text in meinem Stil. Inhalt und Fakten bleiben gleich – erfinde nichts dazu.
-4. Gegencheck: Markiere danach jeden Satz, der noch generisch oder nach KI klingt, mit [GENERISCH] und schlag eine Version in meinem Ton vor.
-
-Ausgabe: 1) Stil-Profil als Liste, 2) fertiger Text, 3) markierte Sätze mit Alternative.</pre>
-  <button type="button" data-copy="v4">Kopieren</button>
-  <p class="hint">Zum Start, mit deinen drei Texten.</p>
-  <h3>Prompt 2: Floskel-Gegencheck für jeden Entwurf</h3>
-  <pre id="v5">Prüf diesen Entwurf gegen mein Stil-Profil und die Verbotsliste von oben:
-___ (Entwurf einfügen – von dir, von Claude oder von einem anderen Tool)
-
-1. Markiere jeden Satz, der gegen eine Regel verstößt oder eine Floskel von der Verbotsliste enthält, und nenn die Regel.
-2. Gib zu jedem markierten Satz eine Alternative in meinem Ton.
-3. Sag mir zum Schluss in einem Satz, was an diesem Entwurf am meisten nach KI klingt.
-
-Ändere nichts am Inhalt. Ausgabe als Tabelle: Satz | Problem | Besser.</pre>
-  <button type="button" data-copy="v5">Kopieren</button>
-  <p class="hint">Für jeden Text, der noch nach KI klingt.</p>
-  <h3>Prompt 3: Daraus einen Skill machen</h3>
-  <pre id="v6">Mach aus meinem Stil-Profil und meiner Verbotsliste einen Skill, den ich speichern kann.
-
-Name: mein-stil
-Wann er greifen soll: immer, wenn ich dich bitte, einen Text zu schreiben oder umzuschreiben, der von mir kommt (Mail, Nachricht, Post, Kommentar). Nicht bei Code, Tabellen oder Übersetzungen.
-
-Inhalt des Skills:
-1. Mein Stil in höchstens 8 Regeln, jede mit einem kurzen echten Beispiel aus meinen Texten.
-2. Meine Verbotsliste: Wörter, Satzanfänge und Muster, die ich nie benutze. Zu jedem Eintrag, was ich stattdessen schreibe.
-3. Unterschiede je nach Kanal: Mail ___, Nachricht ___, Post ___
-4. Prüfschritt am Ende: Lies den Text noch einmal, ersetze jeden Satz, der auch von jemand anderem stammen könnte, und erfinde dabei keine Fakten.
-5. Fehlt eine Information, frag nach, statt sie auszudenken.
-
-Halte den Skill unter 300 Wörtern. Schreib die Beschreibung so, dass du ihn von selbst erkennst, wenn er passt. Zeig ihn mir zuerst zum Prüfen. Danach teste ihn mit dieser Aufgabe: ___ (z. B. Absage an einen Kunden, freundlich, drei Sätze).
-
-Kannst du hier keinen Skill anlegen, gib mir denselben Inhalt als Text für die Projekt-Anweisungen.</pre>
-  <button type="button" data-copy="v6">Kopieren</button>
-  <p class="hint">Wenn Profil und Verbotsliste stimmen.</p>
-  <h3>Beispiel</h3>
-  <p class="ex">Drei Texte: eine Mail an Tom, ein Post, eine Notiz. Claude erkennt kurze Sätze, „kurz gesagt“ und „passt“. Aus „Sehr geehrter Tom, in der heutigen Zeit freue ich mich …“ wird „Moin Tom, kurz gesagt: Der Termin passt.“</p>
-  <h3>Check vor dem Abschicken</h3>
-  <ul class="check"><li>Jede Stilregel hat ein echtes Zitat von dir?</li><li>Vertrauliches aus den Proben entfernt?</li><li>Skill in einem neuen Chat getestet, nicht im selben?</li><li>Fakten im Text geprüft? Der Skill ändert den Ton, nicht den Inhalt.</li></ul>
-  <p class="hint">Drei eigene Texte einfügen. Prompt 1 liefert dein Stil-Profil, Prompt 3 macht daraus den Skill.</p>
-</article><article class="card" id="R053">
-  <div class="meta"><span class="tag">Guide</span><span>Reel R053</span></div>
-  <h2>Guide: Der Bauplan für deine Reel-Fabrik mit Claude</h2>
-  <p class="goal">Einen festen Ablauf aufbauen, in dem Claude Themen findet, Doppeltes vermeidet, Skript und Video baut und den Post einplant.</p>
-  <h3>So gehst du vor</h3>
-  <ol class="steps"><li><b>Gedächtnis anlegen.</b> Ein GitHub-Repo mit zwei Dateien: CLAUDE.md (Regeln, Look, Ablauf) und register.json (jeder Post mit Thema, Hook und Datum). Keine Passwörter und Zugangsschlüssel hineinschreiben.</li><li><b>Werkzeuge verbinden.</b> In Claude als Konnektoren: vidIQ für Themen, ElevenLabs für die Stimme, Metricool fürs Einplanen. Du brauchst dafür jeweils ein eigenes Konto; einige Funktionen kosten extra.</li><li><b>Ein Reel von Hand durchgehen.</b> Mit Prompt 2 ein einziges Reel bauen und alles korrigieren, was dich stört. Jede Korrektur kommt als Regel in die CLAUDE.md.</li><li><b>Erst dann automatisieren.</b> Mit Prompt 3 eine geplante Aufgabe anlegen, die das täglich macht. Lass die ersten Posts als Entwurf laufen und gib sie selbst frei.</li><li><b>Jede Woche auswerten.</b> Schau, wo Leute wegwischen, und ändere immer nur eine Sache. Automatisch posten heißt nicht automatisch wachsen.</li></ol>
-  <h3>Prompt 1: Regelbuch und Register aufsetzen</h3>
-  <pre id="v7">Du richtest mit mir eine kleine Reel-Fabrik ein. Stell mir zuerst nacheinander diese Fragen und warte jeweils auf meine Antwort: Thema und Zielgruppe? Kanäle? Wie oft posten? Mein Look (Farben, Schriften, mit oder ohne Gesicht)? Was soll nie vorkommen? Welche Werkzeuge habe ich schon? Budget pro Monat?
-
-Schreib danach zwei Dateien:
-
-1. CLAUDE.md, das Regelbuch:
-- Ziel und Zielgruppe in 2 Sätzen
-- Wochenplan
-- Ablauf eines Reels in nummerierten Schritten: Thema, Skript, Stimme, Bild, Prüfung, Einplanen, Eintragen
-- Look mit Farbcodes, Schriftgrößen und Abständen
-- Hook-Regeln: höchstens 10 Wörter, Ergebnis zuerst
-- Prüfliste vor dem Posten
-- Verbote: keine erfundenen Zahlen, keine fremden Logos, keine Zugangsdaten in Dateien
-- Notfall-Regel: Ist unklar, ob ein Post gesendet wurde, nie noch einmal senden, sondern mich fragen
-
-2. register.json mit einem Beispiel-Eintrag: id, Datum, Thema, Blickwinkel, Hook, Status (entwurf, geplant, online), Plattformen, Kosten.
-
-Meine Antworten: ___</pre>
-  <button type="button" data-copy="v7">Kopieren</button>
-  <p class="hint">Einmal am Anfang.</p>
-  <h3>Prompt 2: Ein Reel bauen</h3>
-  <pre id="v8">Lies zuerst CLAUDE.md und register.json. Bau dann genau ein Reel.
-
-1. Thema: Schlag mir 3 Themen vor, die zu meiner Zielgruppe (___) passen und nicht im Register stehen. Nenn pro Thema den Hook und warum es jetzt interessant ist. Warte auf meine Wahl.
-2. Skript: 60–100 gesprochene Wörter. Satz 1 ist der Hook. Danach sofort das Ergebnis, dann höchstens 4 Schritte, am Ende eine klare Aufforderung.
-3. Bildplan als Tabelle: Zeit | Satz | Was man sieht | Text im Bild | Ton. Mindestens jede Sekunde etwas Neues, jedes Bild auf dem Wort, das es erklärt. Ein Gegenstand zieht sich durch das ganze Video.
-4. Stimme und Video erst erzeugen, wenn ich den Bildplan freigegeben habe. Nenn mir vorher die Kosten.
-5. Prüfen: Einzelbilder ansehen. Abgeschnittener Text? Überlappungen? Untertitel synchron?
-6. Trag das Reel mit Status entwurf ins Register ein. Nichts veröffentlichen.</pre>
-  <button type="button" data-copy="v8">Kopieren</button>
-  <p class="hint">Für die ersten Reels, noch ohne Automatik.</p>
-  <h3>Prompt 3: Tägliche Aufgabe einrichten</h3>
-  <pre id="v9">Leg eine geplante Aufgabe an, die jeden Tag um ___ Uhr läuft und ohne Rückfragen auskommt. Sie soll:
-
-1. CLAUDE.md und register.json lesen.
-2. Im Planungswerkzeug (___) prüfen, ob für heute schon etwas geplant ist. Wenn ja: nichts tun und kurz melden.
-3. Ein neues Thema wählen, das weder im Thema noch im Blickwinkel im Register steht.
-4. Das Reel nach dem Regelbuch bauen und die Prüfliste abarbeiten.
-5. Den Eintrag ins Register schreiben, BEVOR eingeplant wird.
-6. Den Post für ___ Uhr einplanen, in den ersten zwei Wochen nur als Entwurf zur Freigabe.
-7. Bei einer unklaren Antwort nicht erneut senden, sondern mir Bescheid geben.
-8. Höchstens ein Post pro Tag, Kosten höchstens ___ pro Reel.
-9. Zum Schluss in 3 Sätzen melden: Thema, Uhrzeit, Kosten.
-
-Zeig mir den fertigen Aufgabentext, bevor du ihn speicherst.</pre>
-  <button type="button" data-copy="v9">Kopieren</button>
-  <p class="hint">Wenn drei Reels in Folge ohne große Korrektur gut waren.</p>
-  <h3>Beispiel</h3>
-  <p class="ex">So läuft es bei mir: vidIQ liefert Themen, GitHub merkt sich jeden Post, ElevenLabs spricht mit meinem Stimmklon, Metricool plant für 18:30 Uhr auf Instagram, TikTok und LinkedIn ein. Ein Reel kostet mich im Schnitt unter 20 Cent, die Abos der Werkzeuge kommen dazu.</p>
-  <h3>Check vor dem Abschicken</h3>
-  <ul class="check"><li>Keine Zugangsdaten im Repo?</li><li>Eigene Stimme geklont oder die Erlaubnis der Person?</li><li>KI-Inhalte auf den Plattformen gekennzeichnet?</li><li>Die ersten Posts selbst freigegeben, bevor die Automatik übernimmt?</li></ul>
-  <p class="hint">Fragen beantworten, Claude schreibt dir Regelbuch und Register. Danach mit Prompt 2 das erste Reel bauen.</p>
 </article><article class="card" id="R050">
   <div class="meta"><span class="tag">Guide</span><span>Reel R050</span></div>
   <h2>Guide: Der faire Putzplan für WG, Paar und Familie</h2>
